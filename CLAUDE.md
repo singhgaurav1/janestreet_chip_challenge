@@ -73,8 +73,16 @@ the Claude workspace; git clones and PyPI work. Full GDS runs on GitHub Actions 
   `docs/pe_isa.md` 6: per-pad owners, ENGINE_CTRL, SAFE_STATE, IRQ_EN, sticky FIFO errors);
   PE block attached at 0x1000_1000, IRQs on Ibex fast IDs 16-27, pads reset to owner system.
   Ibex firmware runs a UART on the engines (`test/test.py::test_sysval_pe_uart`).
-- Next: single register map (YAML -> Verilog decode, `fw/include/regs.h`, docs); timing closure
-  and a full layout run (needs the area decision or a reduced build); gate-level simulation.
+- Done (2026-12-11): firmware PRs #6 (HAL on register map v1, `apps/pehal` on the real PE
+  block) and #7 (F4 UART checked by `cocotbext-uart`, `fw-proto` CI) merged; all non-layout
+  CI green on main.
+- Layout (2026-12-11): LibreLane 3.1 defaults to `SYNTH_STRATEGY` `DELAY 4`, which is why the
+  layout runs on main failed placement (144 % on 2026-11-22). `src/config.json` now sets `AREA 0` and excludes
+  I/O pad cells: 0.786 mm² of cells, placement passes at 74 % fill, but routing is ~3× over
+  capacity in hot spots and hold buffers do not fit. **The full design does not fit 8×4 tiles;
+  it needs ~0.10–0.15 mm² less (owner decision, options in `docs/area.md`).**
+- Next: area decision, then layout to a clean precheck; single register map (YAML -> Verilog
+  decode, `fw/include/regs.h`, docs); timing closure; gate-level simulation.
 
 ## PE toolchain rules
 - `docs/pe_isa.md` and `tools/peemu/model.py` must agree; change both plus a test.

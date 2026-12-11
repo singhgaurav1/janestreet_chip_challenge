@@ -1,5 +1,42 @@
 # Area budget (2026-11-18, budget raised 2026-11-21)
 
+## First full-chip layout run (2026-12-11): places, does not route
+
+GitHub run 48861684043 on `rtl/full-chip-layout` (everything on main: Ibex
+`small`, 4 engines, 4 KiB SRAM), with the synthesis fix below.
+
+| Step | Result |
+|---|---|
+| Synthesis (`AREA 0`) | 0.786 mm² of standard cells + 0.140 mm² SRAM macro (was 1.459 mm² with the default `DELAY 4`) |
+| Global placement | core 1.208 mm²; 1.060 mm² free after the macro; cells fill 74 % (86 % as the placer counts it, with pin-density padding) |
+| Routing estimate during placement | 34–36 % of routing tiles over capacity; worst 0.5 % at 3.2× capacity |
+| Timing after CTS (slow corner, 16.67 ns) | setup WNS −6.5 ns, repaired to −0.75 ns (467 endpoints still failing) |
+| Hold | 4,875 failing endpoints; the hold buffers did not fit, so detailed placement failed (`DPL-0033`) and the run stopped |
+
+**The full design does not fit the die.** 8×4 is the largest Tiny Tapeout tile
+size for this process, so the design has to shrink. A usual routable target is
+~60–65 % cell fill (estimate, not yet measured on this design), i.e. roughly
+0.64–0.69 mm² of cells, about **0.10–0.15 mm² less** than now.
+
+Why the earlier runs failed: LibreLane 3.1's default `SYNTH_STRATEGY` is
+`DELAY 4` (the config comment wrongly said `AREA 0`). It added ~0.52 mm² of
+ABC buffers and mapped 5 buffers onto `IOPadOut4mA` pad cells (0.072 mm²).
+`src/config.json` now sets `AREA 0`, excludes `sg13cmos5l_IOPad*` and lets
+LibreLane derive the placement density.
+
+Savings of the remaining options, pre-layout (the Ibex figure is measured;
+the others are estimated from the block breakdown below):
+
+| Option | Saves | Whose decision |
+|---|---|---|
+| Ibex `micro` (RV32EC) instead of `small` | ~0.09 mm² (0.232 → 0.143) | Allowed by the fixed decisions ("small if the engines still fit"); firmware already builds for rv32ec |
+| 3 engines instead of 4 | ~0.11 mm² (engine, its FIFOs, one imem read port and config regs) | Owner: changes a fixed decision |
+| ISA trims: 48-word imem, one shared CRC, one timestamper | ~0.03–0.06 mm² | Architecting chat |
+| Instruction memory in latches (no ISA change) | ~0.02 mm² | RTL chat |
+
+Ibex `micro` alone leaves ~0.70 mm², likely still too full; `micro` plus one of
+the others reaches the target.
+
 Measured with Yosys on IHP SG13CMOS5L standard cells (typical corner), before
 placement. Die: 8×4 tiles ≈ 1.0 mm²; CMOS5L routes on Metal1–4 plus TopMetal1,
 and the first full build already reported routing congestion at ~34 %
