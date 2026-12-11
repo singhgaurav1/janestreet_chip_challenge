@@ -77,7 +77,7 @@ the Claude workspace; git clones and PyPI work. Full GDS runs on GitHub Actions 
   block) and #7 (F4 UART checked by `cocotbext-uart`, `fw-proto` CI) merged; all non-layout
   CI green on main.
 - Layout (2026-12-11): LibreLane 3.1 defaults to `SYNTH_STRATEGY` `DELAY 4`, which is why the
-  layout runs on main failed placement (144 % on 2026-11-22). `src/config.json` now sets `AREA 0` and excludes
+  recent layout runs on main failed placement at ~144 %. `src/config.json` now sets `AREA 0` and excludes
   I/O pad cells: 0.786 mm² of cells, placement passes at 74 % fill, but routing is ~3× over
   capacity in hot spots and hold buffers do not fit. **The full design does not fit 8×4 tiles;
   it needs ~0.10–0.15 mm² less (owner decision, options in `docs/area.md`).**
