@@ -11,11 +11,16 @@
 
   "//": "Here are some of the variables you may want to change:",
 
-  "//": "PL_TARGET_DENSITY_PCT - You can increase this if Global Placement fails with error GPL-0302.",
-  "//": "Users have reported that values up to 80 worked well for them.",
-  "PL_TARGET_DENSITY_PCT": 60,
+  "//": "PL_TARGET_DENSITY_PCT is left unset: LibreLane then uses the synthesized utilization + 10 %.",
+  "//": "A fixed 60 % is below this design's utilization (GPL-0302).",
 
-  "//": "SYNTH_STRATEGY stays at the default (AREA 0): DELAY 1 made the slow corner worse (-10 ns vs -0.07 ns).",
+  "//": "SYNTH_STRATEGY: LibreLane 3.1's default is DELAY 4, not AREA 0. On this design DELAY 4 added",
+  "//": "~0.52 mm² of ABC buffers (1.46 mm² of cells, 144 % of the core). AREA strategies do not buffer;",
+  "//": "the resizer repairs only the paths that need it after placement.",
+  "SYNTH_STRATEGY": "AREA 0",
+
+  "//": "ABC also mapped 5 buffers onto IHP I/O pad cells (IOPadOut4mA, 14,400 µm² each). Never use them.",
+  "EXTRA_EXCLUDED_CELLS": ["sg13cmos5l_IOPad*"],
 
   "//": "CLOCK_PERIOD - Increase this in case you are getting setup time violations.",
   "//": "The value is in nanoseconds, so 20ns == 50MHz.",
