@@ -1,7 +1,8 @@
 // Reference model for the firmware testbench: wraps the UPSTREAM Ibex
 // SystemVerilog (deps/ibex) under the converted core's module name.
 //   default:     same parameters as src/ibex_small.v ("small": RV32IMC,
-//                RV32MFast, FF regfile, everything else at its default)
+//                RV32MSlow, plain C (Zca), latch regfile, everything else at
+//                its default; see scripts/ibex_flow.py)
 //   IBEX_MICRO:  the "micro" fallback (RV32EC, no M, FF regfile), as in
 //                scripts/ibex_flow.py
 // Built by `test/fw/build_tb.sh ref` / `ref_micro`.
@@ -42,7 +43,7 @@ module ibex_small_top (
   ibex_top #(.RV32E(1'b1), .RV32M(ibex_pkg::RV32MNone), .RV32B(ibex_pkg::RV32BNone),
              .RegFile(ibex_pkg::RegFileFF)) u_ibex (.*);
 `else
-  ibex_top #(.RV32E(1'b0), .RV32M(ibex_pkg::RV32MFast), .RV32B(ibex_pkg::RV32BNone),
-             .RegFile(ibex_pkg::RegFileFF)) u_ibex (.*);
+  ibex_top #(.RV32E(1'b0), .RV32M(ibex_pkg::RV32MSlow), .RV32B(ibex_pkg::RV32BNone),
+             .RV32ZC(ibex_pkg::RV32Zca), .RegFile(ibex_pkg::RegFileLatch)) u_ibex (.*);
 `endif
 endmodule

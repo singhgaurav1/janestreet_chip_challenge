@@ -2,7 +2,7 @@
  * Copyright (c) 2026 singhgaurav1
  * SPDX-License-Identifier: Apache-2.0
  *
- * Small synchronous FIFO (flop based) for the Protocol Engine TX/RX paths.
+ * Small synchronous FIFO (clock-gated flops) for the Protocol Engine TX/RX paths.
  * One push and one pop per cycle. ALLOW_PUSH_WHEN_POP lets a push into a full
  * FIFO succeed when a pop happens in the same cycle (the CPU side of the TX
  * FIFO relies on it; see docs/pe_isa.md section 4 for the ordering rules).
@@ -42,7 +42,21 @@ module pe_fifo #(
   assign empty = (cnt == 0);
   assign full  = (cnt == DEPTH[AW:0]);
 
-  always @(posedge clk) if (do_push) mem[wr] <= wdata;
+  // Storage: one clock gate per word instead of an enable mux on every bit.
+  // A push in cycle N clocks only word `wr` at the end of the cycle, as before.
+  // The reset only gives the words a defined value (no tie cell per flop).
+  genvar g;
+  generate
+    for (g = 0; g < DEPTH; g = g + 1) begin : gen_word
+      wire gclk;
+      cell_clock_gate u_cg (
+          .clk_i(clk), .en_i(do_push & (wr == g)), .test_en_i(1'b0), .clk_o(gclk)
+      );
+      always @(posedge gclk or negedge rst_n)
+        if (!rst_n) mem[g] <= {WIDTH{1'b0}};
+        else        mem[g] <= wdata;
+    end
+  endgenerate
 
   always @(posedge clk or negedge rst_n)
     if (!rst_n) begin

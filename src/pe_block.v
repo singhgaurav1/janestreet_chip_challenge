@@ -74,8 +74,8 @@ module pe_block #(
   localparam [31:0] M_CLKDIV = 32'hFFFF_FF00, M_EXEC   = 32'h3FFF_FFFF,
                     M_SHIFT  = 32'h0000_3FFF, M_PIN    = 32'h1FFF_FFFF,
                     M_ASSIST = 32'h01FF_FFFF;
-  reg [31:0] r_clkdiv [0:3], r_exec [0:3], r_shift [0:3], r_pin [0:3];
-  reg [31:0] r_assist [0:3], r_poly [0:3], r_timing [0:3];
+  wire [31:0] r_clkdiv [0:3], r_exec [0:3], r_shift [0:3], r_pin [0:3];
+  wire [31:0] r_assist [0:3], r_poly [0:3], r_timing [0:3];
   reg [3:0]  r_en;
   reg [3:0]  txovf, rxunf;           // sticky CPU-side FIFO errors (STATUS[17], [18])
 
@@ -103,10 +103,18 @@ module pe_block #(
 
   wire [31:0] pins = {8'h00, pad_out[23:16], sync2};
 
-  // ---- instruction memory: 64 x 16 flops, one clock gate per word ---------
-  // A write enables exactly one word's clock, so the word flops need no
-  // enable mux and the array draws no clock power when idle.
+  // ---- instruction memory: 64 x 16 latches, one clock gate per word --------
+  // A write in cycle N opens one word's clock gate for the first (high) half
+  // of cycle N+1, and that word's latches copy imem_wdata_q, which holds the
+  // written value from the same clock edge on. Readers therefore see the new
+  // word from cycle N+1, exactly as with flops, at about 60 % of the area and
+  // with no enable muxes or tie cells. The latches close on the falling edge,
+  // long before imem_wdata_q can change again.
   wire imem_wr = wr & (addr[11:8] == 4'h4);
+  reg [15:0] imem_wdata_q;
+  always @(posedge clk or negedge rst_n)
+    if (!rst_n) imem_wdata_q <= 16'h0;
+    else        imem_wdata_q <= wdata[15:0];
   generate
     for (g = 0; g < 64; g = g + 1) begin : gen_imem
       wire       gclk;
@@ -114,8 +122,38 @@ module pe_block #(
       cell_clock_gate u_cg (
           .clk_i(clk), .en_i(imem_wr & (addr[7:2] == g)), .test_en_i(1'b0), .clk_o(gclk)
       );
-      always @(posedge gclk) word <= wdata[15:0];
+      // Non-blocking, so in simulation the latch updates after every flop has
+      // sampled the old word at this edge (as the real cell does, a gate delay
+      // after the edge).
+      /* verilator lint_off LATCH */
+      /* verilator lint_off COMBDLY */
+      always @* if (gclk) word <= imem_wdata_q;
+      /* verilator lint_on COMBDLY */
+      /* verilator lint_on LATCH */
       assign imem[g] = word;
+    end
+  endgenerate
+
+  // ---- engine configuration registers --------------------------------------
+  // Written only by the CPU, so each register has its own clock gate instead
+  // of an enable mux on every bit (same behaviour, ~744 fewer muxes).
+  generate
+    for (g = 0; g < 4; g = g + 1) begin : gen_cfg
+      wire w = wr & is_eng & (eng_sel == g);
+      pe_cfg_reg #(.RESET(RST_CLKDIV),    .MASK(M_CLKDIV)) u_clkdiv (
+          .clk(clk), .rst_n(rst_n), .we(w & (eng_reg == 6'h01)), .d(wdata), .q(r_clkdiv[g]));
+      pe_cfg_reg #(.RESET(RST_EXECCTRL),  .MASK(M_EXEC))   u_exec (
+          .clk(clk), .rst_n(rst_n), .we(w & (eng_reg == 6'h02)), .d(wdata), .q(r_exec[g]));
+      pe_cfg_reg #(.RESET(RST_SHIFTCTRL), .MASK(M_SHIFT))  u_shift (
+          .clk(clk), .rst_n(rst_n), .we(w & (eng_reg == 6'h03)), .d(wdata), .q(r_shift[g]));
+      pe_cfg_reg #(.RESET(RST_PINCTRL),   .MASK(M_PIN))    u_pin (
+          .clk(clk), .rst_n(rst_n), .we(w & (eng_reg == 6'h04)), .d(wdata), .q(r_pin[g]));
+      pe_cfg_reg #(.RESET(RST_ASSIST),    .MASK(M_ASSIST)) u_assist (
+          .clk(clk), .rst_n(rst_n), .we(w & (eng_reg == 6'h05)), .d(wdata), .q(r_assist[g]));
+      pe_cfg_reg #(.RESET(RST_CRC_POLY),  .MASK(32'hFFFF_FFFF)) u_poly (
+          .clk(clk), .rst_n(rst_n), .we(w & (eng_reg == 6'h06)), .d(wdata), .q(r_poly[g]));
+      pe_cfg_reg #(.RESET(RST_TIMING),    .MASK(32'hFFFF_FFFF)) u_timing (
+          .clk(clk), .rst_n(rst_n), .we(w & (eng_reg == 6'h07)), .d(wdata), .q(r_timing[g]));
     end
   endgenerate
 
@@ -124,11 +162,13 @@ module pe_block #(
   wire [7:0]  e_fset [0:3], e_fclr [0:3];
   wire [31:0] e_status [0:3], e_rxf [0:3];
   wire [5:0]  e_iaddr [0:3];
+  wire [15:0] e_instr [0:3];        // each engine's fetched word (its imem read port)
   wire [3:0]  e_drop;
 
   generate
     for (g = 0; g < 4; g = g + 1) begin : gen_eng
       wire sel = is_eng & (eng_sel == g);
+      assign e_instr[g] = imem[e_iaddr[g]];
       pe_engine #(.ENGINE_ID(g)) u_eng (
           .clk(clk), .rst_n(rst_n),
           .cfg_clkdiv(r_clkdiv[g]), .cfg_execctrl(r_exec[g]), .cfg_shiftctrl(r_shift[g]),
@@ -142,7 +182,7 @@ module pe_block #(
           .cpu_serr_clr(wr & sel & (eng_reg == 6'h0B) & wdata[6]),
           .cpu_ovf_clr(wr & sel & (eng_reg == 6'h0B) & wdata[7]),
           .status(e_status[g]),
-          .imem_addr(e_iaddr[g]), .imem_data(imem[e_iaddr[g]]),
+          .imem_addr(e_iaddr[g]), .imem_data(e_instr[g]),
           .pins(pins), .flags(flags),
           .out_we(e_out_we[g]), .out_val(e_out_val[g]), .oe_we(e_oe_we[g]), .oe_val(e_oe_val[g]),
           .flag_set(e_fset[g]), .flag_clr(e_fclr[g])
@@ -207,11 +247,6 @@ module pe_block #(
   // ---- sequential: registers, imem, shared state -------------------------
   always @(posedge clk or negedge rst_n) begin
     if (!rst_n) begin
-      for (i = 0; i < 4; i = i + 1) begin
-        r_clkdiv[i] <= RST_CLKDIV; r_exec[i] <= RST_EXECCTRL; r_shift[i] <= RST_SHIFTCTRL;
-        r_pin[i] <= RST_PINCTRL; r_assist[i] <= RST_ASSIST; r_poly[i] <= RST_CRC_POLY;
-        r_timing[i] <= RST_TIMING;
-      end
       r_en    <= 4'h0;
       txovf   <= 4'h0;
       rxunf   <= 4'h0;
@@ -244,13 +279,7 @@ module pe_block #(
         if (is_eng) begin
           case (eng_reg)
             6'h00: r_en[eng_sel] <= wdata[0];
-            6'h01: r_clkdiv[eng_sel] <= wdata & M_CLKDIV;
-            6'h02: r_exec[eng_sel] <= wdata & M_EXEC;
-            6'h03: r_shift[eng_sel] <= wdata & M_SHIFT;
-            6'h04: r_pin[eng_sel] <= wdata & M_PIN;
-            6'h05: r_assist[eng_sel] <= wdata & M_ASSIST;
-            6'h06: r_poly[eng_sel] <= wdata;
-            6'h07: r_timing[eng_sel] <= wdata;
+            // 0x01-0x07: configuration registers (gen_cfg above)
             6'h0B: begin
               if (wdata[17]) txovf[eng_sel] <= 1'b0;
               if (wdata[18]) rxunf[eng_sel] <= 1'b0;
@@ -297,7 +326,8 @@ module pe_block #(
             6'h05: rdata <= r_assist[eng_sel];
             6'h06: rdata <= r_poly[eng_sel];
             6'h07: rdata <= r_timing[eng_sel];
-            6'h08: rdata <= {16'h0, imem[e_iaddr[eng_sel]]};
+            // the engine's own fetch port, not a fifth 64:1 read port
+            6'h08: rdata <= {16'h0, e_instr[eng_sel]};
             6'h0A: rdata <= (e_status[eng_sel][15:12] != 4'h0) ? e_rxf[eng_sel] : 32'h0;
             6'h0B: rdata <= e_status[eng_sel] | {13'h0, rxunf[eng_sel], txovf[eng_sel], 17'h0};
             default: rdata <= 32'h0;
@@ -337,4 +367,23 @@ module pe_block #(
       assign pad_sys[g-8] = (owner[g] == 3'd5);
     end
   endgenerate
+endmodule
+
+// One CPU-written configuration register: a clock gate instead of an enable
+// mux per bit. Bits outside MASK are constant 0 and removed in synthesis.
+module pe_cfg_reg #(
+    parameter [31:0] RESET = 32'h0,
+    parameter [31:0] MASK  = 32'hFFFF_FFFF
+) (
+    input  wire        clk,
+    input  wire        rst_n,
+    input  wire        we,
+    input  wire [31:0] d,
+    output reg  [31:0] q
+);
+  wire gclk;
+  cell_clock_gate u_cg (.clk_i(clk), .en_i(we), .test_en_i(1'b0), .clk_o(gclk));
+  always @(posedge gclk or negedge rst_n)
+    if (!rst_n) q <= RESET & MASK;
+    else        q <= d & MASK;
 endmodule
