@@ -33,6 +33,15 @@ the ISA or the engine count (options below).
 | Setup after CTS (slow corner, 16.67 ns) | WNS −8.4 ns, 3,234 failing endpoints |
 | End | the setup repair ran for 5 h 45 min (WNS −4.5 ns at iteration 500) and GitHub stopped the job at its 6-hour limit |
 
+**Routability check without timing repair (run 48940264679, branch `exp/route-only`):**
+global routing finished congested. Routing demand is 116 % of the available tracks
+(Metal2 108 %, Metal3 140 %, Metal4 94 %; 131k overflow), and detailed routing
+stopped at once (`DRT-0218`, guides left unconnected by the overflow). Even
+without timing repair, the flow added 0.060 mm² of slew/fanout buffers and
+0.046 mm² of clock buffers (0.820 mm² of cells in total). Bringing demand to
+~85 % of supply means about 30 % less wiring, i.e. roughly 0.2 mm² less
+logic (estimate, assuming wiring scales with logic).
+
 So the 10 % cut helps but does not make the chip routable, and 60 MHz at the
 slow corner is far off. The flow routes signals on Metal2–Metal4 only
 (`set_routing_layers -signal Metal2-Metal4` in the log), which usually limits
