@@ -29,12 +29,17 @@ IBEX = "deps/ibex"
 PRIM = f"{IBEX}/vendor/lowrisc_ip/ip"
 
 # Ibex top-level parameters per configuration (everything else at its default:
-# BaseIsa RV32I, RV32ZC Zca+Zcb+Zcmp, no PMP, no icache, no SecureIbex).
+# BaseIsa RV32I, RV32ZC Zca+Zcb+Zcmp unless set, no PMP, no icache, no SecureIbex).
 CONFIGS = {
     "micro": {"RV32E": "1", "RV32M": "ibex_pkg::RV32MNone", "RV32B": "ibex_pkg::RV32BNone",
               "RegFile": "ibex_pkg::RegFileFF"},
-    "small": {"RV32E": "0", "RV32M": "ibex_pkg::RV32MFast", "RV32B": "ibex_pkg::RV32BNone",
-              "RegFile": "ibex_pkg::RegFileFF"},
+    # small = RV32IMC. Area-trimmed 2026-12-12 without changing what firmware can run:
+    #   RV32MSlow     iterative multiplier (-20k um2; same instructions, MUL takes more cycles)
+    #   RV32Zca       plain C only (-5k um2; GCC rv32imc emits nothing from Zcb/Zcmp)
+    # Not RegFileLatch (-33k um2): upstream says it cannot be simulated with Verilator, and it
+    # fails our Icarus and Verilator tests too, so the firmware sign-off could not cover it.
+    "small": {"RV32E": "0", "RV32M": "ibex_pkg::RV32MSlow", "RV32B": "ibex_pkg::RV32BNone",
+              "RV32ZC": "ibex_pkg::RV32Zca", "RegFile": "ibex_pkg::RegFileFF"},
 }
 
 PKGS = [f"{PRIM}/prim/rtl/prim_util_pkg.sv", f"{PRIM}/prim/rtl/prim_mubi_pkg.sv",
@@ -84,6 +89,10 @@ def clean_names(modules: list[str], prefix: str) -> dict[str, str]:
         count[base] = count.get(base, 0) + 1
     out = {}
     for m, base, path in parsed:
+        if base == "prim_clock_gating":
+            # identical, parameterless: every instance maps to one shared module
+            out[m] = f"{prefix}__prim_clock_gating"
+            continue
         if base == "ibex_top":
             new = f"{prefix}_top"
         else:
@@ -94,6 +103,17 @@ def clean_names(modules: list[str], prefix: str) -> dict[str, str]:
         assert new not in out.values(), new
         out[m] = new
     return out
+
+
+def rename_script(renames: dict[str, str]) -> str:
+    """Yosys commands for the renames; modules mapped to an already used name
+    (the shared clock gate) have their instances retargeted and are deleted."""
+    seen, out = set(), []
+    for old, new in renames.items():
+        out.append(f"chtype -map {old} {new}\n")
+        out.append(f"delete {old}\n" if new in seen else f"rename {old} {new}\n")
+        seen.add(new)
+    return "".join(out)
 
 
 def substitute_clock_gate(text: str, prefix: str) -> str:
@@ -136,7 +156,7 @@ write_rtlil {il.relative_to(ROOT)}
     dst = ROOT / "src" / f"{prefix}.v"
     tmp = OUT / f"{prefix}.v"
     yosys(f"read_rtlil {il.relative_to(ROOT)}\n"
-          + "".join(f"chtype -map {old} {new}\nrename {old} {new}\n" for old, new in renames.items())
+          + rename_script(renames)
           + f"hierarchy -top {prefix}_top\ncheck -assert\n"
           + f"write_verilog -noattr {tmp.relative_to(ROOT)}\n", f"convert_{cfg}_2")
     body = substitute_clock_gate(tmp.read_text(), prefix)

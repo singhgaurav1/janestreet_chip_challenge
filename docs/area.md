@@ -1,5 +1,54 @@
 # Area budget (2026-11-18, budget raised 2026-11-21)
 
+## Area cuts that keep every function (2026-12-12)
+
+Measured with `syn/chip/synth_chip.sh flat`, which reproduces the layout
+flow's synthesis (0.793 vs 0.786 mm² on the same RTL, same 1,821 tie cells).
+**0.793 → 0.712 mm² of cells (−10 %)**; tie cells 1,821 → 275.
+
+| Change | Saves | Why it keeps behaviour |
+|---|---|---|
+| PE instruction memory in latches behind the per-word clock gates, written from a staging flop | ~26k µm² (latch 30.8 vs flop 49.0 µm², no tie cell) | The latch opens in the first half of the cycle after the write and copies the staging flop, so readers see the new word from the next cycle, as with flops |
+| PE configuration registers: one clock gate per register | ~13k µm² (744 enable muxes) | Same register, written on the same edge |
+| PE FIFO words: one clock gate per word, with reset | ~9k µm² (8 FIFOs, 5.3k → 4.1k each) | Same storage; the reset only defines the power-up value |
+| INSTR read (engine register 0x08) uses the engine's own fetch port | 8.4k µm² (measured alone) | Same value: `imem[ORIGIN + PC]` of that engine |
+| Ibex `RV32MSlow` | 19k µm² | Same instructions; a multiply takes more cycles |
+| Ibex `RV32Zca` | 6k µm² | GCC's rv32imc emits plain C only, never Zcb/Zcmp |
+
+PE block 182k → 113k µm² (hierarchical synthesis). Ibex keeps the flop register file: the latch one
+(−33k µm²) failed our Icarus and Verilator firmware tests, and upstream says it
+cannot be simulated with Verilator, so the firmware sign-off could not cover it.
+
+Biggest remaining blocks: 4 engines × ~86k µm², PE block 113k (mostly the five
+64:1 instruction read ports), Ibex register file 94k. Further cuts there change
+the ISA or the engine count (options below).
+
+**Layout run with these cuts (GitHub run 48903540062):**
+
+| Step | Result |
+|---|---|
+| Synthesis | 0.714 mm² of cells (was 0.786) |
+| Placement | 76 % after detailed placement, 79.5 % after CTS (78 % as the global placer counts it) |
+| Routing estimate | still 31–37 % of routing tiles over capacity, worst 0.5 % at 2.3–3.1× (total overflow 2,348 → 1,696) |
+| Setup after CTS (slow corner, 16.67 ns) | WNS −8.4 ns, 3,234 failing endpoints |
+| End | the setup repair ran for 5 h 45 min (WNS −4.5 ns at iteration 500) and GitHub stopped the job at its 6-hour limit |
+
+**Routability check without timing repair (run 48940264679, branch `exp/route-only`):**
+global routing finished congested. Routing demand is 116 % of the available tracks
+(Metal2 108 %, Metal3 140 %, Metal4 94 %; 131k overflow), and detailed routing
+stopped at once (`DRT-0218`, guides left unconnected by the overflow). Even
+without timing repair, the flow added 0.060 mm² of slew/fanout buffers and
+0.046 mm² of clock buffers (0.820 mm² of cells in total). Bringing demand to
+~85 % of supply means about 30 % less wiring, i.e. roughly 0.2 mm² less
+logic (estimate, assuming wiring scales with logic).
+
+So the 10 % cut helps but does not make the chip routable, and 60 MHz at the
+slow corner is far off. The flow routes signals on Metal2–Metal4 only
+(`set_routing_layers -signal Metal2-Metal4` in the log), which usually limits
+fill to ~50 % (estimate). Reaching that needs
+~0.18 mm² less logic: Ibex `micro` plus 3 engines, or `micro` plus the ISA
+trims and more (owner and architecting decisions, table below).
+
 ## First full-chip layout run (2026-12-11): places, does not route
 
 GitHub run 48861684043 on `rtl/full-chip-layout` (everything on main: Ibex
