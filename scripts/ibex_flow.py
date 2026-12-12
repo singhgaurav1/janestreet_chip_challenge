@@ -33,12 +33,13 @@ PRIM = f"{IBEX}/vendor/lowrisc_ip/ip"
 CONFIGS = {
     "micro": {"RV32E": "1", "RV32M": "ibex_pkg::RV32MNone", "RV32B": "ibex_pkg::RV32BNone",
               "RegFile": "ibex_pkg::RegFileFF"},
-    # small = RV32IMC. Area-trimmed 2026-12-11 without changing what firmware can run:
-    #   RegFileLatch  latch register file (-33k um2; written via a staging flop, read as before)
+    # small = RV32IMC. Area-trimmed 2026-12-12 without changing what firmware can run:
     #   RV32MSlow     iterative multiplier (-20k um2; same instructions, MUL takes more cycles)
     #   RV32Zca       plain C only (-5k um2; GCC rv32imc emits nothing from Zcb/Zcmp)
+    # Not RegFileLatch (-33k um2): upstream says it cannot be simulated with Verilator, and it
+    # fails our Icarus and Verilator tests too, so the firmware sign-off could not cover it.
     "small": {"RV32E": "0", "RV32M": "ibex_pkg::RV32MSlow", "RV32B": "ibex_pkg::RV32BNone",
-              "RV32ZC": "ibex_pkg::RV32Zca", "RegFile": "ibex_pkg::RegFileLatch"},
+              "RV32ZC": "ibex_pkg::RV32Zca", "RegFile": "ibex_pkg::RegFileFF"},
 }
 
 PKGS = [f"{PRIM}/prim/rtl/prim_util_pkg.sv", f"{PRIM}/prim/rtl/prim_mubi_pkg.sv",

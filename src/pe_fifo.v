@@ -28,7 +28,7 @@ module pe_fifo #(
     output wire             empty,
     output wire             full
 );
-  reg [WIDTH-1:0] mem [0:DEPTH-1];
+  wire [WIDTH-1:0] mem [0:DEPTH-1];
   reg [AW-1:0]    rd, wr;
   reg [AW:0]      cnt;
 
@@ -52,9 +52,11 @@ module pe_fifo #(
       cell_clock_gate u_cg (
           .clk_i(clk), .en_i(do_push & (wr == g)), .test_en_i(1'b0), .clk_o(gclk)
       );
+      reg [WIDTH-1:0] word;
       always @(posedge gclk or negedge rst_n)
-        if (!rst_n) mem[g] <= {WIDTH{1'b0}};
-        else        mem[g] <= wdata;
+        if (!rst_n) word <= {WIDTH{1'b0}};
+        else        word <= wdata;
+      assign mem[g] = word;
     end
   endgenerate
 

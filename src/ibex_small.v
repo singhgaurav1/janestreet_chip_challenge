@@ -2,7 +2,7 @@
 //
 // Source:     lowRISC Ibex 3d524f19ee8e464b3fb0e29c77dc9ff45934815a (https://github.com/lowRISC/ibex), Apache-2.0
 // Top:        ibex_top, renamed ibex_small_top; submodules ibex_small__*
-// Parameters: RV32E=0, RV32M=ibex_pkg::RV32MSlow, RV32B=ibex_pkg::RV32BNone, RV32ZC=ibex_pkg::RV32Zca, RegFile=ibex_pkg::RegFileLatch; all others at their defaults
+// Parameters: RV32E=0, RV32M=ibex_pkg::RV32MSlow, RV32B=ibex_pkg::RV32BNone, RV32ZC=ibex_pkg::RV32Zca, RegFile=ibex_pkg::RegFileFF; all others at their defaults
 // Generator:  scripts/ibex_flow.py convert small   (yosys-slang, hierarchy kept)
 // Proof:      scripts/ibex_flow.py equiv small     (formal equivalence with the SV sources)
 // Needs:      src/pemu_cells.v (cell_clock_gate replaces prim_clock_gating's latch + AND)
@@ -5575,11 +5575,11 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0226_;
   wire _0227_;
   wire _0228_;
-  wire _0229_;
+  wire [30:0] _0229_;
   wire _0230_;
-  wire _0231_;
+  wire [30:0] _0231_;
   wire _0232_;
-  wire _0233_;
+  wire [28:0] _0233_;
   wire _0234_;
   wire _0235_;
   wire _0236_;
@@ -5605,15 +5605,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0256_;
   wire _0257_;
   wire _0258_;
-  wire [30:0] _0259_;
+  wire _0259_;
   wire _0260_;
-  wire [30:0] _0261_;
+  wire _0261_;
   wire _0262_;
-  wire [30:0] _0263_;
+  wire _0263_;
   wire _0264_;
-  wire [30:0] _0265_;
+  wire _0265_;
   wire _0266_;
-  wire [28:0] _0267_;
+  wire _0267_;
   wire _0268_;
   wire _0269_;
   wire _0270_;
@@ -5624,15 +5624,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0275_;
   wire _0276_;
   wire _0277_;
-  wire _0278_;
+  wire [30:0] _0278_;
   wire _0279_;
-  wire _0280_;
+  wire [30:0] _0280_;
   wire _0281_;
-  wire _0282_;
+  wire [30:0] _0282_;
   wire _0283_;
-  wire _0284_;
+  wire [30:0] _0284_;
   wire _0285_;
-  wire _0286_;
+  wire [28:0] _0286_;
   wire _0287_;
   wire _0288_;
   wire _0289_;
@@ -5655,15 +5655,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0306_;
   wire _0307_;
   wire _0308_;
-  wire [30:0] _0309_;
+  wire _0309_;
   wire _0310_;
-  wire [30:0] _0311_;
+  wire _0311_;
   wire _0312_;
-  wire [30:0] _0313_;
+  wire _0313_;
   wire _0314_;
-  wire [30:0] _0315_;
+  wire _0315_;
   wire _0316_;
-  wire [28:0] _0317_;
+  wire _0317_;
   wire _0318_;
   wire _0319_;
   wire _0320_;
@@ -5683,15 +5683,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0334_;
   wire _0335_;
   wire _0336_;
-  wire _0337_;
+  wire [30:0] _0337_;
   wire _0338_;
-  wire _0339_;
+  wire [30:0] _0339_;
   wire _0340_;
-  wire _0341_;
+  wire [30:0] _0341_;
   wire _0342_;
-  wire _0343_;
+  wire [30:0] _0343_;
   wire _0344_;
-  wire _0345_;
+  wire [28:0] _0345_;
   wire _0346_;
   wire _0347_;
   wire _0348_;
@@ -5706,15 +5706,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0357_;
   wire _0358_;
   wire _0359_;
-  wire [30:0] _0360_;
+  wire _0360_;
   wire _0361_;
-  wire [30:0] _0362_;
+  wire _0362_;
   wire _0363_;
-  wire [30:0] _0364_;
+  wire _0364_;
   wire _0365_;
-  wire [30:0] _0366_;
+  wire _0366_;
   wire _0367_;
-  wire [28:0] _0368_;
+  wire _0368_;
   wire _0369_;
   wire _0370_;
   wire _0371_;
@@ -5733,15 +5733,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0384_;
   wire _0385_;
   wire _0386_;
-  wire _0387_;
+  wire [30:0] _0387_;
   wire _0388_;
-  wire _0389_;
+  wire [30:0] _0389_;
   wire _0390_;
-  wire _0391_;
+  wire [30:0] _0391_;
   wire _0392_;
-  wire _0393_;
+  wire [30:0] _0393_;
   wire _0394_;
-  wire _0395_;
+  wire [28:0] _0395_;
   wire _0396_;
   wire _0397_;
   wire _0398_;
@@ -5760,15 +5760,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0411_;
   wire _0412_;
   wire _0413_;
-  wire [30:0] _0414_;
+  wire _0414_;
   wire _0415_;
-  wire [30:0] _0416_;
+  wire _0416_;
   wire _0417_;
-  wire [30:0] _0418_;
+  wire _0418_;
   wire _0419_;
-  wire [30:0] _0420_;
+  wire _0420_;
   wire _0421_;
-  wire [28:0] _0422_;
+  wire _0422_;
   wire _0423_;
   wire _0424_;
   wire _0425_;
@@ -5785,15 +5785,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0436_;
   wire _0437_;
   wire _0438_;
-  wire _0439_;
+  wire [30:0] _0439_;
   wire _0440_;
-  wire _0441_;
+  wire [30:0] _0441_;
   wire _0442_;
-  wire _0443_;
+  wire [30:0] _0443_;
   wire _0444_;
-  wire _0445_;
+  wire [30:0] _0445_;
   wire _0446_;
-  wire _0447_;
+  wire [28:0] _0447_;
   wire _0448_;
   wire _0449_;
   wire _0450_;
@@ -5813,15 +5813,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0464_;
   wire _0465_;
   wire _0466_;
-  wire [30:0] _0467_;
+  wire _0467_;
   wire _0468_;
-  wire [30:0] _0469_;
+  wire _0469_;
   wire _0470_;
-  wire [30:0] _0471_;
+  wire _0471_;
   wire _0472_;
-  wire [30:0] _0473_;
+  wire _0473_;
   wire _0474_;
-  wire [28:0] _0475_;
+  wire _0475_;
   wire _0476_;
   wire _0477_;
   wire _0478_;
@@ -5838,15 +5838,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0489_;
   wire _0490_;
   wire _0491_;
-  wire _0492_;
+  wire [30:0] _0492_;
   wire _0493_;
-  wire _0494_;
+  wire [30:0] _0494_;
   wire _0495_;
-  wire _0496_;
+  wire [30:0] _0496_;
   wire _0497_;
-  wire _0498_;
+  wire [30:0] _0498_;
   wire _0499_;
-  wire _0500_;
+  wire [28:0] _0500_;
   wire _0501_;
   wire _0502_;
   wire _0503_;
@@ -5872,17 +5872,17 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0523_;
   wire _0524_;
   wire _0525_;
-  wire [30:0] _0526_;
+  wire _0526_;
   wire _0527_;
-  wire [30:0] _0528_;
+  wire _0528_;
   wire _0529_;
-  wire [30:0] _0530_;
+  wire _0530_;
   wire _0531_;
-  wire [30:0] _0532_;
+  wire _0532_;
   wire _0533_;
-  wire [28:0] _0534_;
+  wire _0534_;
   wire _0535_;
-  wire _0536_;
+  wire [1:0] _0536_;
   wire _0537_;
   wire _0538_;
   wire _0539_;
@@ -5896,11 +5896,11 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0547_;
   wire _0548_;
   wire _0549_;
-  wire _0550_;
+  wire [6:0] _0550_;
   wire _0551_;
-  wire _0552_;
+  wire [31:0] _0552_;
   wire _0553_;
-  wire _0554_;
+  wire [2:0] _0554_;
   wire _0555_;
   wire _0556_;
   wire _0557_;
@@ -5908,87 +5908,87 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0559_;
   wire _0560_;
   wire _0561_;
-  wire _0562_;
-  wire _0563_;
-  wire _0564_;
+  wire [1:0] _0562_;
+  wire [1:0] _0563_;
+  wire [1:0] _0564_;
   wire _0565_;
   wire _0566_;
   wire _0567_;
   wire _0568_;
   wire _0569_;
-  wire _0570_;
-  wire _0571_;
+  wire [1:0] _0570_;
+  wire [1:0] _0571_;
   wire _0572_;
   wire _0573_;
   wire _0574_;
   wire _0575_;
-  wire [30:0] _0576_;
-  wire _0577_;
-  wire [30:0] _0578_;
+  wire [31:0] _0576_;
+  wire [31:0] _0577_;
+  wire _0578_;
   wire _0579_;
-  wire [30:0] _0580_;
-  wire _0581_;
-  wire [30:0] _0582_;
+  wire [6:0] _0580_;
+  wire [6:0] _0581_;
+  wire _0582_;
   wire _0583_;
-  wire [28:0] _0584_;
-  wire _0585_;
+  wire [31:0] _0584_;
+  wire [31:0] _0585_;
   wire _0586_;
   wire _0587_;
-  wire _0588_;
-  wire _0589_;
+  wire [3:0] _0588_;
+  wire [3:0] _0589_;
   wire _0590_;
   wire _0591_;
   wire _0592_;
-  wire _0593_;
+  wire [1:0] _0593_;
   wire _0594_;
   wire _0595_;
-  wire _0596_;
+  wire [31:0] _0596_;
   wire _0597_;
-  wire _0598_;
-  wire _0599_;
+  wire [2:0] _0598_;
+  wire [1:0] _0599_;
   wire _0600_;
-  wire _0601_;
+  wire [31:0] _0601_;
   wire _0602_;
-  wire _0603_;
+  wire [6:0] _0603_;
   wire _0604_;
-  wire _0605_;
+  wire [31:0] _0605_;
   wire _0606_;
-  wire _0607_;
+  wire [3:0] _0607_;
   wire _0608_;
-  wire _0609_;
+  wire [31:0] _0609_;
   wire _0610_;
   wire _0611_;
   wire _0612_;
   wire _0613_;
-  wire _0614_;
-  wire _0615_;
+  wire [1:0] _0614_;
+  wire [1:0] _0615_;
   wire _0616_;
-  wire _0617_;
-  wire _0618_;
+  wire [1:0] _0617_;
+  wire [1:0] _0618_;
   wire _0619_;
   wire _0620_;
   wire _0621_;
-  wire _0622_;
+  wire [7:0] _0622_;
   wire _0623_;
-  wire _0624_;
-  wire _0625_;
+  wire [31:0] _0624_;
+  wire [30:0] _0625_;
   wire _0626_;
-  wire _0627_;
+  wire [31:0] _0627_;
   wire [30:0] _0628_;
   wire _0629_;
-  wire [30:0] _0630_;
+  wire _0630_;
   wire _0631_;
-  wire [30:0] _0632_;
+  wire _0632_;
   wire _0633_;
-  wire [30:0] _0634_;
+  wire _0634_;
   wire _0635_;
-  wire [28:0] _0636_;
+  wire _0636_;
   wire _0637_;
   wire _0638_;
   wire _0639_;
   wire _0640_;
   wire _0641_;
-  wire _0642_;
+  wire [31:0] _0642_;
   wire _0643_;
   wire _0644_;
   wire _0645_;
@@ -6004,7 +6004,7 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0655_;
   wire _0656_;
   wire _0657_;
-  wire _0658_;
+  wire [5:0] _0658_;
   wire _0659_;
   wire _0660_;
   wire _0661_;
@@ -6012,30 +6012,30 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0663_;
   wire _0664_;
   wire _0665_;
-  wire _0666_;
+  wire [30:0] _0666_;
   wire _0667_;
-  wire _0668_;
+  wire [30:0] _0668_;
   wire _0669_;
-  wire _0670_;
+  wire [30:0] _0670_;
   wire _0671_;
-  wire _0672_;
+  wire [30:0] _0672_;
   wire _0673_;
-  wire _0674_;
+  wire [28:0] _0674_;
   wire _0675_;
   wire _0676_;
   wire _0677_;
   wire _0678_;
   wire _0679_;
   wire _0680_;
-  wire [30:0] _0681_;
+  wire _0681_;
   wire _0682_;
-  wire [30:0] _0683_;
+  wire _0683_;
   wire _0684_;
-  wire [30:0] _0685_;
+  wire _0685_;
   wire _0686_;
-  wire [30:0] _0687_;
+  wire _0687_;
   wire _0688_;
-  wire [28:0] _0689_;
+  wire _0689_;
   wire _0690_;
   wire _0691_;
   wire _0692_;
@@ -6056,7 +6056,7 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0707_;
   wire _0708_;
   wire _0709_;
-  wire _0710_;
+  wire [31:0] _0710_;
   wire _0711_;
   wire _0712_;
   wire _0713_;
@@ -6064,15 +6064,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0715_;
   wire _0716_;
   wire _0717_;
-  wire _0718_;
+  wire [30:0] _0718_;
   wire _0719_;
-  wire _0720_;
+  wire [30:0] _0720_;
   wire _0721_;
-  wire _0722_;
+  wire [30:0] _0722_;
   wire _0723_;
-  wire _0724_;
-  wire [1:0] _0725_;
-  wire _0726_;
+  wire [30:0] _0724_;
+  wire _0725_;
+  wire [28:0] _0726_;
   wire _0727_;
   wire _0728_;
   wire _0729_;
@@ -6085,11 +6085,11 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0736_;
   wire _0737_;
   wire _0738_;
-  wire [6:0] _0739_;
+  wire _0739_;
   wire _0740_;
-  wire [31:0] _0741_;
+  wire _0741_;
   wire _0742_;
-  wire [2:0] _0743_;
+  wire _0743_;
   wire _0744_;
   wire _0745_;
   wire _0746_;
@@ -6097,75 +6097,75 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0748_;
   wire _0749_;
   wire _0750_;
-  wire [1:0] _0751_;
-  wire [1:0] _0752_;
-  wire [1:0] _0753_;
+  wire _0751_;
+  wire _0752_;
+  wire _0753_;
   wire _0754_;
   wire _0755_;
   wire _0756_;
   wire _0757_;
   wire _0758_;
-  wire [1:0] _0759_;
-  wire [1:0] _0760_;
+  wire _0759_;
+  wire _0760_;
   wire _0761_;
   wire _0762_;
   wire _0763_;
-  wire _0764_;
-  wire [31:0] _0765_;
-  wire [31:0] _0766_;
+  wire [31:0] _0764_;
+  wire _0765_;
+  wire _0766_;
   wire _0767_;
   wire _0768_;
-  wire [6:0] _0769_;
-  wire [6:0] _0770_;
+  wire _0769_;
+  wire _0770_;
   wire _0771_;
-  wire _0772_;
-  wire [31:0] _0773_;
-  wire [31:0] _0774_;
+  wire [30:0] _0772_;
+  wire _0773_;
+  wire [30:0] _0774_;
   wire _0775_;
-  wire _0776_;
-  wire [3:0] _0777_;
-  wire [3:0] _0778_;
+  wire [30:0] _0776_;
+  wire _0777_;
+  wire [30:0] _0778_;
   wire _0779_;
-  wire _0780_;
+  wire [28:0] _0780_;
   wire _0781_;
-  wire [1:0] _0782_;
+  wire _0782_;
   wire _0783_;
   wire _0784_;
-  wire [31:0] _0785_;
+  wire _0785_;
   wire _0786_;
-  wire [2:0] _0787_;
-  wire [1:0] _0788_;
+  wire _0787_;
+  wire _0788_;
   wire _0789_;
-  wire [31:0] _0790_;
+  wire _0790_;
   wire _0791_;
-  wire [6:0] _0792_;
+  wire _0792_;
   wire _0793_;
-  wire [31:0] _0794_;
+  wire _0794_;
   wire _0795_;
-  wire [3:0] _0796_;
+  wire _0796_;
   wire _0797_;
-  wire [31:0] _0798_;
+  wire _0798_;
   wire _0799_;
   wire _0800_;
   wire _0801_;
   wire _0802_;
-  wire [1:0] _0803_;
-  wire [1:0] _0804_;
+  wire _0803_;
+  wire _0804_;
   wire _0805_;
-  wire [1:0] _0806_;
-  wire [1:0] _0807_;
+  wire _0806_;
+  wire _0807_;
   wire _0808_;
   wire _0809_;
   wire _0810_;
-  wire [7:0] _0811_;
+  wire _0811_;
   wire _0812_;
-  wire [31:0] _0813_;
-  wire [30:0] _0814_;
+  wire _0813_;
+  wire _0814_;
   wire _0815_;
-  wire [31:0] _0816_;
-  wire [30:0] _0817_;
+  wire _0816_;
+  wire _0817_;
   wire _0818_;
-  wire _0819_;
+  wire [31:0] _0819_;
   wire _0820_;
   wire _0821_;
   wire _0822_;
@@ -6174,15 +6174,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0825_;
   wire _0826_;
   wire _0827_;
-  wire _0828_;
+  wire [30:0] _0828_;
   wire _0829_;
-  wire _0830_;
-  wire [31:0] _0831_;
-  wire _0832_;
+  wire [30:0] _0830_;
+  wire _0831_;
+  wire [30:0] _0832_;
   wire _0833_;
-  wire _0834_;
+  wire [30:0] _0834_;
   wire _0835_;
-  wire _0836_;
+  wire [28:0] _0836_;
   wire _0837_;
   wire _0838_;
   wire _0839_;
@@ -6193,7 +6193,7 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0844_;
   wire _0845_;
   wire _0846_;
-  wire [5:0] _0847_;
+  wire _0847_;
   wire _0848_;
   wire _0849_;
   wire _0850_;
@@ -6201,15 +6201,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0852_;
   wire _0853_;
   wire _0854_;
-  wire [30:0] _0855_;
+  wire _0855_;
   wire _0856_;
-  wire [30:0] _0857_;
+  wire _0857_;
   wire _0858_;
-  wire [30:0] _0859_;
+  wire _0859_;
   wire _0860_;
-  wire [30:0] _0861_;
+  wire _0861_;
   wire _0862_;
-  wire [28:0] _0863_;
+  wire _0863_;
   wire _0864_;
   wire _0865_;
   wire _0866_;
@@ -6225,15 +6225,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0876_;
   wire _0877_;
   wire _0878_;
-  wire _0879_;
+  wire [30:0] _0879_;
   wire _0880_;
-  wire _0881_;
+  wire [30:0] _0881_;
   wire _0882_;
-  wire _0883_;
+  wire [30:0] _0883_;
   wire _0884_;
-  wire _0885_;
+  wire [30:0] _0885_;
   wire _0886_;
-  wire _0887_;
+  wire [28:0] _0887_;
   wire _0888_;
   wire _0889_;
   wire _0890_;
@@ -6245,7 +6245,7 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0896_;
   wire _0897_;
   wire _0898_;
-  wire [31:0] _0899_;
+  wire _0899_;
   wire _0900_;
   wire _0901_;
   wire _0902_;
@@ -6253,15 +6253,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0904_;
   wire _0905_;
   wire _0906_;
-  wire [30:0] _0907_;
+  wire _0907_;
   wire _0908_;
-  wire [30:0] _0909_;
+  wire _0909_;
   wire _0910_;
-  wire [30:0] _0911_;
+  wire _0911_;
   wire _0912_;
-  wire [30:0] _0913_;
+  wire _0913_;
   wire _0914_;
-  wire [28:0] _0915_;
+  wire _0915_;
   wire _0916_;
   wire _0917_;
   wire _0918_;
@@ -6278,15 +6278,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0929_;
   wire _0930_;
   wire _0931_;
-  wire _0932_;
+  wire [30:0] _0932_;
   wire _0933_;
-  wire _0934_;
+  wire [30:0] _0934_;
   wire _0935_;
-  wire _0936_;
+  wire [30:0] _0936_;
   wire _0937_;
-  wire _0938_;
+  wire [30:0] _0938_;
   wire _0939_;
-  wire _0940_;
+  wire [28:0] _0940_;
   wire _0941_;
   wire _0942_;
   wire _0943_;
@@ -6299,7 +6299,7 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0950_;
   wire _0951_;
   wire _0952_;
-  wire [31:0] _0953_;
+  wire _0953_;
   wire _0954_;
   wire _0955_;
   wire _0956_;
@@ -6307,15 +6307,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0958_;
   wire _0959_;
   wire _0960_;
-  wire [30:0] _0961_;
+  wire _0961_;
   wire _0962_;
-  wire [30:0] _0963_;
+  wire _0963_;
   wire _0964_;
-  wire [30:0] _0965_;
+  wire _0965_;
   wire _0966_;
-  wire [30:0] _0967_;
+  wire _0967_;
   wire _0968_;
-  wire [28:0] _0969_;
+  wire _0969_;
   wire _0970_;
   wire _0971_;
   wire _0972_;
@@ -6331,15 +6331,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _0982_;
   wire _0983_;
   wire _0984_;
-  wire _0985_;
+  wire [30:0] _0985_;
   wire _0986_;
-  wire _0987_;
+  wire [30:0] _0987_;
   wire _0988_;
-  wire _0989_;
+  wire [30:0] _0989_;
   wire _0990_;
-  wire _0991_;
+  wire [30:0] _0991_;
   wire _0992_;
-  wire _0993_;
+  wire [28:0] _0993_;
   wire _0994_;
   wire _0995_;
   wire _0996_;
@@ -6354,7 +6354,7 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _1005_;
   wire _1006_;
   wire _1007_;
-  wire [31:0] _1008_;
+  wire _1008_;
   wire _1009_;
   wire _1010_;
   wire _1011_;
@@ -6363,15 +6363,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _1014_;
   wire _1015_;
   wire _1016_;
-  wire [30:0] _1017_;
+  wire _1017_;
   wire _1018_;
-  wire [30:0] _1019_;
+  wire _1019_;
   wire _1020_;
-  wire [30:0] _1021_;
+  wire _1021_;
   wire _1022_;
-  wire [30:0] _1023_;
+  wire _1023_;
   wire _1024_;
-  wire [28:0] _1025_;
+  wire _1025_;
   wire _1026_;
   wire _1027_;
   wire _1028_;
@@ -6382,15 +6382,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _1033_;
   wire _1034_;
   wire _1035_;
-  wire _1036_;
+  wire [30:0] _1036_;
   wire _1037_;
-  wire _1038_;
+  wire [30:0] _1038_;
   wire _1039_;
-  wire _1040_;
+  wire [30:0] _1040_;
   wire _1041_;
-  wire _1042_;
+  wire [30:0] _1042_;
   wire _1043_;
-  wire _1044_;
+  wire [28:0] _1044_;
   wire _1045_;
   wire _1046_;
   wire _1047_;
@@ -6414,15 +6414,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _1065_;
   wire _1066_;
   wire _1067_;
-  wire [30:0] _1068_;
+  wire _1068_;
   wire _1069_;
-  wire [30:0] _1070_;
+  wire _1070_;
   wire _1071_;
-  wire [30:0] _1072_;
+  wire _1072_;
   wire _1073_;
-  wire [30:0] _1074_;
+  wire _1074_;
   wire _1075_;
-  wire [28:0] _1076_;
+  wire _1076_;
   wire _1077_;
   wire _1078_;
   wire _1079_;
@@ -6432,15 +6432,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _1083_;
   wire _1084_;
   wire _1085_;
-  wire _1086_;
+  wire [30:0] _1086_;
   wire _1087_;
-  wire _1088_;
+  wire [30:0] _1088_;
   wire _1089_;
-  wire _1090_;
+  wire [30:0] _1090_;
   wire _1091_;
-  wire _1092_;
+  wire [30:0] _1092_;
   wire _1093_;
-  wire _1094_;
+  wire [28:0] _1094_;
   wire _1095_;
   wire _1096_;
   wire _1097_;
@@ -6467,15 +6467,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _1118_;
   wire _1119_;
   wire _1120_;
-  wire [30:0] _1121_;
+  wire _1121_;
   wire _1122_;
-  wire [30:0] _1123_;
+  wire _1123_;
   wire _1124_;
-  wire [30:0] _1125_;
+  wire _1125_;
   wire _1126_;
-  wire [30:0] _1127_;
+  wire _1127_;
   wire _1128_;
-  wire [28:0] _1129_;
+  wire _1129_;
   wire _1130_;
   wire _1131_;
   wire _1132_;
@@ -6483,15 +6483,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _1134_;
   wire _1135_;
   wire _1136_;
-  wire _1137_;
+  wire [30:0] _1137_;
   wire _1138_;
-  wire _1139_;
+  wire [30:0] _1139_;
   wire _1140_;
-  wire _1141_;
+  wire [30:0] _1141_;
   wire _1142_;
-  wire _1143_;
+  wire [30:0] _1143_;
   wire _1144_;
-  wire _1145_;
+  wire [28:0] _1145_;
   wire _1146_;
   wire _1147_;
   wire _1148_;
@@ -6520,15 +6520,15 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _1171_;
   wire _1172_;
   wire _1173_;
-  wire [30:0] _1174_;
+  wire _1174_;
   wire _1175_;
-  wire [30:0] _1176_;
+  wire _1176_;
   wire _1177_;
-  wire [30:0] _1178_;
+  wire _1178_;
   wire _1179_;
-  wire [30:0] _1180_;
+  wire _1180_;
   wire _1181_;
-  wire [28:0] _1182_;
+  wire _1182_;
   wire _1183_;
   wire _1184_;
   wire _1185_;
@@ -6537,9 +6537,9 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   wire _1188_;
   wire _1189_;
   wire _1190_;
-  wire _1191_;
+  wire [30:0] _1191_;
   wire _1192_;
-  wire _1193_;
+  wire [30:0] _1193_;
   wire _1194_;
   wire [31:0] cdbg_ctrl_q;
   wire cpuctrlsts_ic_scr_key_err;
@@ -7084,2989 +7084,1878 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   always @(posedge clk_i, negedge rst_ni)
     if (!rst_ni) priv_lvl_q <= 2'h3;
     else priv_lvl_q <= priv_lvl_d;
-  assign _0229_ = csr_addr_i == 12'h3b9;
-  assign _0230_ = csr_addr_i == 12'h3b8;
-  assign _0231_ = csr_addr_i == 12'h3b7;
-  assign _0232_ = csr_addr_i == 12'h3b6;
-  assign _0233_ = csr_addr_i == 12'h3b5;
-  assign _0234_ = csr_addr_i == 12'h3b4;
-  assign _0235_ = csr_addr_i == 12'h3b3;
-  assign _0236_ = csr_addr_i == 12'h3b2;
-  assign _0237_ = csr_addr_i == 12'h3b1;
-  assign _0238_ = csr_addr_i == 12'h3b0;
-  assign _0239_ = csr_addr_i == 12'h3a3;
-  assign _0240_ = csr_addr_i == 12'h3a2;
-  assign _0241_ = csr_addr_i == 12'h3a1;
-  assign _0242_ = csr_addr_i == 12'h3a0;
-  assign _0243_ = csr_addr_i == 12'h343;
-  assign _0244_ = csr_addr_i == 12'h342;
-  assign _0245_ = csr_addr_i == 12'h341;
-  assign _0246_ = csr_addr_i == 12'h305;
-  assign _0247_ = csr_addr_i == 12'h340;
-  assign _0248_ = csr_addr_i == 12'h306;
-  assign _0249_ = csr_addr_i == 12'h301;
-  assign _0250_ = csr_addr_i == 12'hf14;
-  assign _0251_ = csr_addr_i == 12'hf12;
-  function [2:0] _1632_;
-    input [2:0] a;
-    input [137:0] b;
-    input [45:0] s;
-    casez (s) // synopsys parallel_case
-      46'b?????????????????????????????????????????????1:
-        _1632_ = b[2:0];
-      46'b????????????????????????????????????????????1?:
-        _1632_ = b[5:3];
-      46'b???????????????????????????????????????????1??:
-        _1632_ = b[8:6];
-      46'b??????????????????????????????????????????1???:
-        _1632_ = b[11:9];
-      46'b?????????????????????????????????????????1????:
-        _1632_ = b[14:12];
-      46'b????????????????????????????????????????1?????:
-        _1632_ = b[17:15];
-      46'b???????????????????????????????????????1??????:
-        _1632_ = b[20:18];
-      46'b??????????????????????????????????????1???????:
-        _1632_ = b[23:21];
-      46'b?????????????????????????????????????1????????:
-        _1632_ = b[26:24];
-      46'b????????????????????????????????????1?????????:
-        _1632_ = b[29:27];
-      46'b???????????????????????????????????1??????????:
-        _1632_ = b[32:30];
-      46'b??????????????????????????????????1???????????:
-        _1632_ = b[35:33];
-      46'b?????????????????????????????????1????????????:
-        _1632_ = b[38:36];
-      46'b????????????????????????????????1?????????????:
-        _1632_ = b[41:39];
-      46'b???????????????????????????????1??????????????:
-        _1632_ = b[44:42];
-      46'b??????????????????????????????1???????????????:
-        _1632_ = b[47:45];
-      46'b?????????????????????????????1????????????????:
-        _1632_ = b[50:48];
-      46'b????????????????????????????1?????????????????:
-        _1632_ = b[53:51];
-      46'b???????????????????????????1??????????????????:
-        _1632_ = b[56:54];
-      46'b??????????????????????????1???????????????????:
-        _1632_ = b[59:57];
-      46'b?????????????????????????1????????????????????:
-        _1632_ = b[62:60];
-      46'b????????????????????????1?????????????????????:
-        _1632_ = b[65:63];
-      46'b???????????????????????1??????????????????????:
-        _1632_ = b[68:66];
-      46'b??????????????????????1???????????????????????:
-        _1632_ = b[71:69];
-      46'b?????????????????????1????????????????????????:
-        _1632_ = b[74:72];
-      46'b????????????????????1?????????????????????????:
-        _1632_ = b[77:75];
-      46'b???????????????????1??????????????????????????:
-        _1632_ = b[80:78];
-      46'b??????????????????1???????????????????????????:
-        _1632_ = b[83:81];
-      46'b?????????????????1????????????????????????????:
-        _1632_ = b[86:84];
-      46'b????????????????1?????????????????????????????:
-        _1632_ = b[89:87];
-      46'b???????????????1??????????????????????????????:
-        _1632_ = b[92:90];
-      46'b??????????????1???????????????????????????????:
-        _1632_ = b[95:93];
-      46'b?????????????1????????????????????????????????:
-        _1632_ = b[98:96];
-      46'b????????????1?????????????????????????????????:
-        _1632_ = b[101:99];
-      46'b???????????1??????????????????????????????????:
-        _1632_ = b[104:102];
-      46'b??????????1???????????????????????????????????:
-        _1632_ = b[107:105];
-      46'b?????????1????????????????????????????????????:
-        _1632_ = b[110:108];
-      46'b????????1?????????????????????????????????????:
-        _1632_ = b[113:111];
-      46'b???????1??????????????????????????????????????:
-        _1632_ = b[116:114];
-      46'b??????1???????????????????????????????????????:
-        _1632_ = b[119:117];
-      46'b?????1????????????????????????????????????????:
-        _1632_ = b[122:120];
-      46'b????1?????????????????????????????????????????:
-        _1632_ = b[125:123];
-      46'b???1??????????????????????????????????????????:
-        _1632_ = b[128:126];
-      46'b??1???????????????????????????????????????????:
-        _1632_ = b[131:129];
-      46'b?1????????????????????????????????????????????:
-        _1632_ = b[134:132];
-      46'b1?????????????????????????????????????????????:
-        _1632_ = b[137:135];
-      default:
-        _1632_ = a;
-    endcase
-  endfunction
-  assign csr_rdata_o[2:0] = _1632_(3'h0, { 3'h6, hart_id_i[2:0], 3'h4, mcounteren_q, mscratch_q[2:0], mtvec_q[2:0], mepc_q[2:0], mcause_q[2:0], mtval_q[2:0], 60'h000000000000000, dcsr_q[2:0], depc_q[2:0], dscratch0_q[2:0], dscratch1_q[2:0], mcountinhibit_q, _0048_[2:0], _0053_[2:0], _0064_[34:32], _0074_[2:0], _0083_[34:32], 9'h000, cpuctrlsts_part_q[2:0], _0161_[2:0], _0162_[2:0], _0163_[2:0] }, { _0302_, _0301_, _0300_, _0299_, _0298_, _0297_, _0296_, _0295_, _0294_, _0293_, _0292_, _0291_, _0290_, _0289_, _0288_, _0287_, _0286_, _0285_, _0284_, _0283_, _0282_, _0281_, _0280_, _0279_, _0278_, _0277_, _0276_, _0275_, _0274_, _0273_, _0272_, _0271_, _0270_, _0269_, _0268_, _0266_, _0264_, _0262_, _0260_, _0258_, _0257_, _0256_, _0255_, _0254_, _0253_, _0252_ });
-  assign _0252_ = csr_addr_i == 12'hbc4;
-  assign _0253_ = csr_addr_i == 12'hbc2;
-  assign _0254_ = csr_addr_i == 12'hbc1;
-  assign _0255_ = csr_addr_i == 12'h7c0;
-  assign _0256_ = csr_addr_i == 12'h7a2;
-  assign _0257_ = csr_addr_i == 12'h7a1;
-  assign _0258_ = csr_addr_i == 12'h7a0;
-  assign _0260_ = | _0259_;
-  assign _0259_[0] = csr_addr_i == 12'hc80;
-  assign _0259_[1] = csr_addr_i == 12'hc82;
-  assign _0259_[10] = csr_addr_i == 12'hc8b;
-  assign _0259_[11] = csr_addr_i == 12'hc8c;
-  assign _0259_[12] = csr_addr_i == 12'hc8d;
-  assign _0259_[13] = csr_addr_i == 12'hc8e;
-  assign _0259_[14] = csr_addr_i == 12'hc8f;
-  assign _0259_[15] = csr_addr_i == 12'hc90;
-  assign _0259_[16] = csr_addr_i == 12'hc91;
-  assign _0259_[17] = csr_addr_i == 12'hc92;
-  assign _0259_[18] = csr_addr_i == 12'hc93;
-  assign _0259_[19] = csr_addr_i == 12'hc94;
-  assign _0259_[2] = csr_addr_i == 12'hc83;
-  assign _0259_[20] = csr_addr_i == 12'hc95;
-  assign _0259_[21] = csr_addr_i == 12'hc96;
-  assign _0259_[22] = csr_addr_i == 12'hc97;
-  assign _0259_[23] = csr_addr_i == 12'hc98;
-  assign _0259_[24] = csr_addr_i == 12'hc99;
-  assign _0259_[25] = csr_addr_i == 12'hc9a;
-  assign _0259_[26] = csr_addr_i == 12'hc9b;
-  assign _0259_[27] = csr_addr_i == 12'hc9c;
-  assign _0259_[28] = csr_addr_i == 12'hc9d;
-  assign _0259_[29] = csr_addr_i == 12'hc9e;
-  assign _0259_[3] = csr_addr_i == 12'hc84;
-  assign _0259_[30] = csr_addr_i == 12'hc9f;
-  assign _0259_[4] = csr_addr_i == 12'hc85;
-  assign _0259_[5] = csr_addr_i == 12'hc86;
-  assign _0259_[6] = csr_addr_i == 12'hc87;
-  assign _0259_[7] = csr_addr_i == 12'hc88;
-  assign _0259_[8] = csr_addr_i == 12'hc89;
-  assign _0259_[9] = csr_addr_i == 12'hc8a;
-  assign _0262_ = | _0261_;
-  assign _0261_[0] = csr_addr_i == 12'hc00;
-  assign _0261_[1] = csr_addr_i == 12'hc02;
-  assign _0261_[10] = csr_addr_i == 12'hc0b;
-  assign _0261_[11] = csr_addr_i == 12'hc0c;
-  assign _0261_[12] = csr_addr_i == 12'hc0d;
-  assign _0261_[13] = csr_addr_i == 12'hc0e;
-  assign _0261_[14] = csr_addr_i == 12'hc0f;
-  assign _0261_[15] = csr_addr_i == 12'hc10;
-  assign _0261_[16] = csr_addr_i == 12'hc11;
-  assign _0261_[17] = csr_addr_i == 12'hc12;
-  assign _0261_[18] = csr_addr_i == 12'hc13;
-  assign _0261_[19] = csr_addr_i == 12'hc14;
-  assign _0261_[2] = csr_addr_i == 12'hc03;
-  assign _0261_[20] = csr_addr_i == 12'hc15;
-  assign _0261_[21] = csr_addr_i == 12'hc16;
-  assign _0261_[22] = csr_addr_i == 12'hc17;
-  assign _0261_[23] = csr_addr_i == 12'hc18;
-  assign _0261_[24] = csr_addr_i == 12'hc19;
-  assign _0261_[25] = csr_addr_i == 12'hc1a;
-  assign _0261_[26] = csr_addr_i == 12'hc1b;
-  assign _0261_[27] = csr_addr_i == 12'hc1c;
-  assign _0261_[28] = csr_addr_i == 12'hc1d;
-  assign _0261_[29] = csr_addr_i == 12'hc1e;
-  assign _0261_[3] = csr_addr_i == 12'hc04;
-  assign _0261_[30] = csr_addr_i == 12'hc1f;
-  assign _0261_[4] = csr_addr_i == 12'hc05;
-  assign _0261_[5] = csr_addr_i == 12'hc06;
-  assign _0261_[6] = csr_addr_i == 12'hc07;
-  assign _0261_[7] = csr_addr_i == 12'hc08;
-  assign _0261_[8] = csr_addr_i == 12'hc09;
-  assign _0261_[9] = csr_addr_i == 12'hc0a;
-  assign _0264_ = | _0263_;
-  assign _0263_[0] = csr_addr_i == 12'hb80;
-  assign _0263_[1] = csr_addr_i == 12'hb82;
-  assign _0263_[10] = csr_addr_i == 12'hb8b;
-  assign _0263_[11] = csr_addr_i == 12'hb8c;
-  assign _0263_[12] = csr_addr_i == 12'hb8d;
-  assign _0263_[13] = csr_addr_i == 12'hb8e;
-  assign _0263_[14] = csr_addr_i == 12'hb8f;
-  assign _0263_[15] = csr_addr_i == 12'hb90;
-  assign _0263_[16] = csr_addr_i == 12'hb91;
-  assign _0263_[17] = csr_addr_i == 12'hb92;
-  assign _0263_[18] = csr_addr_i == 12'hb93;
-  assign _0263_[19] = csr_addr_i == 12'hb94;
-  assign _0263_[2] = csr_addr_i == 12'hb83;
-  assign _0263_[20] = csr_addr_i == 12'hb95;
-  assign _0263_[21] = csr_addr_i == 12'hb96;
-  assign _0263_[22] = csr_addr_i == 12'hb97;
-  assign _0263_[23] = csr_addr_i == 12'hb98;
-  assign _0263_[24] = csr_addr_i == 12'hb99;
-  assign _0263_[25] = csr_addr_i == 12'hb9a;
-  assign _0263_[26] = csr_addr_i == 12'hb9b;
-  assign _0263_[27] = csr_addr_i == 12'hb9c;
-  assign _0263_[28] = csr_addr_i == 12'hb9d;
-  assign _0263_[29] = csr_addr_i == 12'hb9e;
-  assign _0263_[3] = csr_addr_i == 12'hb84;
-  assign _0263_[30] = csr_addr_i == 12'hb9f;
-  assign _0263_[4] = csr_addr_i == 12'hb85;
-  assign _0263_[5] = csr_addr_i == 12'hb86;
-  assign _0263_[6] = csr_addr_i == 12'hb87;
-  assign _0263_[7] = csr_addr_i == 12'hb88;
-  assign _0263_[8] = csr_addr_i == 12'hb89;
-  assign _0263_[9] = csr_addr_i == 12'hb8a;
-  assign _0266_ = | _0265_;
-  assign _0265_[0] = csr_addr_i == 12'hb00;
-  assign _0265_[1] = csr_addr_i == 12'hb02;
-  assign _0265_[10] = csr_addr_i == 12'hb0b;
-  assign _0265_[11] = csr_addr_i == 12'hb0c;
-  assign _0265_[12] = csr_addr_i == 12'hb0d;
-  assign _0265_[13] = csr_addr_i == 12'hb0e;
-  assign _0265_[14] = csr_addr_i == 12'hb0f;
-  assign _0265_[15] = csr_addr_i == 12'hb10;
-  assign _0265_[16] = csr_addr_i == 12'hb11;
-  assign _0265_[17] = csr_addr_i == 12'hb12;
-  assign _0265_[18] = csr_addr_i == 12'hb13;
-  assign _0265_[19] = csr_addr_i == 12'hb14;
-  assign _0265_[2] = csr_addr_i == 12'hb03;
-  assign _0265_[20] = csr_addr_i == 12'hb15;
-  assign _0265_[21] = csr_addr_i == 12'hb16;
-  assign _0265_[22] = csr_addr_i == 12'hb17;
-  assign _0265_[23] = csr_addr_i == 12'hb18;
-  assign _0265_[24] = csr_addr_i == 12'hb19;
-  assign _0265_[25] = csr_addr_i == 12'hb1a;
-  assign _0265_[26] = csr_addr_i == 12'hb1b;
-  assign _0265_[27] = csr_addr_i == 12'hb1c;
-  assign _0265_[28] = csr_addr_i == 12'hb1d;
-  assign _0265_[29] = csr_addr_i == 12'hb1e;
-  assign _0265_[3] = csr_addr_i == 12'hb04;
-  assign _0265_[30] = csr_addr_i == 12'hb1f;
-  assign _0265_[4] = csr_addr_i == 12'hb05;
-  assign _0265_[5] = csr_addr_i == 12'hb06;
-  assign _0265_[6] = csr_addr_i == 12'hb07;
-  assign _0265_[7] = csr_addr_i == 12'hb08;
-  assign _0265_[8] = csr_addr_i == 12'hb09;
-  assign _0265_[9] = csr_addr_i == 12'hb0a;
-  assign _0268_ = | _0267_;
-  assign _0267_[0] = csr_addr_i == 12'h323;
-  assign _0267_[1] = csr_addr_i == 12'h324;
-  assign _0267_[10] = csr_addr_i == 12'h32d;
-  assign _0267_[11] = csr_addr_i == 12'h32e;
-  assign _0267_[12] = csr_addr_i == 12'h32f;
-  assign _0267_[13] = csr_addr_i == 12'h330;
-  assign _0267_[14] = csr_addr_i == 12'h331;
-  assign _0267_[15] = csr_addr_i == 12'h332;
-  assign _0267_[16] = csr_addr_i == 12'h333;
-  assign _0267_[17] = csr_addr_i == 12'h334;
-  assign _0267_[18] = csr_addr_i == 12'h335;
-  assign _0267_[19] = csr_addr_i == 12'h336;
-  assign _0267_[2] = csr_addr_i == 12'h325;
-  assign _0267_[20] = csr_addr_i == 12'h337;
-  assign _0267_[21] = csr_addr_i == 12'h338;
-  assign _0267_[22] = csr_addr_i == 12'h339;
-  assign _0267_[23] = csr_addr_i == 12'h33a;
-  assign _0267_[24] = csr_addr_i == 12'h33b;
-  assign _0267_[25] = csr_addr_i == 12'h33c;
-  assign _0267_[26] = csr_addr_i == 12'h33d;
-  assign _0267_[27] = csr_addr_i == 12'h33e;
-  assign _0267_[28] = csr_addr_i == 12'h33f;
-  assign _0267_[3] = csr_addr_i == 12'h326;
-  assign _0267_[4] = csr_addr_i == 12'h327;
-  assign _0267_[5] = csr_addr_i == 12'h328;
-  assign _0267_[6] = csr_addr_i == 12'h329;
-  assign _0267_[7] = csr_addr_i == 12'h32a;
-  assign _0267_[8] = csr_addr_i == 12'h32b;
-  assign _0267_[9] = csr_addr_i == 12'h32c;
-  assign _0269_ = csr_addr_i == 12'h320;
-  assign _0270_ = csr_addr_i == 12'h7b3;
-  assign _0271_ = csr_addr_i == 12'h7b2;
-  assign _0272_ = csr_addr_i == 12'h7b1;
-  assign _0273_ = csr_addr_i == 12'h7b0;
-  assign _0274_ = csr_addr_i == 12'h3bf;
-  assign _0275_ = csr_addr_i == 12'h3be;
-  assign _0276_ = csr_addr_i == 12'h3bd;
-  assign _0277_ = csr_addr_i == 12'h3bc;
-  assign _0278_ = csr_addr_i == 12'h3bb;
-  assign _0279_ = csr_addr_i == 12'h3ba;
-  assign _0280_ = csr_addr_i == 12'h3b9;
-  assign _0281_ = csr_addr_i == 12'h3b8;
-  assign _0282_ = csr_addr_i == 12'h3b7;
-  assign _0283_ = csr_addr_i == 12'h3b6;
-  assign _0284_ = csr_addr_i == 12'h3b5;
-  assign _0285_ = csr_addr_i == 12'h3b4;
-  assign _0286_ = csr_addr_i == 12'h3b3;
-  assign _0287_ = csr_addr_i == 12'h3b2;
-  assign _0288_ = csr_addr_i == 12'h3b1;
-  assign _0289_ = csr_addr_i == 12'h3b0;
-  assign _0290_ = csr_addr_i == 12'h3a3;
-  assign _0291_ = csr_addr_i == 12'h3a2;
-  assign _0292_ = csr_addr_i == 12'h3a1;
-  assign _0293_ = csr_addr_i == 12'h3a0;
-  assign _0294_ = csr_addr_i == 12'h343;
-  assign _0295_ = csr_addr_i == 12'h342;
-  assign _0296_ = csr_addr_i == 12'h341;
-  assign _0297_ = csr_addr_i == 12'h305;
-  assign _0298_ = csr_addr_i == 12'h340;
-  assign _0299_ = csr_addr_i == 12'h306;
-  assign _0300_ = csr_addr_i == 12'h301;
-  assign _0301_ = csr_addr_i == 12'hf14;
-  assign _0302_ = csr_addr_i == 12'hf12;
-  function [0:0] _1832_;
-    input [0:0] a;
-    input [45:0] b;
-    input [45:0] s;
-    casez (s) // synopsys parallel_case
-      46'b?????????????????????????????????????????????1:
-        _1832_ = b[0:0];
-      46'b????????????????????????????????????????????1?:
-        _1832_ = b[1:1];
-      46'b???????????????????????????????????????????1??:
-        _1832_ = b[2:2];
-      46'b??????????????????????????????????????????1???:
-        _1832_ = b[3:3];
-      46'b?????????????????????????????????????????1????:
-        _1832_ = b[4:4];
-      46'b????????????????????????????????????????1?????:
-        _1832_ = b[5:5];
-      46'b???????????????????????????????????????1??????:
-        _1832_ = b[6:6];
-      46'b??????????????????????????????????????1???????:
-        _1832_ = b[7:7];
-      46'b?????????????????????????????????????1????????:
-        _1832_ = b[8:8];
-      46'b????????????????????????????????????1?????????:
-        _1832_ = b[9:9];
-      46'b???????????????????????????????????1??????????:
-        _1832_ = b[10:10];
-      46'b??????????????????????????????????1???????????:
-        _1832_ = b[11:11];
-      46'b?????????????????????????????????1????????????:
-        _1832_ = b[12:12];
-      46'b????????????????????????????????1?????????????:
-        _1832_ = b[13:13];
-      46'b???????????????????????????????1??????????????:
-        _1832_ = b[14:14];
-      46'b??????????????????????????????1???????????????:
-        _1832_ = b[15:15];
-      46'b?????????????????????????????1????????????????:
-        _1832_ = b[16:16];
-      46'b????????????????????????????1?????????????????:
-        _1832_ = b[17:17];
-      46'b???????????????????????????1??????????????????:
-        _1832_ = b[18:18];
-      46'b??????????????????????????1???????????????????:
-        _1832_ = b[19:19];
-      46'b?????????????????????????1????????????????????:
-        _1832_ = b[20:20];
-      46'b????????????????????????1?????????????????????:
-        _1832_ = b[21:21];
-      46'b???????????????????????1??????????????????????:
-        _1832_ = b[22:22];
-      46'b??????????????????????1???????????????????????:
-        _1832_ = b[23:23];
-      46'b?????????????????????1????????????????????????:
-        _1832_ = b[24:24];
-      46'b????????????????????1?????????????????????????:
-        _1832_ = b[25:25];
-      46'b???????????????????1??????????????????????????:
-        _1832_ = b[26:26];
-      46'b??????????????????1???????????????????????????:
-        _1832_ = b[27:27];
-      46'b?????????????????1????????????????????????????:
-        _1832_ = b[28:28];
-      46'b????????????????1?????????????????????????????:
-        _1832_ = b[29:29];
-      46'b???????????????1??????????????????????????????:
-        _1832_ = b[30:30];
-      46'b??????????????1???????????????????????????????:
-        _1832_ = b[31:31];
-      46'b?????????????1????????????????????????????????:
-        _1832_ = b[32:32];
-      46'b????????????1?????????????????????????????????:
-        _1832_ = b[33:33];
-      46'b???????????1??????????????????????????????????:
-        _1832_ = b[34:34];
-      46'b??????????1???????????????????????????????????:
-        _1832_ = b[35:35];
-      46'b?????????1????????????????????????????????????:
-        _1832_ = b[36:36];
-      46'b????????1?????????????????????????????????????:
-        _1832_ = b[37:37];
-      46'b???????1??????????????????????????????????????:
-        _1832_ = b[38:38];
-      46'b??????1???????????????????????????????????????:
-        _1832_ = b[39:39];
-      46'b?????1????????????????????????????????????????:
-        _1832_ = b[40:40];
-      46'b????1?????????????????????????????????????????:
-        _1832_ = b[41:41];
-      46'b???1??????????????????????????????????????????:
-        _1832_ = b[42:42];
-      46'b??1???????????????????????????????????????????:
-        _1832_ = b[43:43];
-      46'b?1????????????????????????????????????????????:
-        _1832_ = b[44:44];
-      46'b1?????????????????????????????????????????????:
-        _1832_ = b[45:45];
-      default:
-        _1832_ = a;
-    endcase
-  endfunction
-  assign csr_rdata_o[12] = _1832_(1'h0, { 1'h0, hart_id_i[12], mstatus_q[3], 2'h2, mscratch_q[12], mtvec_q[12], mepc_q[12], _0024_[7], mtval_q[12], 20'h00000, dcsr_q[12], depc_q[12], dscratch0_q[12], dscratch1_q[12], 1'h0, _0048_[12], _0053_[12], _0064_[44], _0074_[12], _0083_[44], 3'h0, _0161_[12], _0162_[12], _0163_[12] }, { _0353_, _0352_, _0351_, _0350_, _0349_, _0348_, _0347_, _0346_, _0345_, _0344_, _0343_, _0342_, _0341_, _0340_, _0339_, _0338_, _0337_, _0336_, _0335_, _0334_, _0333_, _0332_, _0331_, _0330_, _0329_, _0328_, _0327_, _0326_, _0325_, _0324_, _0323_, _0322_, _0321_, _0320_, _0319_, _0318_, _0316_, _0314_, _0312_, _0310_, _0308_, _0307_, _0306_, _0305_, _0304_, _0303_ });
-  assign _0303_ = csr_addr_i == 12'hbc4;
-  assign _0304_ = csr_addr_i == 12'hbc2;
-  assign _0305_ = csr_addr_i == 12'hbc1;
-  assign _0306_ = csr_addr_i == 12'h7a2;
-  assign _0307_ = csr_addr_i == 12'h7a1;
-  assign _0308_ = csr_addr_i == 12'h7a0;
-  assign _0310_ = | _0309_;
-  assign _0309_[0] = csr_addr_i == 12'hc80;
-  assign _0309_[1] = csr_addr_i == 12'hc82;
-  assign _0309_[10] = csr_addr_i == 12'hc8b;
-  assign _0309_[11] = csr_addr_i == 12'hc8c;
-  assign _0309_[12] = csr_addr_i == 12'hc8d;
-  assign _0309_[13] = csr_addr_i == 12'hc8e;
-  assign _0309_[14] = csr_addr_i == 12'hc8f;
-  assign _0309_[15] = csr_addr_i == 12'hc90;
-  assign _0309_[16] = csr_addr_i == 12'hc91;
-  assign _0309_[17] = csr_addr_i == 12'hc92;
-  assign _0309_[18] = csr_addr_i == 12'hc93;
-  assign _0309_[19] = csr_addr_i == 12'hc94;
-  assign _0309_[2] = csr_addr_i == 12'hc83;
-  assign _0309_[20] = csr_addr_i == 12'hc95;
-  assign _0309_[21] = csr_addr_i == 12'hc96;
-  assign _0309_[22] = csr_addr_i == 12'hc97;
-  assign _0309_[23] = csr_addr_i == 12'hc98;
-  assign _0309_[24] = csr_addr_i == 12'hc99;
-  assign _0309_[25] = csr_addr_i == 12'hc9a;
-  assign _0309_[26] = csr_addr_i == 12'hc9b;
-  assign _0309_[27] = csr_addr_i == 12'hc9c;
-  assign _0309_[28] = csr_addr_i == 12'hc9d;
-  assign _0309_[29] = csr_addr_i == 12'hc9e;
-  assign _0309_[3] = csr_addr_i == 12'hc84;
-  assign _0309_[30] = csr_addr_i == 12'hc9f;
-  assign _0309_[4] = csr_addr_i == 12'hc85;
-  assign _0309_[5] = csr_addr_i == 12'hc86;
-  assign _0309_[6] = csr_addr_i == 12'hc87;
-  assign _0309_[7] = csr_addr_i == 12'hc88;
-  assign _0309_[8] = csr_addr_i == 12'hc89;
-  assign _0309_[9] = csr_addr_i == 12'hc8a;
-  assign _0312_ = | _0311_;
-  assign _0311_[0] = csr_addr_i == 12'hc00;
-  assign _0311_[1] = csr_addr_i == 12'hc02;
-  assign _0311_[10] = csr_addr_i == 12'hc0b;
-  assign _0311_[11] = csr_addr_i == 12'hc0c;
-  assign _0311_[12] = csr_addr_i == 12'hc0d;
-  assign _0311_[13] = csr_addr_i == 12'hc0e;
-  assign _0311_[14] = csr_addr_i == 12'hc0f;
-  assign _0311_[15] = csr_addr_i == 12'hc10;
-  assign _0311_[16] = csr_addr_i == 12'hc11;
-  assign _0311_[17] = csr_addr_i == 12'hc12;
-  assign _0311_[18] = csr_addr_i == 12'hc13;
-  assign _0311_[19] = csr_addr_i == 12'hc14;
-  assign _0311_[2] = csr_addr_i == 12'hc03;
-  assign _0311_[20] = csr_addr_i == 12'hc15;
-  assign _0311_[21] = csr_addr_i == 12'hc16;
-  assign _0311_[22] = csr_addr_i == 12'hc17;
-  assign _0311_[23] = csr_addr_i == 12'hc18;
-  assign _0311_[24] = csr_addr_i == 12'hc19;
-  assign _0311_[25] = csr_addr_i == 12'hc1a;
-  assign _0311_[26] = csr_addr_i == 12'hc1b;
-  assign _0311_[27] = csr_addr_i == 12'hc1c;
-  assign _0311_[28] = csr_addr_i == 12'hc1d;
-  assign _0311_[29] = csr_addr_i == 12'hc1e;
-  assign _0311_[3] = csr_addr_i == 12'hc04;
-  assign _0311_[30] = csr_addr_i == 12'hc1f;
-  assign _0311_[4] = csr_addr_i == 12'hc05;
-  assign _0311_[5] = csr_addr_i == 12'hc06;
-  assign _0311_[6] = csr_addr_i == 12'hc07;
-  assign _0311_[7] = csr_addr_i == 12'hc08;
-  assign _0311_[8] = csr_addr_i == 12'hc09;
-  assign _0311_[9] = csr_addr_i == 12'hc0a;
-  assign _0314_ = | _0313_;
-  assign _0313_[0] = csr_addr_i == 12'hb80;
-  assign _0313_[1] = csr_addr_i == 12'hb82;
-  assign _0313_[10] = csr_addr_i == 12'hb8b;
-  assign _0313_[11] = csr_addr_i == 12'hb8c;
-  assign _0313_[12] = csr_addr_i == 12'hb8d;
-  assign _0313_[13] = csr_addr_i == 12'hb8e;
-  assign _0313_[14] = csr_addr_i == 12'hb8f;
-  assign _0313_[15] = csr_addr_i == 12'hb90;
-  assign _0313_[16] = csr_addr_i == 12'hb91;
-  assign _0313_[17] = csr_addr_i == 12'hb92;
-  assign _0313_[18] = csr_addr_i == 12'hb93;
-  assign _0313_[19] = csr_addr_i == 12'hb94;
-  assign _0313_[2] = csr_addr_i == 12'hb83;
-  assign _0313_[20] = csr_addr_i == 12'hb95;
-  assign _0313_[21] = csr_addr_i == 12'hb96;
-  assign _0313_[22] = csr_addr_i == 12'hb97;
-  assign _0313_[23] = csr_addr_i == 12'hb98;
-  assign _0313_[24] = csr_addr_i == 12'hb99;
-  assign _0313_[25] = csr_addr_i == 12'hb9a;
-  assign _0313_[26] = csr_addr_i == 12'hb9b;
-  assign _0313_[27] = csr_addr_i == 12'hb9c;
-  assign _0313_[28] = csr_addr_i == 12'hb9d;
-  assign _0313_[29] = csr_addr_i == 12'hb9e;
-  assign _0313_[3] = csr_addr_i == 12'hb84;
-  assign _0313_[30] = csr_addr_i == 12'hb9f;
-  assign _0313_[4] = csr_addr_i == 12'hb85;
-  assign _0313_[5] = csr_addr_i == 12'hb86;
-  assign _0313_[6] = csr_addr_i == 12'hb87;
-  assign _0313_[7] = csr_addr_i == 12'hb88;
-  assign _0313_[8] = csr_addr_i == 12'hb89;
-  assign _0313_[9] = csr_addr_i == 12'hb8a;
-  assign _0316_ = | _0315_;
-  assign _0315_[0] = csr_addr_i == 12'hb00;
-  assign _0315_[1] = csr_addr_i == 12'hb02;
-  assign _0315_[10] = csr_addr_i == 12'hb0b;
-  assign _0315_[11] = csr_addr_i == 12'hb0c;
-  assign _0315_[12] = csr_addr_i == 12'hb0d;
-  assign _0315_[13] = csr_addr_i == 12'hb0e;
-  assign _0315_[14] = csr_addr_i == 12'hb0f;
-  assign _0315_[15] = csr_addr_i == 12'hb10;
-  assign _0315_[16] = csr_addr_i == 12'hb11;
-  assign _0315_[17] = csr_addr_i == 12'hb12;
-  assign _0315_[18] = csr_addr_i == 12'hb13;
-  assign _0315_[19] = csr_addr_i == 12'hb14;
-  assign _0315_[2] = csr_addr_i == 12'hb03;
-  assign _0315_[20] = csr_addr_i == 12'hb15;
-  assign _0315_[21] = csr_addr_i == 12'hb16;
-  assign _0315_[22] = csr_addr_i == 12'hb17;
-  assign _0315_[23] = csr_addr_i == 12'hb18;
-  assign _0315_[24] = csr_addr_i == 12'hb19;
-  assign _0315_[25] = csr_addr_i == 12'hb1a;
-  assign _0315_[26] = csr_addr_i == 12'hb1b;
-  assign _0315_[27] = csr_addr_i == 12'hb1c;
-  assign _0315_[28] = csr_addr_i == 12'hb1d;
-  assign _0315_[29] = csr_addr_i == 12'hb1e;
-  assign _0315_[3] = csr_addr_i == 12'hb04;
-  assign _0315_[30] = csr_addr_i == 12'hb1f;
-  assign _0315_[4] = csr_addr_i == 12'hb05;
-  assign _0315_[5] = csr_addr_i == 12'hb06;
-  assign _0315_[6] = csr_addr_i == 12'hb07;
-  assign _0315_[7] = csr_addr_i == 12'hb08;
-  assign _0315_[8] = csr_addr_i == 12'hb09;
-  assign _0315_[9] = csr_addr_i == 12'hb0a;
-  assign _0318_ = | _0317_;
-  assign _0317_[0] = csr_addr_i == 12'h323;
-  assign _0317_[1] = csr_addr_i == 12'h324;
-  assign _0317_[10] = csr_addr_i == 12'h32d;
-  assign _0317_[11] = csr_addr_i == 12'h32e;
-  assign _0317_[12] = csr_addr_i == 12'h32f;
-  assign _0317_[13] = csr_addr_i == 12'h330;
-  assign _0317_[14] = csr_addr_i == 12'h331;
-  assign _0317_[15] = csr_addr_i == 12'h332;
-  assign _0317_[16] = csr_addr_i == 12'h333;
-  assign _0317_[17] = csr_addr_i == 12'h334;
-  assign _0317_[18] = csr_addr_i == 12'h335;
-  assign _0317_[19] = csr_addr_i == 12'h336;
-  assign _0317_[2] = csr_addr_i == 12'h325;
-  assign _0317_[20] = csr_addr_i == 12'h337;
-  assign _0317_[21] = csr_addr_i == 12'h338;
-  assign _0317_[22] = csr_addr_i == 12'h339;
-  assign _0317_[23] = csr_addr_i == 12'h33a;
-  assign _0317_[24] = csr_addr_i == 12'h33b;
-  assign _0317_[25] = csr_addr_i == 12'h33c;
-  assign _0317_[26] = csr_addr_i == 12'h33d;
-  assign _0317_[27] = csr_addr_i == 12'h33e;
-  assign _0317_[28] = csr_addr_i == 12'h33f;
-  assign _0317_[3] = csr_addr_i == 12'h326;
-  assign _0317_[4] = csr_addr_i == 12'h327;
-  assign _0317_[5] = csr_addr_i == 12'h328;
-  assign _0317_[6] = csr_addr_i == 12'h329;
-  assign _0317_[7] = csr_addr_i == 12'h32a;
-  assign _0317_[8] = csr_addr_i == 12'h32b;
-  assign _0317_[9] = csr_addr_i == 12'h32c;
-  assign _0319_ = csr_addr_i == 12'h320;
-  assign _0320_ = csr_addr_i == 12'h7b3;
-  assign _0321_ = csr_addr_i == 12'h7b2;
-  assign _0322_ = csr_addr_i == 12'h7b1;
-  assign _0323_ = csr_addr_i == 12'h7b0;
-  assign _0324_ = csr_addr_i == 12'h3bf;
-  assign _0325_ = csr_addr_i == 12'h3be;
-  assign _0326_ = csr_addr_i == 12'h3bd;
-  assign _0327_ = csr_addr_i == 12'h3bc;
-  assign _0328_ = csr_addr_i == 12'h3bb;
-  assign _0329_ = csr_addr_i == 12'h3ba;
-  assign _0330_ = csr_addr_i == 12'h3b9;
-  assign _0331_ = csr_addr_i == 12'h3b8;
-  assign _0332_ = csr_addr_i == 12'h3b7;
-  assign _0333_ = csr_addr_i == 12'h3b6;
-  assign _0334_ = csr_addr_i == 12'h3b5;
-  assign _0335_ = csr_addr_i == 12'h3b4;
-  assign _0336_ = csr_addr_i == 12'h3b3;
-  assign _0337_ = csr_addr_i == 12'h3b2;
-  assign _0338_ = csr_addr_i == 12'h3b1;
-  assign _0339_ = csr_addr_i == 12'h3b0;
-  assign _0340_ = csr_addr_i == 12'h3a3;
-  assign _0341_ = csr_addr_i == 12'h3a2;
-  assign _0342_ = csr_addr_i == 12'h3a1;
-  assign _0343_ = csr_addr_i == 12'h3a0;
-  assign _0344_ = csr_addr_i == 12'h343;
-  assign _0345_ = csr_addr_i == 12'h342;
-  assign _0346_ = csr_addr_i == 12'h341;
-  assign _0347_ = csr_addr_i == 12'h305;
-  assign _0348_ = csr_addr_i == 12'h340;
-  assign _0349_ = csr_addr_i == 12'h306;
-  assign _0350_ = csr_addr_i == 12'h301;
-  assign _0351_ = csr_addr_i == 12'h300;
-  assign _0352_ = csr_addr_i == 12'hf14;
-  assign _0353_ = csr_addr_i == 12'hf12;
-  function [0:0] _2032_;
-    input [0:0] a;
-    input [47:0] b;
-    input [47:0] s;
-    casez (s) // synopsys parallel_case
-      48'b???????????????????????????????????????????????1:
-        _2032_ = b[0:0];
-      48'b??????????????????????????????????????????????1?:
-        _2032_ = b[1:1];
-      48'b?????????????????????????????????????????????1??:
-        _2032_ = b[2:2];
-      48'b????????????????????????????????????????????1???:
-        _2032_ = b[3:3];
-      48'b???????????????????????????????????????????1????:
-        _2032_ = b[4:4];
-      48'b??????????????????????????????????????????1?????:
-        _2032_ = b[5:5];
-      48'b?????????????????????????????????????????1??????:
-        _2032_ = b[6:6];
-      48'b????????????????????????????????????????1???????:
-        _2032_ = b[7:7];
-      48'b???????????????????????????????????????1????????:
-        _2032_ = b[8:8];
-      48'b??????????????????????????????????????1?????????:
-        _2032_ = b[9:9];
-      48'b?????????????????????????????????????1??????????:
-        _2032_ = b[10:10];
-      48'b????????????????????????????????????1???????????:
-        _2032_ = b[11:11];
-      48'b???????????????????????????????????1????????????:
-        _2032_ = b[12:12];
-      48'b??????????????????????????????????1?????????????:
-        _2032_ = b[13:13];
-      48'b?????????????????????????????????1??????????????:
-        _2032_ = b[14:14];
-      48'b????????????????????????????????1???????????????:
-        _2032_ = b[15:15];
-      48'b???????????????????????????????1????????????????:
-        _2032_ = b[16:16];
-      48'b??????????????????????????????1?????????????????:
-        _2032_ = b[17:17];
-      48'b?????????????????????????????1??????????????????:
-        _2032_ = b[18:18];
-      48'b????????????????????????????1???????????????????:
-        _2032_ = b[19:19];
-      48'b???????????????????????????1????????????????????:
-        _2032_ = b[20:20];
-      48'b??????????????????????????1?????????????????????:
-        _2032_ = b[21:21];
-      48'b?????????????????????????1??????????????????????:
-        _2032_ = b[22:22];
-      48'b????????????????????????1???????????????????????:
-        _2032_ = b[23:23];
-      48'b???????????????????????1????????????????????????:
-        _2032_ = b[24:24];
-      48'b??????????????????????1?????????????????????????:
-        _2032_ = b[25:25];
-      48'b?????????????????????1??????????????????????????:
-        _2032_ = b[26:26];
-      48'b????????????????????1???????????????????????????:
-        _2032_ = b[27:27];
-      48'b???????????????????1????????????????????????????:
-        _2032_ = b[28:28];
-      48'b??????????????????1?????????????????????????????:
-        _2032_ = b[29:29];
-      48'b?????????????????1??????????????????????????????:
-        _2032_ = b[30:30];
-      48'b????????????????1???????????????????????????????:
-        _2032_ = b[31:31];
-      48'b???????????????1????????????????????????????????:
-        _2032_ = b[32:32];
-      48'b??????????????1?????????????????????????????????:
-        _2032_ = b[33:33];
-      48'b?????????????1??????????????????????????????????:
-        _2032_ = b[34:34];
-      48'b????????????1???????????????????????????????????:
-        _2032_ = b[35:35];
-      48'b???????????1????????????????????????????????????:
-        _2032_ = b[36:36];
-      48'b??????????1?????????????????????????????????????:
-        _2032_ = b[37:37];
-      48'b?????????1??????????????????????????????????????:
-        _2032_ = b[38:38];
-      48'b????????1???????????????????????????????????????:
-        _2032_ = b[39:39];
-      48'b???????1????????????????????????????????????????:
-        _2032_ = b[40:40];
-      48'b??????1?????????????????????????????????????????:
-        _2032_ = b[41:41];
-      48'b?????1??????????????????????????????????????????:
-        _2032_ = b[42:42];
-      48'b????1???????????????????????????????????????????:
-        _2032_ = b[43:43];
-      48'b???1????????????????????????????????????????????:
-        _2032_ = b[44:44];
-      48'b??1?????????????????????????????????????????????:
-        _2032_ = b[45:45];
-      48'b?1??????????????????????????????????????????????:
-        _2032_ = b[46:46];
-      48'b1???????????????????????????????????????????????:
-        _2032_ = b[47:47];
-      default:
-        _2032_ = a;
-    endcase
-  endfunction
-  assign csr_rdata_o[11] = _2032_(1'h0, { 1'h0, hart_id_i[11], mstatus_q[2], 1'h0, mie_q[15], 1'h0, mscratch_q[11], mtvec_q[11], mepc_q[11], _0024_[6], mtval_q[11], irq_external_i, 20'h00000, dcsr_q[11], depc_q[11], dscratch0_q[11], dscratch1_q[11], 1'h0, _0048_[11], _0053_[11], _0064_[43], _0074_[11], _0083_[43], 3'h0, _0161_[11], _0162_[11], _0163_[11] }, { _0406_, _0405_, _0404_, _0403_, _0402_, _0401_, _0400_, _0399_, _0398_, _0397_, _0396_, _0395_, _0394_, _0393_, _0392_, _0391_, _0390_, _0389_, _0388_, _0387_, _0386_, _0385_, _0384_, _0383_, _0382_, _0381_, _0380_, _0379_, _0378_, _0377_, _0376_, _0375_, _0374_, _0373_, _0372_, _0371_, _0370_, _0369_, _0367_, _0365_, _0363_, _0361_, _0359_, _0358_, _0357_, _0356_, _0355_, _0354_ });
-  assign _0354_ = csr_addr_i == 12'hbc4;
-  assign _0355_ = csr_addr_i == 12'hbc2;
-  assign _0356_ = csr_addr_i == 12'hbc1;
-  assign _0357_ = csr_addr_i == 12'h7a2;
-  assign _0358_ = csr_addr_i == 12'h7a1;
-  assign _0359_ = csr_addr_i == 12'h7a0;
-  assign _0361_ = | _0360_;
-  assign _0360_[0] = csr_addr_i == 12'hc80;
-  assign _0360_[1] = csr_addr_i == 12'hc82;
-  assign _0360_[10] = csr_addr_i == 12'hc8b;
-  assign _0360_[11] = csr_addr_i == 12'hc8c;
-  assign _0360_[12] = csr_addr_i == 12'hc8d;
-  assign _0360_[13] = csr_addr_i == 12'hc8e;
-  assign _0360_[14] = csr_addr_i == 12'hc8f;
-  assign _0360_[15] = csr_addr_i == 12'hc90;
-  assign _0360_[16] = csr_addr_i == 12'hc91;
-  assign _0360_[17] = csr_addr_i == 12'hc92;
-  assign _0360_[18] = csr_addr_i == 12'hc93;
-  assign _0360_[19] = csr_addr_i == 12'hc94;
-  assign _0360_[2] = csr_addr_i == 12'hc83;
-  assign _0360_[20] = csr_addr_i == 12'hc95;
-  assign _0360_[21] = csr_addr_i == 12'hc96;
-  assign _0360_[22] = csr_addr_i == 12'hc97;
-  assign _0360_[23] = csr_addr_i == 12'hc98;
-  assign _0360_[24] = csr_addr_i == 12'hc99;
-  assign _0360_[25] = csr_addr_i == 12'hc9a;
-  assign _0360_[26] = csr_addr_i == 12'hc9b;
-  assign _0360_[27] = csr_addr_i == 12'hc9c;
-  assign _0360_[28] = csr_addr_i == 12'hc9d;
-  assign _0360_[29] = csr_addr_i == 12'hc9e;
-  assign _0360_[3] = csr_addr_i == 12'hc84;
-  assign _0360_[30] = csr_addr_i == 12'hc9f;
-  assign _0360_[4] = csr_addr_i == 12'hc85;
-  assign _0360_[5] = csr_addr_i == 12'hc86;
-  assign _0360_[6] = csr_addr_i == 12'hc87;
-  assign _0360_[7] = csr_addr_i == 12'hc88;
-  assign _0360_[8] = csr_addr_i == 12'hc89;
-  assign _0360_[9] = csr_addr_i == 12'hc8a;
-  assign _0363_ = | _0362_;
-  assign _0362_[0] = csr_addr_i == 12'hc00;
-  assign _0362_[1] = csr_addr_i == 12'hc02;
-  assign _0362_[10] = csr_addr_i == 12'hc0b;
-  assign _0362_[11] = csr_addr_i == 12'hc0c;
-  assign _0362_[12] = csr_addr_i == 12'hc0d;
-  assign _0362_[13] = csr_addr_i == 12'hc0e;
-  assign _0362_[14] = csr_addr_i == 12'hc0f;
-  assign _0362_[15] = csr_addr_i == 12'hc10;
-  assign _0362_[16] = csr_addr_i == 12'hc11;
-  assign _0362_[17] = csr_addr_i == 12'hc12;
-  assign _0362_[18] = csr_addr_i == 12'hc13;
-  assign _0362_[19] = csr_addr_i == 12'hc14;
-  assign _0362_[2] = csr_addr_i == 12'hc03;
-  assign _0362_[20] = csr_addr_i == 12'hc15;
-  assign _0362_[21] = csr_addr_i == 12'hc16;
-  assign _0362_[22] = csr_addr_i == 12'hc17;
-  assign _0362_[23] = csr_addr_i == 12'hc18;
-  assign _0362_[24] = csr_addr_i == 12'hc19;
-  assign _0362_[25] = csr_addr_i == 12'hc1a;
-  assign _0362_[26] = csr_addr_i == 12'hc1b;
-  assign _0362_[27] = csr_addr_i == 12'hc1c;
-  assign _0362_[28] = csr_addr_i == 12'hc1d;
-  assign _0362_[29] = csr_addr_i == 12'hc1e;
-  assign _0362_[3] = csr_addr_i == 12'hc04;
-  assign _0362_[30] = csr_addr_i == 12'hc1f;
-  assign _0362_[4] = csr_addr_i == 12'hc05;
-  assign _0362_[5] = csr_addr_i == 12'hc06;
-  assign _0362_[6] = csr_addr_i == 12'hc07;
-  assign _0362_[7] = csr_addr_i == 12'hc08;
-  assign _0362_[8] = csr_addr_i == 12'hc09;
-  assign _0362_[9] = csr_addr_i == 12'hc0a;
-  assign _0365_ = | _0364_;
-  assign _0364_[0] = csr_addr_i == 12'hb80;
-  assign _0364_[1] = csr_addr_i == 12'hb82;
-  assign _0364_[10] = csr_addr_i == 12'hb8b;
-  assign _0364_[11] = csr_addr_i == 12'hb8c;
-  assign _0364_[12] = csr_addr_i == 12'hb8d;
-  assign _0364_[13] = csr_addr_i == 12'hb8e;
-  assign _0364_[14] = csr_addr_i == 12'hb8f;
-  assign _0364_[15] = csr_addr_i == 12'hb90;
-  assign _0364_[16] = csr_addr_i == 12'hb91;
-  assign _0364_[17] = csr_addr_i == 12'hb92;
-  assign _0364_[18] = csr_addr_i == 12'hb93;
-  assign _0364_[19] = csr_addr_i == 12'hb94;
-  assign _0364_[2] = csr_addr_i == 12'hb83;
-  assign _0364_[20] = csr_addr_i == 12'hb95;
-  assign _0364_[21] = csr_addr_i == 12'hb96;
-  assign _0364_[22] = csr_addr_i == 12'hb97;
-  assign _0364_[23] = csr_addr_i == 12'hb98;
-  assign _0364_[24] = csr_addr_i == 12'hb99;
-  assign _0364_[25] = csr_addr_i == 12'hb9a;
-  assign _0364_[26] = csr_addr_i == 12'hb9b;
-  assign _0364_[27] = csr_addr_i == 12'hb9c;
-  assign _0364_[28] = csr_addr_i == 12'hb9d;
-  assign _0364_[29] = csr_addr_i == 12'hb9e;
-  assign _0364_[3] = csr_addr_i == 12'hb84;
-  assign _0364_[30] = csr_addr_i == 12'hb9f;
-  assign _0364_[4] = csr_addr_i == 12'hb85;
-  assign _0364_[5] = csr_addr_i == 12'hb86;
-  assign _0364_[6] = csr_addr_i == 12'hb87;
-  assign _0364_[7] = csr_addr_i == 12'hb88;
-  assign _0364_[8] = csr_addr_i == 12'hb89;
-  assign _0364_[9] = csr_addr_i == 12'hb8a;
-  assign _0367_ = | _0366_;
-  assign _0366_[0] = csr_addr_i == 12'hb00;
-  assign _0366_[1] = csr_addr_i == 12'hb02;
-  assign _0366_[10] = csr_addr_i == 12'hb0b;
-  assign _0366_[11] = csr_addr_i == 12'hb0c;
-  assign _0366_[12] = csr_addr_i == 12'hb0d;
-  assign _0366_[13] = csr_addr_i == 12'hb0e;
-  assign _0366_[14] = csr_addr_i == 12'hb0f;
-  assign _0366_[15] = csr_addr_i == 12'hb10;
-  assign _0366_[16] = csr_addr_i == 12'hb11;
-  assign _0366_[17] = csr_addr_i == 12'hb12;
-  assign _0366_[18] = csr_addr_i == 12'hb13;
-  assign _0366_[19] = csr_addr_i == 12'hb14;
-  assign _0366_[2] = csr_addr_i == 12'hb03;
-  assign _0366_[20] = csr_addr_i == 12'hb15;
-  assign _0366_[21] = csr_addr_i == 12'hb16;
-  assign _0366_[22] = csr_addr_i == 12'hb17;
-  assign _0366_[23] = csr_addr_i == 12'hb18;
-  assign _0366_[24] = csr_addr_i == 12'hb19;
-  assign _0366_[25] = csr_addr_i == 12'hb1a;
-  assign _0366_[26] = csr_addr_i == 12'hb1b;
-  assign _0366_[27] = csr_addr_i == 12'hb1c;
-  assign _0366_[28] = csr_addr_i == 12'hb1d;
-  assign _0366_[29] = csr_addr_i == 12'hb1e;
-  assign _0366_[3] = csr_addr_i == 12'hb04;
-  assign _0366_[30] = csr_addr_i == 12'hb1f;
-  assign _0366_[4] = csr_addr_i == 12'hb05;
-  assign _0366_[5] = csr_addr_i == 12'hb06;
-  assign _0366_[6] = csr_addr_i == 12'hb07;
-  assign _0366_[7] = csr_addr_i == 12'hb08;
-  assign _0366_[8] = csr_addr_i == 12'hb09;
-  assign _0366_[9] = csr_addr_i == 12'hb0a;
-  assign _0369_ = | _0368_;
-  assign _0368_[0] = csr_addr_i == 12'h323;
-  assign _0368_[1] = csr_addr_i == 12'h324;
-  assign _0368_[10] = csr_addr_i == 12'h32d;
-  assign _0368_[11] = csr_addr_i == 12'h32e;
-  assign _0368_[12] = csr_addr_i == 12'h32f;
-  assign _0368_[13] = csr_addr_i == 12'h330;
-  assign _0368_[14] = csr_addr_i == 12'h331;
-  assign _0368_[15] = csr_addr_i == 12'h332;
-  assign _0368_[16] = csr_addr_i == 12'h333;
-  assign _0368_[17] = csr_addr_i == 12'h334;
-  assign _0368_[18] = csr_addr_i == 12'h335;
-  assign _0368_[19] = csr_addr_i == 12'h336;
-  assign _0368_[2] = csr_addr_i == 12'h325;
-  assign _0368_[20] = csr_addr_i == 12'h337;
-  assign _0368_[21] = csr_addr_i == 12'h338;
-  assign _0368_[22] = csr_addr_i == 12'h339;
-  assign _0368_[23] = csr_addr_i == 12'h33a;
-  assign _0368_[24] = csr_addr_i == 12'h33b;
-  assign _0368_[25] = csr_addr_i == 12'h33c;
-  assign _0368_[26] = csr_addr_i == 12'h33d;
-  assign _0368_[27] = csr_addr_i == 12'h33e;
-  assign _0368_[28] = csr_addr_i == 12'h33f;
-  assign _0368_[3] = csr_addr_i == 12'h326;
-  assign _0368_[4] = csr_addr_i == 12'h327;
-  assign _0368_[5] = csr_addr_i == 12'h328;
-  assign _0368_[6] = csr_addr_i == 12'h329;
-  assign _0368_[7] = csr_addr_i == 12'h32a;
-  assign _0368_[8] = csr_addr_i == 12'h32b;
-  assign _0368_[9] = csr_addr_i == 12'h32c;
-  assign _0370_ = csr_addr_i == 12'h320;
-  assign _0371_ = csr_addr_i == 12'h7b3;
-  assign _0372_ = csr_addr_i == 12'h7b2;
-  assign _0373_ = csr_addr_i == 12'h7b1;
-  assign _0374_ = csr_addr_i == 12'h7b0;
-  assign _0375_ = csr_addr_i == 12'h3bf;
-  assign _0376_ = csr_addr_i == 12'h3be;
-  assign _0377_ = csr_addr_i == 12'h3bd;
-  assign _0378_ = csr_addr_i == 12'h3bc;
-  assign _0379_ = csr_addr_i == 12'h3bb;
-  assign _0380_ = csr_addr_i == 12'h3ba;
-  assign _0381_ = csr_addr_i == 12'h3b9;
-  assign _0382_ = csr_addr_i == 12'h3b8;
-  assign _0383_ = csr_addr_i == 12'h3b7;
-  assign _0384_ = csr_addr_i == 12'h3b6;
-  assign _0385_ = csr_addr_i == 12'h3b5;
-  assign _0386_ = csr_addr_i == 12'h3b4;
-  assign _0387_ = csr_addr_i == 12'h3b3;
-  assign _0388_ = csr_addr_i == 12'h3b2;
-  assign _0389_ = csr_addr_i == 12'h3b1;
-  assign _0390_ = csr_addr_i == 12'h3b0;
-  assign _0391_ = csr_addr_i == 12'h3a3;
-  assign _0392_ = csr_addr_i == 12'h3a2;
-  assign _0393_ = csr_addr_i == 12'h3a1;
-  assign _0394_ = csr_addr_i == 12'h3a0;
-  assign _0395_ = csr_addr_i == 12'h344;
-  assign _0396_ = csr_addr_i == 12'h343;
-  assign _0397_ = csr_addr_i == 12'h342;
-  assign _0398_ = csr_addr_i == 12'h341;
-  assign _0399_ = csr_addr_i == 12'h305;
-  assign _0400_ = csr_addr_i == 12'h340;
-  assign _0401_ = csr_addr_i == 12'h306;
-  assign _0402_ = csr_addr_i == 12'h304;
-  assign _0403_ = csr_addr_i == 12'h301;
-  assign _0404_ = csr_addr_i == 12'h300;
-  assign _0405_ = csr_addr_i == 12'hf14;
-  assign _0406_ = csr_addr_i == 12'hf12;
-  function [0:0] _2234_;
-    input [0:0] a;
-    input [48:0] b;
-    input [48:0] s;
-    casez (s) // synopsys parallel_case
-      49'b????????????????????????????????????????????????1:
-        _2234_ = b[0:0];
-      49'b???????????????????????????????????????????????1?:
-        _2234_ = b[1:1];
-      49'b??????????????????????????????????????????????1??:
-        _2234_ = b[2:2];
-      49'b?????????????????????????????????????????????1???:
-        _2234_ = b[3:3];
-      49'b????????????????????????????????????????????1????:
-        _2234_ = b[4:4];
-      49'b???????????????????????????????????????????1?????:
-        _2234_ = b[5:5];
-      49'b??????????????????????????????????????????1??????:
-        _2234_ = b[6:6];
-      49'b?????????????????????????????????????????1???????:
-        _2234_ = b[7:7];
-      49'b????????????????????????????????????????1????????:
-        _2234_ = b[8:8];
-      49'b???????????????????????????????????????1?????????:
-        _2234_ = b[9:9];
-      49'b??????????????????????????????????????1??????????:
-        _2234_ = b[10:10];
-      49'b?????????????????????????????????????1???????????:
-        _2234_ = b[11:11];
-      49'b????????????????????????????????????1????????????:
-        _2234_ = b[12:12];
-      49'b???????????????????????????????????1?????????????:
-        _2234_ = b[13:13];
-      49'b??????????????????????????????????1??????????????:
-        _2234_ = b[14:14];
-      49'b?????????????????????????????????1???????????????:
-        _2234_ = b[15:15];
-      49'b????????????????????????????????1????????????????:
-        _2234_ = b[16:16];
-      49'b???????????????????????????????1?????????????????:
-        _2234_ = b[17:17];
-      49'b??????????????????????????????1??????????????????:
-        _2234_ = b[18:18];
-      49'b?????????????????????????????1???????????????????:
-        _2234_ = b[19:19];
-      49'b????????????????????????????1????????????????????:
-        _2234_ = b[20:20];
-      49'b???????????????????????????1?????????????????????:
-        _2234_ = b[21:21];
-      49'b??????????????????????????1??????????????????????:
-        _2234_ = b[22:22];
-      49'b?????????????????????????1???????????????????????:
-        _2234_ = b[23:23];
-      49'b????????????????????????1????????????????????????:
-        _2234_ = b[24:24];
-      49'b???????????????????????1?????????????????????????:
-        _2234_ = b[25:25];
-      49'b??????????????????????1??????????????????????????:
-        _2234_ = b[26:26];
-      49'b?????????????????????1???????????????????????????:
-        _2234_ = b[27:27];
-      49'b????????????????????1????????????????????????????:
-        _2234_ = b[28:28];
-      49'b???????????????????1?????????????????????????????:
-        _2234_ = b[29:29];
-      49'b??????????????????1??????????????????????????????:
-        _2234_ = b[30:30];
-      49'b?????????????????1???????????????????????????????:
-        _2234_ = b[31:31];
-      49'b????????????????1????????????????????????????????:
-        _2234_ = b[32:32];
-      49'b???????????????1?????????????????????????????????:
-        _2234_ = b[33:33];
-      49'b??????????????1??????????????????????????????????:
-        _2234_ = b[34:34];
-      49'b?????????????1???????????????????????????????????:
-        _2234_ = b[35:35];
-      49'b????????????1????????????????????????????????????:
-        _2234_ = b[36:36];
-      49'b???????????1?????????????????????????????????????:
-        _2234_ = b[37:37];
-      49'b??????????1??????????????????????????????????????:
-        _2234_ = b[38:38];
-      49'b?????????1???????????????????????????????????????:
-        _2234_ = b[39:39];
-      49'b????????1????????????????????????????????????????:
-        _2234_ = b[40:40];
-      49'b???????1?????????????????????????????????????????:
-        _2234_ = b[41:41];
-      49'b??????1??????????????????????????????????????????:
-        _2234_ = b[42:42];
-      49'b?????1???????????????????????????????????????????:
-        _2234_ = b[43:43];
-      49'b????1????????????????????????????????????????????:
-        _2234_ = b[44:44];
-      49'b???1?????????????????????????????????????????????:
-        _2234_ = b[45:45];
-      49'b??1??????????????????????????????????????????????:
-        _2234_ = b[46:46];
-      49'b?1???????????????????????????????????????????????:
-        _2234_ = b[47:47];
-      49'b1????????????????????????????????????????????????:
-        _2234_ = b[48:48];
-      default:
-        _2234_ = a;
-    endcase
-  endfunction
-  assign csr_rdata_o[7] = _2234_(1'h0, { 1'h0, hart_id_i[7], mstatus_q[4], 1'h0, mie_q[16], 1'h0, mscratch_q[7], mtvec_q[7], mepc_q[7], _0024_[2], mtval_q[7], irq_timer_i, 20'h00000, dcsr_q[7], depc_q[7], dscratch0_q[7], dscratch1_q[7], 1'h0, _0048_[7], _0053_[7], _0064_[39], _0074_[7], _0083_[39], 3'h0, cpuctrlsts_part_q[7], _0161_[7], _0162_[7], _0163_[7] }, { _0460_, _0459_, _0458_, _0457_, _0456_, _0455_, _0454_, _0453_, _0452_, _0451_, _0450_, _0449_, _0448_, _0447_, _0446_, _0445_, _0444_, _0443_, _0442_, _0441_, _0440_, _0439_, _0438_, _0437_, _0436_, _0435_, _0434_, _0433_, _0432_, _0431_, _0430_, _0429_, _0428_, _0427_, _0426_, _0425_, _0424_, _0423_, _0421_, _0419_, _0417_, _0415_, _0413_, _0412_, _0411_, _0410_, _0409_, _0408_, _0407_ });
-  assign _0407_ = csr_addr_i == 12'hbc4;
-  assign _0408_ = csr_addr_i == 12'hbc2;
-  assign _0409_ = csr_addr_i == 12'hbc1;
-  assign _0410_ = csr_addr_i == 12'h7c0;
-  assign _0411_ = csr_addr_i == 12'h7a2;
-  assign _0412_ = csr_addr_i == 12'h7a1;
-  assign _0413_ = csr_addr_i == 12'h7a0;
-  assign _0415_ = | _0414_;
-  assign _0414_[0] = csr_addr_i == 12'hc80;
-  assign _0414_[1] = csr_addr_i == 12'hc82;
-  assign _0414_[10] = csr_addr_i == 12'hc8b;
-  assign _0414_[11] = csr_addr_i == 12'hc8c;
-  assign _0414_[12] = csr_addr_i == 12'hc8d;
-  assign _0414_[13] = csr_addr_i == 12'hc8e;
-  assign _0414_[14] = csr_addr_i == 12'hc8f;
-  assign _0414_[15] = csr_addr_i == 12'hc90;
-  assign _0414_[16] = csr_addr_i == 12'hc91;
-  assign _0414_[17] = csr_addr_i == 12'hc92;
-  assign _0414_[18] = csr_addr_i == 12'hc93;
-  assign _0414_[19] = csr_addr_i == 12'hc94;
-  assign _0414_[2] = csr_addr_i == 12'hc83;
-  assign _0414_[20] = csr_addr_i == 12'hc95;
-  assign _0414_[21] = csr_addr_i == 12'hc96;
-  assign _0414_[22] = csr_addr_i == 12'hc97;
-  assign _0414_[23] = csr_addr_i == 12'hc98;
-  assign _0414_[24] = csr_addr_i == 12'hc99;
-  assign _0414_[25] = csr_addr_i == 12'hc9a;
-  assign _0414_[26] = csr_addr_i == 12'hc9b;
-  assign _0414_[27] = csr_addr_i == 12'hc9c;
-  assign _0414_[28] = csr_addr_i == 12'hc9d;
-  assign _0414_[29] = csr_addr_i == 12'hc9e;
-  assign _0414_[3] = csr_addr_i == 12'hc84;
-  assign _0414_[30] = csr_addr_i == 12'hc9f;
-  assign _0414_[4] = csr_addr_i == 12'hc85;
-  assign _0414_[5] = csr_addr_i == 12'hc86;
-  assign _0414_[6] = csr_addr_i == 12'hc87;
-  assign _0414_[7] = csr_addr_i == 12'hc88;
-  assign _0414_[8] = csr_addr_i == 12'hc89;
-  assign _0414_[9] = csr_addr_i == 12'hc8a;
-  assign _0417_ = | _0416_;
-  assign _0416_[0] = csr_addr_i == 12'hc00;
-  assign _0416_[1] = csr_addr_i == 12'hc02;
-  assign _0416_[10] = csr_addr_i == 12'hc0b;
-  assign _0416_[11] = csr_addr_i == 12'hc0c;
-  assign _0416_[12] = csr_addr_i == 12'hc0d;
-  assign _0416_[13] = csr_addr_i == 12'hc0e;
-  assign _0416_[14] = csr_addr_i == 12'hc0f;
-  assign _0416_[15] = csr_addr_i == 12'hc10;
-  assign _0416_[16] = csr_addr_i == 12'hc11;
-  assign _0416_[17] = csr_addr_i == 12'hc12;
-  assign _0416_[18] = csr_addr_i == 12'hc13;
-  assign _0416_[19] = csr_addr_i == 12'hc14;
-  assign _0416_[2] = csr_addr_i == 12'hc03;
-  assign _0416_[20] = csr_addr_i == 12'hc15;
-  assign _0416_[21] = csr_addr_i == 12'hc16;
-  assign _0416_[22] = csr_addr_i == 12'hc17;
-  assign _0416_[23] = csr_addr_i == 12'hc18;
-  assign _0416_[24] = csr_addr_i == 12'hc19;
-  assign _0416_[25] = csr_addr_i == 12'hc1a;
-  assign _0416_[26] = csr_addr_i == 12'hc1b;
-  assign _0416_[27] = csr_addr_i == 12'hc1c;
-  assign _0416_[28] = csr_addr_i == 12'hc1d;
-  assign _0416_[29] = csr_addr_i == 12'hc1e;
-  assign _0416_[3] = csr_addr_i == 12'hc04;
-  assign _0416_[30] = csr_addr_i == 12'hc1f;
-  assign _0416_[4] = csr_addr_i == 12'hc05;
-  assign _0416_[5] = csr_addr_i == 12'hc06;
-  assign _0416_[6] = csr_addr_i == 12'hc07;
-  assign _0416_[7] = csr_addr_i == 12'hc08;
-  assign _0416_[8] = csr_addr_i == 12'hc09;
-  assign _0416_[9] = csr_addr_i == 12'hc0a;
-  assign _0419_ = | _0418_;
-  assign _0418_[0] = csr_addr_i == 12'hb80;
-  assign _0418_[1] = csr_addr_i == 12'hb82;
-  assign _0418_[10] = csr_addr_i == 12'hb8b;
-  assign _0418_[11] = csr_addr_i == 12'hb8c;
-  assign _0418_[12] = csr_addr_i == 12'hb8d;
-  assign _0418_[13] = csr_addr_i == 12'hb8e;
-  assign _0418_[14] = csr_addr_i == 12'hb8f;
-  assign _0418_[15] = csr_addr_i == 12'hb90;
-  assign _0418_[16] = csr_addr_i == 12'hb91;
-  assign _0418_[17] = csr_addr_i == 12'hb92;
-  assign _0418_[18] = csr_addr_i == 12'hb93;
-  assign _0418_[19] = csr_addr_i == 12'hb94;
-  assign _0418_[2] = csr_addr_i == 12'hb83;
-  assign _0418_[20] = csr_addr_i == 12'hb95;
-  assign _0418_[21] = csr_addr_i == 12'hb96;
-  assign _0418_[22] = csr_addr_i == 12'hb97;
-  assign _0418_[23] = csr_addr_i == 12'hb98;
-  assign _0418_[24] = csr_addr_i == 12'hb99;
-  assign _0418_[25] = csr_addr_i == 12'hb9a;
-  assign _0418_[26] = csr_addr_i == 12'hb9b;
-  assign _0418_[27] = csr_addr_i == 12'hb9c;
-  assign _0418_[28] = csr_addr_i == 12'hb9d;
-  assign _0418_[29] = csr_addr_i == 12'hb9e;
-  assign _0418_[3] = csr_addr_i == 12'hb84;
-  assign _0418_[30] = csr_addr_i == 12'hb9f;
-  assign _0418_[4] = csr_addr_i == 12'hb85;
-  assign _0418_[5] = csr_addr_i == 12'hb86;
-  assign _0418_[6] = csr_addr_i == 12'hb87;
-  assign _0418_[7] = csr_addr_i == 12'hb88;
-  assign _0418_[8] = csr_addr_i == 12'hb89;
-  assign _0418_[9] = csr_addr_i == 12'hb8a;
-  assign _0421_ = | _0420_;
-  assign _0420_[0] = csr_addr_i == 12'hb00;
-  assign _0420_[1] = csr_addr_i == 12'hb02;
-  assign _0420_[10] = csr_addr_i == 12'hb0b;
-  assign _0420_[11] = csr_addr_i == 12'hb0c;
-  assign _0420_[12] = csr_addr_i == 12'hb0d;
-  assign _0420_[13] = csr_addr_i == 12'hb0e;
-  assign _0420_[14] = csr_addr_i == 12'hb0f;
-  assign _0420_[15] = csr_addr_i == 12'hb10;
-  assign _0420_[16] = csr_addr_i == 12'hb11;
-  assign _0420_[17] = csr_addr_i == 12'hb12;
-  assign _0420_[18] = csr_addr_i == 12'hb13;
-  assign _0420_[19] = csr_addr_i == 12'hb14;
-  assign _0420_[2] = csr_addr_i == 12'hb03;
-  assign _0420_[20] = csr_addr_i == 12'hb15;
-  assign _0420_[21] = csr_addr_i == 12'hb16;
-  assign _0420_[22] = csr_addr_i == 12'hb17;
-  assign _0420_[23] = csr_addr_i == 12'hb18;
-  assign _0420_[24] = csr_addr_i == 12'hb19;
-  assign _0420_[25] = csr_addr_i == 12'hb1a;
-  assign _0420_[26] = csr_addr_i == 12'hb1b;
-  assign _0420_[27] = csr_addr_i == 12'hb1c;
-  assign _0420_[28] = csr_addr_i == 12'hb1d;
-  assign _0420_[29] = csr_addr_i == 12'hb1e;
-  assign _0420_[3] = csr_addr_i == 12'hb04;
-  assign _0420_[30] = csr_addr_i == 12'hb1f;
-  assign _0420_[4] = csr_addr_i == 12'hb05;
-  assign _0420_[5] = csr_addr_i == 12'hb06;
-  assign _0420_[6] = csr_addr_i == 12'hb07;
-  assign _0420_[7] = csr_addr_i == 12'hb08;
-  assign _0420_[8] = csr_addr_i == 12'hb09;
-  assign _0420_[9] = csr_addr_i == 12'hb0a;
-  assign _0423_ = | _0422_;
-  assign _0422_[0] = csr_addr_i == 12'h323;
-  assign _0422_[1] = csr_addr_i == 12'h324;
-  assign _0422_[10] = csr_addr_i == 12'h32d;
-  assign _0422_[11] = csr_addr_i == 12'h32e;
-  assign _0422_[12] = csr_addr_i == 12'h32f;
-  assign _0422_[13] = csr_addr_i == 12'h330;
-  assign _0422_[14] = csr_addr_i == 12'h331;
-  assign _0422_[15] = csr_addr_i == 12'h332;
-  assign _0422_[16] = csr_addr_i == 12'h333;
-  assign _0422_[17] = csr_addr_i == 12'h334;
-  assign _0422_[18] = csr_addr_i == 12'h335;
-  assign _0422_[19] = csr_addr_i == 12'h336;
-  assign _0422_[2] = csr_addr_i == 12'h325;
-  assign _0422_[20] = csr_addr_i == 12'h337;
-  assign _0422_[21] = csr_addr_i == 12'h338;
-  assign _0422_[22] = csr_addr_i == 12'h339;
-  assign _0422_[23] = csr_addr_i == 12'h33a;
-  assign _0422_[24] = csr_addr_i == 12'h33b;
-  assign _0422_[25] = csr_addr_i == 12'h33c;
-  assign _0422_[26] = csr_addr_i == 12'h33d;
-  assign _0422_[27] = csr_addr_i == 12'h33e;
-  assign _0422_[28] = csr_addr_i == 12'h33f;
-  assign _0422_[3] = csr_addr_i == 12'h326;
-  assign _0422_[4] = csr_addr_i == 12'h327;
-  assign _0422_[5] = csr_addr_i == 12'h328;
-  assign _0422_[6] = csr_addr_i == 12'h329;
-  assign _0422_[7] = csr_addr_i == 12'h32a;
-  assign _0422_[8] = csr_addr_i == 12'h32b;
-  assign _0422_[9] = csr_addr_i == 12'h32c;
-  assign _0424_ = csr_addr_i == 12'h320;
-  assign _0425_ = csr_addr_i == 12'h7b3;
-  assign _0426_ = csr_addr_i == 12'h7b2;
-  assign _0427_ = csr_addr_i == 12'h7b1;
-  assign _0428_ = csr_addr_i == 12'h7b0;
-  assign _0429_ = csr_addr_i == 12'h3bf;
-  assign _0430_ = csr_addr_i == 12'h3be;
-  assign _0431_ = csr_addr_i == 12'h3bd;
-  assign _0432_ = csr_addr_i == 12'h3bc;
-  assign _0433_ = csr_addr_i == 12'h3bb;
-  assign _0434_ = csr_addr_i == 12'h3ba;
-  assign _0435_ = csr_addr_i == 12'h3b9;
-  assign _0436_ = csr_addr_i == 12'h3b8;
-  assign _0437_ = csr_addr_i == 12'h3b7;
-  assign _0438_ = csr_addr_i == 12'h3b6;
-  assign _0439_ = csr_addr_i == 12'h3b5;
-  assign _0440_ = csr_addr_i == 12'h3b4;
-  assign _0441_ = csr_addr_i == 12'h3b3;
-  assign _0442_ = csr_addr_i == 12'h3b2;
-  assign _0443_ = csr_addr_i == 12'h3b1;
-  assign _0444_ = csr_addr_i == 12'h3b0;
-  assign _0445_ = csr_addr_i == 12'h3a3;
-  assign _0446_ = csr_addr_i == 12'h3a2;
-  assign _0447_ = csr_addr_i == 12'h3a1;
-  assign _0448_ = csr_addr_i == 12'h3a0;
-  assign _0449_ = csr_addr_i == 12'h344;
-  assign _0450_ = csr_addr_i == 12'h343;
-  assign _0451_ = csr_addr_i == 12'h342;
-  assign _0452_ = csr_addr_i == 12'h341;
-  assign _0453_ = csr_addr_i == 12'h305;
-  assign _0454_ = csr_addr_i == 12'h340;
-  assign _0455_ = csr_addr_i == 12'h306;
-  assign _0456_ = csr_addr_i == 12'h304;
-  assign _0457_ = csr_addr_i == 12'h301;
-  assign _0458_ = csr_addr_i == 12'h300;
-  assign _0459_ = csr_addr_i == 12'hf14;
-  assign _0460_ = csr_addr_i == 12'hf12;
-  function [0:0] _2437_;
+  assign _0230_ = | _0229_;
+  assign _0229_[0] = csr_addr_i == 12'hb80;
+  assign _0229_[1] = csr_addr_i == 12'hb82;
+  assign _0229_[10] = csr_addr_i == 12'hb8b;
+  assign _0229_[11] = csr_addr_i == 12'hb8c;
+  assign _0229_[12] = csr_addr_i == 12'hb8d;
+  assign _0229_[13] = csr_addr_i == 12'hb8e;
+  assign _0229_[14] = csr_addr_i == 12'hb8f;
+  assign _0229_[15] = csr_addr_i == 12'hb90;
+  assign _0229_[16] = csr_addr_i == 12'hb91;
+  assign _0229_[17] = csr_addr_i == 12'hb92;
+  assign _0229_[18] = csr_addr_i == 12'hb93;
+  assign _0229_[19] = csr_addr_i == 12'hb94;
+  assign _0229_[2] = csr_addr_i == 12'hb83;
+  assign _0229_[20] = csr_addr_i == 12'hb95;
+  assign _0229_[21] = csr_addr_i == 12'hb96;
+  assign _0229_[22] = csr_addr_i == 12'hb97;
+  assign _0229_[23] = csr_addr_i == 12'hb98;
+  assign _0229_[24] = csr_addr_i == 12'hb99;
+  assign _0229_[25] = csr_addr_i == 12'hb9a;
+  assign _0229_[26] = csr_addr_i == 12'hb9b;
+  assign _0229_[27] = csr_addr_i == 12'hb9c;
+  assign _0229_[28] = csr_addr_i == 12'hb9d;
+  assign _0229_[29] = csr_addr_i == 12'hb9e;
+  assign _0229_[3] = csr_addr_i == 12'hb84;
+  assign _0229_[30] = csr_addr_i == 12'hb9f;
+  assign _0229_[4] = csr_addr_i == 12'hb85;
+  assign _0229_[5] = csr_addr_i == 12'hb86;
+  assign _0229_[6] = csr_addr_i == 12'hb87;
+  assign _0229_[7] = csr_addr_i == 12'hb88;
+  assign _0229_[8] = csr_addr_i == 12'hb89;
+  assign _0229_[9] = csr_addr_i == 12'hb8a;
+  assign _0232_ = | _0231_;
+  assign _0231_[0] = csr_addr_i == 12'hb00;
+  assign _0231_[1] = csr_addr_i == 12'hb02;
+  assign _0231_[10] = csr_addr_i == 12'hb0b;
+  assign _0231_[11] = csr_addr_i == 12'hb0c;
+  assign _0231_[12] = csr_addr_i == 12'hb0d;
+  assign _0231_[13] = csr_addr_i == 12'hb0e;
+  assign _0231_[14] = csr_addr_i == 12'hb0f;
+  assign _0231_[15] = csr_addr_i == 12'hb10;
+  assign _0231_[16] = csr_addr_i == 12'hb11;
+  assign _0231_[17] = csr_addr_i == 12'hb12;
+  assign _0231_[18] = csr_addr_i == 12'hb13;
+  assign _0231_[19] = csr_addr_i == 12'hb14;
+  assign _0231_[2] = csr_addr_i == 12'hb03;
+  assign _0231_[20] = csr_addr_i == 12'hb15;
+  assign _0231_[21] = csr_addr_i == 12'hb16;
+  assign _0231_[22] = csr_addr_i == 12'hb17;
+  assign _0231_[23] = csr_addr_i == 12'hb18;
+  assign _0231_[24] = csr_addr_i == 12'hb19;
+  assign _0231_[25] = csr_addr_i == 12'hb1a;
+  assign _0231_[26] = csr_addr_i == 12'hb1b;
+  assign _0231_[27] = csr_addr_i == 12'hb1c;
+  assign _0231_[28] = csr_addr_i == 12'hb1d;
+  assign _0231_[29] = csr_addr_i == 12'hb1e;
+  assign _0231_[3] = csr_addr_i == 12'hb04;
+  assign _0231_[30] = csr_addr_i == 12'hb1f;
+  assign _0231_[4] = csr_addr_i == 12'hb05;
+  assign _0231_[5] = csr_addr_i == 12'hb06;
+  assign _0231_[6] = csr_addr_i == 12'hb07;
+  assign _0231_[7] = csr_addr_i == 12'hb08;
+  assign _0231_[8] = csr_addr_i == 12'hb09;
+  assign _0231_[9] = csr_addr_i == 12'hb0a;
+  assign _0234_ = | _0233_;
+  assign _0233_[0] = csr_addr_i == 12'h323;
+  assign _0233_[1] = csr_addr_i == 12'h324;
+  assign _0233_[10] = csr_addr_i == 12'h32d;
+  assign _0233_[11] = csr_addr_i == 12'h32e;
+  assign _0233_[12] = csr_addr_i == 12'h32f;
+  assign _0233_[13] = csr_addr_i == 12'h330;
+  assign _0233_[14] = csr_addr_i == 12'h331;
+  assign _0233_[15] = csr_addr_i == 12'h332;
+  assign _0233_[16] = csr_addr_i == 12'h333;
+  assign _0233_[17] = csr_addr_i == 12'h334;
+  assign _0233_[18] = csr_addr_i == 12'h335;
+  assign _0233_[19] = csr_addr_i == 12'h336;
+  assign _0233_[2] = csr_addr_i == 12'h325;
+  assign _0233_[20] = csr_addr_i == 12'h337;
+  assign _0233_[21] = csr_addr_i == 12'h338;
+  assign _0233_[22] = csr_addr_i == 12'h339;
+  assign _0233_[23] = csr_addr_i == 12'h33a;
+  assign _0233_[24] = csr_addr_i == 12'h33b;
+  assign _0233_[25] = csr_addr_i == 12'h33c;
+  assign _0233_[26] = csr_addr_i == 12'h33d;
+  assign _0233_[27] = csr_addr_i == 12'h33e;
+  assign _0233_[28] = csr_addr_i == 12'h33f;
+  assign _0233_[3] = csr_addr_i == 12'h326;
+  assign _0233_[4] = csr_addr_i == 12'h327;
+  assign _0233_[5] = csr_addr_i == 12'h328;
+  assign _0233_[6] = csr_addr_i == 12'h329;
+  assign _0233_[7] = csr_addr_i == 12'h32a;
+  assign _0233_[8] = csr_addr_i == 12'h32b;
+  assign _0233_[9] = csr_addr_i == 12'h32c;
+  assign _0235_ = csr_addr_i == 12'h320;
+  assign _0236_ = csr_addr_i == 12'h7b3;
+  assign _0237_ = csr_addr_i == 12'h7b2;
+  assign _0238_ = csr_addr_i == 12'h7b1;
+  assign _0239_ = csr_addr_i == 12'h7b0;
+  assign _0240_ = csr_addr_i == 12'h3bf;
+  assign _0241_ = csr_addr_i == 12'h3be;
+  assign _0242_ = csr_addr_i == 12'h3bd;
+  assign _0243_ = csr_addr_i == 12'h3bc;
+  assign _0244_ = csr_addr_i == 12'h3bb;
+  assign _0245_ = csr_addr_i == 12'h3ba;
+  assign _0246_ = csr_addr_i == 12'h3b9;
+  assign _0247_ = csr_addr_i == 12'h3b8;
+  assign _0248_ = csr_addr_i == 12'h3b7;
+  assign _0249_ = csr_addr_i == 12'h3b6;
+  assign _0250_ = csr_addr_i == 12'h3b5;
+  assign _0251_ = csr_addr_i == 12'h3b4;
+  assign _0252_ = csr_addr_i == 12'h3b3;
+  assign _0253_ = csr_addr_i == 12'h3b2;
+  assign _0254_ = csr_addr_i == 12'h3b1;
+  assign _0255_ = csr_addr_i == 12'h3b0;
+  assign _0256_ = csr_addr_i == 12'h3a3;
+  assign _0257_ = csr_addr_i == 12'h3a2;
+  assign _0258_ = csr_addr_i == 12'h3a1;
+  assign _0259_ = csr_addr_i == 12'h3a0;
+  assign _0260_ = csr_addr_i == 12'h344;
+  assign _0261_ = csr_addr_i == 12'h343;
+  assign _0262_ = csr_addr_i == 12'h342;
+  assign _0263_ = csr_addr_i == 12'h341;
+  assign _0264_ = csr_addr_i == 12'h305;
+  assign _0265_ = csr_addr_i == 12'h340;
+  assign _0266_ = csr_addr_i == 12'h306;
+  assign _0267_ = csr_addr_i == 12'h304;
+  assign _0268_ = csr_addr_i == 12'h301;
+  assign _0269_ = csr_addr_i == 12'h300;
+  assign _0270_ = csr_addr_i == 12'hf14;
+  assign _0271_ = csr_addr_i == 12'hf12;
+  function [0:0] _1740_;
     input [0:0] a;
     input [46:0] b;
     input [46:0] s;
     casez (s) // synopsys parallel_case
       47'b??????????????????????????????????????????????1:
-        _2437_ = b[0:0];
+        _1740_ = b[0:0];
       47'b?????????????????????????????????????????????1?:
-        _2437_ = b[1:1];
+        _1740_ = b[1:1];
       47'b????????????????????????????????????????????1??:
-        _2437_ = b[2:2];
+        _1740_ = b[2:2];
       47'b???????????????????????????????????????????1???:
-        _2437_ = b[3:3];
+        _1740_ = b[3:3];
       47'b??????????????????????????????????????????1????:
-        _2437_ = b[4:4];
+        _1740_ = b[4:4];
       47'b?????????????????????????????????????????1?????:
-        _2437_ = b[5:5];
+        _1740_ = b[5:5];
       47'b????????????????????????????????????????1??????:
-        _2437_ = b[6:6];
+        _1740_ = b[6:6];
       47'b???????????????????????????????????????1???????:
-        _2437_ = b[7:7];
+        _1740_ = b[7:7];
       47'b??????????????????????????????????????1????????:
-        _2437_ = b[8:8];
+        _1740_ = b[8:8];
       47'b?????????????????????????????????????1?????????:
-        _2437_ = b[9:9];
+        _1740_ = b[9:9];
       47'b????????????????????????????????????1??????????:
-        _2437_ = b[10:10];
+        _1740_ = b[10:10];
       47'b???????????????????????????????????1???????????:
-        _2437_ = b[11:11];
+        _1740_ = b[11:11];
       47'b??????????????????????????????????1????????????:
-        _2437_ = b[12:12];
+        _1740_ = b[12:12];
       47'b?????????????????????????????????1?????????????:
-        _2437_ = b[13:13];
+        _1740_ = b[13:13];
       47'b????????????????????????????????1??????????????:
-        _2437_ = b[14:14];
+        _1740_ = b[14:14];
       47'b???????????????????????????????1???????????????:
-        _2437_ = b[15:15];
+        _1740_ = b[15:15];
       47'b??????????????????????????????1????????????????:
-        _2437_ = b[16:16];
+        _1740_ = b[16:16];
       47'b?????????????????????????????1?????????????????:
-        _2437_ = b[17:17];
+        _1740_ = b[17:17];
       47'b????????????????????????????1??????????????????:
-        _2437_ = b[18:18];
+        _1740_ = b[18:18];
       47'b???????????????????????????1???????????????????:
-        _2437_ = b[19:19];
+        _1740_ = b[19:19];
       47'b??????????????????????????1????????????????????:
-        _2437_ = b[20:20];
+        _1740_ = b[20:20];
       47'b?????????????????????????1?????????????????????:
-        _2437_ = b[21:21];
+        _1740_ = b[21:21];
       47'b????????????????????????1??????????????????????:
-        _2437_ = b[22:22];
+        _1740_ = b[22:22];
       47'b???????????????????????1???????????????????????:
-        _2437_ = b[23:23];
+        _1740_ = b[23:23];
       47'b??????????????????????1????????????????????????:
-        _2437_ = b[24:24];
+        _1740_ = b[24:24];
       47'b?????????????????????1?????????????????????????:
-        _2437_ = b[25:25];
+        _1740_ = b[25:25];
       47'b????????????????????1??????????????????????????:
-        _2437_ = b[26:26];
+        _1740_ = b[26:26];
       47'b???????????????????1???????????????????????????:
-        _2437_ = b[27:27];
+        _1740_ = b[27:27];
       47'b??????????????????1????????????????????????????:
-        _2437_ = b[28:28];
+        _1740_ = b[28:28];
       47'b?????????????????1?????????????????????????????:
-        _2437_ = b[29:29];
+        _1740_ = b[29:29];
       47'b????????????????1??????????????????????????????:
-        _2437_ = b[30:30];
+        _1740_ = b[30:30];
       47'b???????????????1???????????????????????????????:
-        _2437_ = b[31:31];
+        _1740_ = b[31:31];
       47'b??????????????1????????????????????????????????:
-        _2437_ = b[32:32];
+        _1740_ = b[32:32];
       47'b?????????????1?????????????????????????????????:
-        _2437_ = b[33:33];
+        _1740_ = b[33:33];
       47'b????????????1??????????????????????????????????:
-        _2437_ = b[34:34];
+        _1740_ = b[34:34];
       47'b???????????1???????????????????????????????????:
-        _2437_ = b[35:35];
+        _1740_ = b[35:35];
       47'b??????????1????????????????????????????????????:
-        _2437_ = b[36:36];
+        _1740_ = b[36:36];
       47'b?????????1?????????????????????????????????????:
-        _2437_ = b[37:37];
+        _1740_ = b[37:37];
       47'b????????1??????????????????????????????????????:
-        _2437_ = b[38:38];
+        _1740_ = b[38:38];
       47'b???????1???????????????????????????????????????:
-        _2437_ = b[39:39];
+        _1740_ = b[39:39];
       47'b??????1????????????????????????????????????????:
-        _2437_ = b[40:40];
+        _1740_ = b[40:40];
       47'b?????1?????????????????????????????????????????:
-        _2437_ = b[41:41];
+        _1740_ = b[41:41];
       47'b????1??????????????????????????????????????????:
-        _2437_ = b[42:42];
+        _1740_ = b[42:42];
       47'b???1???????????????????????????????????????????:
-        _2437_ = b[43:43];
+        _1740_ = b[43:43];
       47'b??1????????????????????????????????????????????:
-        _2437_ = b[44:44];
+        _1740_ = b[44:44];
       47'b?1?????????????????????????????????????????????:
-        _2437_ = b[45:45];
+        _1740_ = b[45:45];
       47'b1??????????????????????????????????????????????:
-        _2437_ = b[46:46];
+        _1740_ = b[46:46];
       default:
-        _2437_ = a;
+        _1740_ = a;
     endcase
   endfunction
-  assign csr_rdata_o[16] = _2437_(1'h0, { 1'h0, hart_id_i[16], 1'h0, mie_q[0], 1'h0, mscratch_q[16], mtvec_q[16], mepc_q[16], _0024_[11], mtval_q[16], irq_fast_i[0], 20'h00000, dcsr_q[16], depc_q[16], dscratch0_q[16], dscratch1_q[16], 1'h0, _0048_[16], _0053_[16], _0064_[48], _0074_[16], _0083_[48], 3'h0, _0161_[16], _0162_[16], _0163_[16] }, { _0512_, _0511_, _0510_, _0509_, _0508_, _0507_, _0506_, _0505_, _0504_, _0503_, _0502_, _0501_, _0500_, _0499_, _0498_, _0497_, _0496_, _0495_, _0494_, _0493_, _0492_, _0491_, _0490_, _0489_, _0488_, _0487_, _0486_, _0485_, _0484_, _0483_, _0482_, _0481_, _0480_, _0479_, _0478_, _0477_, _0476_, _0474_, _0472_, _0470_, _0468_, _0466_, _0465_, _0464_, _0463_, _0462_, _0461_ });
-  assign _0461_ = csr_addr_i == 12'hbc4;
-  assign _0462_ = csr_addr_i == 12'hbc2;
-  assign _0463_ = csr_addr_i == 12'hbc1;
-  assign _0464_ = csr_addr_i == 12'h7a2;
-  assign _0465_ = csr_addr_i == 12'h7a1;
-  assign _0466_ = csr_addr_i == 12'h7a0;
-  assign _0468_ = | _0467_;
-  assign _0467_[0] = csr_addr_i == 12'hc80;
-  assign _0467_[1] = csr_addr_i == 12'hc82;
-  assign _0467_[10] = csr_addr_i == 12'hc8b;
-  assign _0467_[11] = csr_addr_i == 12'hc8c;
-  assign _0467_[12] = csr_addr_i == 12'hc8d;
-  assign _0467_[13] = csr_addr_i == 12'hc8e;
-  assign _0467_[14] = csr_addr_i == 12'hc8f;
-  assign _0467_[15] = csr_addr_i == 12'hc90;
-  assign _0467_[16] = csr_addr_i == 12'hc91;
-  assign _0467_[17] = csr_addr_i == 12'hc92;
-  assign _0467_[18] = csr_addr_i == 12'hc93;
-  assign _0467_[19] = csr_addr_i == 12'hc94;
-  assign _0467_[2] = csr_addr_i == 12'hc83;
-  assign _0467_[20] = csr_addr_i == 12'hc95;
-  assign _0467_[21] = csr_addr_i == 12'hc96;
-  assign _0467_[22] = csr_addr_i == 12'hc97;
-  assign _0467_[23] = csr_addr_i == 12'hc98;
-  assign _0467_[24] = csr_addr_i == 12'hc99;
-  assign _0467_[25] = csr_addr_i == 12'hc9a;
-  assign _0467_[26] = csr_addr_i == 12'hc9b;
-  assign _0467_[27] = csr_addr_i == 12'hc9c;
-  assign _0467_[28] = csr_addr_i == 12'hc9d;
-  assign _0467_[29] = csr_addr_i == 12'hc9e;
-  assign _0467_[3] = csr_addr_i == 12'hc84;
-  assign _0467_[30] = csr_addr_i == 12'hc9f;
-  assign _0467_[4] = csr_addr_i == 12'hc85;
-  assign _0467_[5] = csr_addr_i == 12'hc86;
-  assign _0467_[6] = csr_addr_i == 12'hc87;
-  assign _0467_[7] = csr_addr_i == 12'hc88;
-  assign _0467_[8] = csr_addr_i == 12'hc89;
-  assign _0467_[9] = csr_addr_i == 12'hc8a;
-  assign _0470_ = | _0469_;
-  assign _0469_[0] = csr_addr_i == 12'hc00;
-  assign _0469_[1] = csr_addr_i == 12'hc02;
-  assign _0469_[10] = csr_addr_i == 12'hc0b;
-  assign _0469_[11] = csr_addr_i == 12'hc0c;
-  assign _0469_[12] = csr_addr_i == 12'hc0d;
-  assign _0469_[13] = csr_addr_i == 12'hc0e;
-  assign _0469_[14] = csr_addr_i == 12'hc0f;
-  assign _0469_[15] = csr_addr_i == 12'hc10;
-  assign _0469_[16] = csr_addr_i == 12'hc11;
-  assign _0469_[17] = csr_addr_i == 12'hc12;
-  assign _0469_[18] = csr_addr_i == 12'hc13;
-  assign _0469_[19] = csr_addr_i == 12'hc14;
-  assign _0469_[2] = csr_addr_i == 12'hc03;
-  assign _0469_[20] = csr_addr_i == 12'hc15;
-  assign _0469_[21] = csr_addr_i == 12'hc16;
-  assign _0469_[22] = csr_addr_i == 12'hc17;
-  assign _0469_[23] = csr_addr_i == 12'hc18;
-  assign _0469_[24] = csr_addr_i == 12'hc19;
-  assign _0469_[25] = csr_addr_i == 12'hc1a;
-  assign _0469_[26] = csr_addr_i == 12'hc1b;
-  assign _0469_[27] = csr_addr_i == 12'hc1c;
-  assign _0469_[28] = csr_addr_i == 12'hc1d;
-  assign _0469_[29] = csr_addr_i == 12'hc1e;
-  assign _0469_[3] = csr_addr_i == 12'hc04;
-  assign _0469_[30] = csr_addr_i == 12'hc1f;
-  assign _0469_[4] = csr_addr_i == 12'hc05;
-  assign _0469_[5] = csr_addr_i == 12'hc06;
-  assign _0469_[6] = csr_addr_i == 12'hc07;
-  assign _0469_[7] = csr_addr_i == 12'hc08;
-  assign _0469_[8] = csr_addr_i == 12'hc09;
-  assign _0469_[9] = csr_addr_i == 12'hc0a;
-  assign _0472_ = | _0471_;
-  assign _0471_[0] = csr_addr_i == 12'hb80;
-  assign _0471_[1] = csr_addr_i == 12'hb82;
-  assign _0471_[10] = csr_addr_i == 12'hb8b;
-  assign _0471_[11] = csr_addr_i == 12'hb8c;
-  assign _0471_[12] = csr_addr_i == 12'hb8d;
-  assign _0471_[13] = csr_addr_i == 12'hb8e;
-  assign _0471_[14] = csr_addr_i == 12'hb8f;
-  assign _0471_[15] = csr_addr_i == 12'hb90;
-  assign _0471_[16] = csr_addr_i == 12'hb91;
-  assign _0471_[17] = csr_addr_i == 12'hb92;
-  assign _0471_[18] = csr_addr_i == 12'hb93;
-  assign _0471_[19] = csr_addr_i == 12'hb94;
-  assign _0471_[2] = csr_addr_i == 12'hb83;
-  assign _0471_[20] = csr_addr_i == 12'hb95;
-  assign _0471_[21] = csr_addr_i == 12'hb96;
-  assign _0471_[22] = csr_addr_i == 12'hb97;
-  assign _0471_[23] = csr_addr_i == 12'hb98;
-  assign _0471_[24] = csr_addr_i == 12'hb99;
-  assign _0471_[25] = csr_addr_i == 12'hb9a;
-  assign _0471_[26] = csr_addr_i == 12'hb9b;
-  assign _0471_[27] = csr_addr_i == 12'hb9c;
-  assign _0471_[28] = csr_addr_i == 12'hb9d;
-  assign _0471_[29] = csr_addr_i == 12'hb9e;
-  assign _0471_[3] = csr_addr_i == 12'hb84;
-  assign _0471_[30] = csr_addr_i == 12'hb9f;
-  assign _0471_[4] = csr_addr_i == 12'hb85;
-  assign _0471_[5] = csr_addr_i == 12'hb86;
-  assign _0471_[6] = csr_addr_i == 12'hb87;
-  assign _0471_[7] = csr_addr_i == 12'hb88;
-  assign _0471_[8] = csr_addr_i == 12'hb89;
-  assign _0471_[9] = csr_addr_i == 12'hb8a;
-  assign _0474_ = | _0473_;
-  assign _0473_[0] = csr_addr_i == 12'hb00;
-  assign _0473_[1] = csr_addr_i == 12'hb02;
-  assign _0473_[10] = csr_addr_i == 12'hb0b;
-  assign _0473_[11] = csr_addr_i == 12'hb0c;
-  assign _0473_[12] = csr_addr_i == 12'hb0d;
-  assign _0473_[13] = csr_addr_i == 12'hb0e;
-  assign _0473_[14] = csr_addr_i == 12'hb0f;
-  assign _0473_[15] = csr_addr_i == 12'hb10;
-  assign _0473_[16] = csr_addr_i == 12'hb11;
-  assign _0473_[17] = csr_addr_i == 12'hb12;
-  assign _0473_[18] = csr_addr_i == 12'hb13;
-  assign _0473_[19] = csr_addr_i == 12'hb14;
-  assign _0473_[2] = csr_addr_i == 12'hb03;
-  assign _0473_[20] = csr_addr_i == 12'hb15;
-  assign _0473_[21] = csr_addr_i == 12'hb16;
-  assign _0473_[22] = csr_addr_i == 12'hb17;
-  assign _0473_[23] = csr_addr_i == 12'hb18;
-  assign _0473_[24] = csr_addr_i == 12'hb19;
-  assign _0473_[25] = csr_addr_i == 12'hb1a;
-  assign _0473_[26] = csr_addr_i == 12'hb1b;
-  assign _0473_[27] = csr_addr_i == 12'hb1c;
-  assign _0473_[28] = csr_addr_i == 12'hb1d;
-  assign _0473_[29] = csr_addr_i == 12'hb1e;
-  assign _0473_[3] = csr_addr_i == 12'hb04;
-  assign _0473_[30] = csr_addr_i == 12'hb1f;
-  assign _0473_[4] = csr_addr_i == 12'hb05;
-  assign _0473_[5] = csr_addr_i == 12'hb06;
-  assign _0473_[6] = csr_addr_i == 12'hb07;
-  assign _0473_[7] = csr_addr_i == 12'hb08;
-  assign _0473_[8] = csr_addr_i == 12'hb09;
-  assign _0473_[9] = csr_addr_i == 12'hb0a;
-  assign _0476_ = | _0475_;
-  assign _0475_[0] = csr_addr_i == 12'h323;
-  assign _0475_[1] = csr_addr_i == 12'h324;
-  assign _0475_[10] = csr_addr_i == 12'h32d;
-  assign _0475_[11] = csr_addr_i == 12'h32e;
-  assign _0475_[12] = csr_addr_i == 12'h32f;
-  assign _0475_[13] = csr_addr_i == 12'h330;
-  assign _0475_[14] = csr_addr_i == 12'h331;
-  assign _0475_[15] = csr_addr_i == 12'h332;
-  assign _0475_[16] = csr_addr_i == 12'h333;
-  assign _0475_[17] = csr_addr_i == 12'h334;
-  assign _0475_[18] = csr_addr_i == 12'h335;
-  assign _0475_[19] = csr_addr_i == 12'h336;
-  assign _0475_[2] = csr_addr_i == 12'h325;
-  assign _0475_[20] = csr_addr_i == 12'h337;
-  assign _0475_[21] = csr_addr_i == 12'h338;
-  assign _0475_[22] = csr_addr_i == 12'h339;
-  assign _0475_[23] = csr_addr_i == 12'h33a;
-  assign _0475_[24] = csr_addr_i == 12'h33b;
-  assign _0475_[25] = csr_addr_i == 12'h33c;
-  assign _0475_[26] = csr_addr_i == 12'h33d;
-  assign _0475_[27] = csr_addr_i == 12'h33e;
-  assign _0475_[28] = csr_addr_i == 12'h33f;
-  assign _0475_[3] = csr_addr_i == 12'h326;
-  assign _0475_[4] = csr_addr_i == 12'h327;
-  assign _0475_[5] = csr_addr_i == 12'h328;
-  assign _0475_[6] = csr_addr_i == 12'h329;
-  assign _0475_[7] = csr_addr_i == 12'h32a;
-  assign _0475_[8] = csr_addr_i == 12'h32b;
-  assign _0475_[9] = csr_addr_i == 12'h32c;
-  assign _0477_ = csr_addr_i == 12'h320;
-  assign _0478_ = csr_addr_i == 12'h7b3;
-  assign _0479_ = csr_addr_i == 12'h7b2;
-  assign _0480_ = csr_addr_i == 12'h7b1;
-  assign _0481_ = csr_addr_i == 12'h7b0;
-  assign _0482_ = csr_addr_i == 12'h3bf;
-  assign _0483_ = csr_addr_i == 12'h3be;
-  assign _0484_ = csr_addr_i == 12'h3bd;
-  assign _0485_ = csr_addr_i == 12'h3bc;
-  assign _0486_ = csr_addr_i == 12'h3bb;
-  assign _0487_ = csr_addr_i == 12'h3ba;
-  assign _0488_ = csr_addr_i == 12'h3b9;
-  assign _0489_ = csr_addr_i == 12'h3b8;
-  assign _0490_ = csr_addr_i == 12'h3b7;
-  assign _0491_ = csr_addr_i == 12'h3b6;
-  assign _0492_ = csr_addr_i == 12'h3b5;
-  assign _0493_ = csr_addr_i == 12'h3b4;
-  assign _0494_ = csr_addr_i == 12'h3b3;
-  assign _0495_ = csr_addr_i == 12'h3b2;
-  assign _0496_ = csr_addr_i == 12'h3b1;
-  assign _0497_ = csr_addr_i == 12'h3b0;
-  assign _0498_ = csr_addr_i == 12'h3a3;
-  assign _0499_ = csr_addr_i == 12'h3a2;
-  assign _0500_ = csr_addr_i == 12'h3a1;
-  assign _0501_ = csr_addr_i == 12'h3a0;
-  assign _0502_ = csr_addr_i == 12'h344;
-  assign _0503_ = csr_addr_i == 12'h343;
-  assign _0504_ = csr_addr_i == 12'h342;
-  assign _0505_ = csr_addr_i == 12'h341;
-  assign _0506_ = csr_addr_i == 12'h305;
-  assign _0507_ = csr_addr_i == 12'h340;
-  assign _0508_ = csr_addr_i == 12'h306;
-  assign _0509_ = csr_addr_i == 12'h304;
-  assign _0510_ = csr_addr_i == 12'h301;
-  assign _0511_ = csr_addr_i == 12'hf14;
-  assign _0512_ = csr_addr_i == 12'hf12;
-  assign _0513_ = _0091_ ? 1'h0 : 1'h1;
-  assign _0185_ = _0514_ ? _0513_ : 1'hx;
-  assign _0514_ = csr_addr_i == 12'hbc4;
-  assign _0515_ = _0090_ ? 1'h0 : 1'h1;
-  assign _0184_ = _0516_ ? _0515_ : 1'hx;
-  assign _0516_ = csr_addr_i == 12'hbc2;
-  assign _0517_ = _0089_ ? 1'h0 : 1'h1;
-  assign _0183_ = _0518_ ? _0517_ : 1'hx;
-  assign _0518_ = csr_addr_i == 12'hbc1;
-  function [0:0] _2647_;
+  assign csr_rdata_o[16] = _1740_(1'h0, { 1'h0, hart_id_i[16], 1'h0, mie_q[0], 1'h0, mscratch_q[16], mtvec_q[16], mepc_q[16], _0024_[11], mtval_q[16], irq_fast_i[0], 20'h00000, dcsr_q[16], depc_q[16], dscratch0_q[16], dscratch1_q[16], 1'h0, _0048_[16], _0053_[16], _0064_[48], _0074_[16], _0083_[48], 3'h0, _0161_[16], _0162_[16], _0163_[16] }, { _0323_, _0322_, _0321_, _0320_, _0319_, _0318_, _0317_, _0316_, _0315_, _0314_, _0313_, _0312_, _0311_, _0310_, _0309_, _0308_, _0307_, _0306_, _0305_, _0304_, _0303_, _0302_, _0301_, _0300_, _0299_, _0298_, _0297_, _0296_, _0295_, _0294_, _0293_, _0292_, _0291_, _0290_, _0289_, _0288_, _0287_, _0285_, _0283_, _0281_, _0279_, _0277_, _0276_, _0275_, _0274_, _0273_, _0272_ });
+  assign _0272_ = csr_addr_i == 12'hbc4;
+  assign _0273_ = csr_addr_i == 12'hbc2;
+  assign _0274_ = csr_addr_i == 12'hbc1;
+  assign _0275_ = csr_addr_i == 12'h7a2;
+  assign _0276_ = csr_addr_i == 12'h7a1;
+  assign _0277_ = csr_addr_i == 12'h7a0;
+  assign _0279_ = | _0278_;
+  assign _0278_[0] = csr_addr_i == 12'hc80;
+  assign _0278_[1] = csr_addr_i == 12'hc82;
+  assign _0278_[10] = csr_addr_i == 12'hc8b;
+  assign _0278_[11] = csr_addr_i == 12'hc8c;
+  assign _0278_[12] = csr_addr_i == 12'hc8d;
+  assign _0278_[13] = csr_addr_i == 12'hc8e;
+  assign _0278_[14] = csr_addr_i == 12'hc8f;
+  assign _0278_[15] = csr_addr_i == 12'hc90;
+  assign _0278_[16] = csr_addr_i == 12'hc91;
+  assign _0278_[17] = csr_addr_i == 12'hc92;
+  assign _0278_[18] = csr_addr_i == 12'hc93;
+  assign _0278_[19] = csr_addr_i == 12'hc94;
+  assign _0278_[2] = csr_addr_i == 12'hc83;
+  assign _0278_[20] = csr_addr_i == 12'hc95;
+  assign _0278_[21] = csr_addr_i == 12'hc96;
+  assign _0278_[22] = csr_addr_i == 12'hc97;
+  assign _0278_[23] = csr_addr_i == 12'hc98;
+  assign _0278_[24] = csr_addr_i == 12'hc99;
+  assign _0278_[25] = csr_addr_i == 12'hc9a;
+  assign _0278_[26] = csr_addr_i == 12'hc9b;
+  assign _0278_[27] = csr_addr_i == 12'hc9c;
+  assign _0278_[28] = csr_addr_i == 12'hc9d;
+  assign _0278_[29] = csr_addr_i == 12'hc9e;
+  assign _0278_[3] = csr_addr_i == 12'hc84;
+  assign _0278_[30] = csr_addr_i == 12'hc9f;
+  assign _0278_[4] = csr_addr_i == 12'hc85;
+  assign _0278_[5] = csr_addr_i == 12'hc86;
+  assign _0278_[6] = csr_addr_i == 12'hc87;
+  assign _0278_[7] = csr_addr_i == 12'hc88;
+  assign _0278_[8] = csr_addr_i == 12'hc89;
+  assign _0278_[9] = csr_addr_i == 12'hc8a;
+  assign _0281_ = | _0280_;
+  assign _0280_[0] = csr_addr_i == 12'hc00;
+  assign _0280_[1] = csr_addr_i == 12'hc02;
+  assign _0280_[10] = csr_addr_i == 12'hc0b;
+  assign _0280_[11] = csr_addr_i == 12'hc0c;
+  assign _0280_[12] = csr_addr_i == 12'hc0d;
+  assign _0280_[13] = csr_addr_i == 12'hc0e;
+  assign _0280_[14] = csr_addr_i == 12'hc0f;
+  assign _0280_[15] = csr_addr_i == 12'hc10;
+  assign _0280_[16] = csr_addr_i == 12'hc11;
+  assign _0280_[17] = csr_addr_i == 12'hc12;
+  assign _0280_[18] = csr_addr_i == 12'hc13;
+  assign _0280_[19] = csr_addr_i == 12'hc14;
+  assign _0280_[2] = csr_addr_i == 12'hc03;
+  assign _0280_[20] = csr_addr_i == 12'hc15;
+  assign _0280_[21] = csr_addr_i == 12'hc16;
+  assign _0280_[22] = csr_addr_i == 12'hc17;
+  assign _0280_[23] = csr_addr_i == 12'hc18;
+  assign _0280_[24] = csr_addr_i == 12'hc19;
+  assign _0280_[25] = csr_addr_i == 12'hc1a;
+  assign _0280_[26] = csr_addr_i == 12'hc1b;
+  assign _0280_[27] = csr_addr_i == 12'hc1c;
+  assign _0280_[28] = csr_addr_i == 12'hc1d;
+  assign _0280_[29] = csr_addr_i == 12'hc1e;
+  assign _0280_[3] = csr_addr_i == 12'hc04;
+  assign _0280_[30] = csr_addr_i == 12'hc1f;
+  assign _0280_[4] = csr_addr_i == 12'hc05;
+  assign _0280_[5] = csr_addr_i == 12'hc06;
+  assign _0280_[6] = csr_addr_i == 12'hc07;
+  assign _0280_[7] = csr_addr_i == 12'hc08;
+  assign _0280_[8] = csr_addr_i == 12'hc09;
+  assign _0280_[9] = csr_addr_i == 12'hc0a;
+  assign _0283_ = | _0282_;
+  assign _0282_[0] = csr_addr_i == 12'hb80;
+  assign _0282_[1] = csr_addr_i == 12'hb82;
+  assign _0282_[10] = csr_addr_i == 12'hb8b;
+  assign _0282_[11] = csr_addr_i == 12'hb8c;
+  assign _0282_[12] = csr_addr_i == 12'hb8d;
+  assign _0282_[13] = csr_addr_i == 12'hb8e;
+  assign _0282_[14] = csr_addr_i == 12'hb8f;
+  assign _0282_[15] = csr_addr_i == 12'hb90;
+  assign _0282_[16] = csr_addr_i == 12'hb91;
+  assign _0282_[17] = csr_addr_i == 12'hb92;
+  assign _0282_[18] = csr_addr_i == 12'hb93;
+  assign _0282_[19] = csr_addr_i == 12'hb94;
+  assign _0282_[2] = csr_addr_i == 12'hb83;
+  assign _0282_[20] = csr_addr_i == 12'hb95;
+  assign _0282_[21] = csr_addr_i == 12'hb96;
+  assign _0282_[22] = csr_addr_i == 12'hb97;
+  assign _0282_[23] = csr_addr_i == 12'hb98;
+  assign _0282_[24] = csr_addr_i == 12'hb99;
+  assign _0282_[25] = csr_addr_i == 12'hb9a;
+  assign _0282_[26] = csr_addr_i == 12'hb9b;
+  assign _0282_[27] = csr_addr_i == 12'hb9c;
+  assign _0282_[28] = csr_addr_i == 12'hb9d;
+  assign _0282_[29] = csr_addr_i == 12'hb9e;
+  assign _0282_[3] = csr_addr_i == 12'hb84;
+  assign _0282_[30] = csr_addr_i == 12'hb9f;
+  assign _0282_[4] = csr_addr_i == 12'hb85;
+  assign _0282_[5] = csr_addr_i == 12'hb86;
+  assign _0282_[6] = csr_addr_i == 12'hb87;
+  assign _0282_[7] = csr_addr_i == 12'hb88;
+  assign _0282_[8] = csr_addr_i == 12'hb89;
+  assign _0282_[9] = csr_addr_i == 12'hb8a;
+  assign _0285_ = | _0284_;
+  assign _0284_[0] = csr_addr_i == 12'hb00;
+  assign _0284_[1] = csr_addr_i == 12'hb02;
+  assign _0284_[10] = csr_addr_i == 12'hb0b;
+  assign _0284_[11] = csr_addr_i == 12'hb0c;
+  assign _0284_[12] = csr_addr_i == 12'hb0d;
+  assign _0284_[13] = csr_addr_i == 12'hb0e;
+  assign _0284_[14] = csr_addr_i == 12'hb0f;
+  assign _0284_[15] = csr_addr_i == 12'hb10;
+  assign _0284_[16] = csr_addr_i == 12'hb11;
+  assign _0284_[17] = csr_addr_i == 12'hb12;
+  assign _0284_[18] = csr_addr_i == 12'hb13;
+  assign _0284_[19] = csr_addr_i == 12'hb14;
+  assign _0284_[2] = csr_addr_i == 12'hb03;
+  assign _0284_[20] = csr_addr_i == 12'hb15;
+  assign _0284_[21] = csr_addr_i == 12'hb16;
+  assign _0284_[22] = csr_addr_i == 12'hb17;
+  assign _0284_[23] = csr_addr_i == 12'hb18;
+  assign _0284_[24] = csr_addr_i == 12'hb19;
+  assign _0284_[25] = csr_addr_i == 12'hb1a;
+  assign _0284_[26] = csr_addr_i == 12'hb1b;
+  assign _0284_[27] = csr_addr_i == 12'hb1c;
+  assign _0284_[28] = csr_addr_i == 12'hb1d;
+  assign _0284_[29] = csr_addr_i == 12'hb1e;
+  assign _0284_[3] = csr_addr_i == 12'hb04;
+  assign _0284_[30] = csr_addr_i == 12'hb1f;
+  assign _0284_[4] = csr_addr_i == 12'hb05;
+  assign _0284_[5] = csr_addr_i == 12'hb06;
+  assign _0284_[6] = csr_addr_i == 12'hb07;
+  assign _0284_[7] = csr_addr_i == 12'hb08;
+  assign _0284_[8] = csr_addr_i == 12'hb09;
+  assign _0284_[9] = csr_addr_i == 12'hb0a;
+  assign _0287_ = | _0286_;
+  assign _0286_[0] = csr_addr_i == 12'h323;
+  assign _0286_[1] = csr_addr_i == 12'h324;
+  assign _0286_[10] = csr_addr_i == 12'h32d;
+  assign _0286_[11] = csr_addr_i == 12'h32e;
+  assign _0286_[12] = csr_addr_i == 12'h32f;
+  assign _0286_[13] = csr_addr_i == 12'h330;
+  assign _0286_[14] = csr_addr_i == 12'h331;
+  assign _0286_[15] = csr_addr_i == 12'h332;
+  assign _0286_[16] = csr_addr_i == 12'h333;
+  assign _0286_[17] = csr_addr_i == 12'h334;
+  assign _0286_[18] = csr_addr_i == 12'h335;
+  assign _0286_[19] = csr_addr_i == 12'h336;
+  assign _0286_[2] = csr_addr_i == 12'h325;
+  assign _0286_[20] = csr_addr_i == 12'h337;
+  assign _0286_[21] = csr_addr_i == 12'h338;
+  assign _0286_[22] = csr_addr_i == 12'h339;
+  assign _0286_[23] = csr_addr_i == 12'h33a;
+  assign _0286_[24] = csr_addr_i == 12'h33b;
+  assign _0286_[25] = csr_addr_i == 12'h33c;
+  assign _0286_[26] = csr_addr_i == 12'h33d;
+  assign _0286_[27] = csr_addr_i == 12'h33e;
+  assign _0286_[28] = csr_addr_i == 12'h33f;
+  assign _0286_[3] = csr_addr_i == 12'h326;
+  assign _0286_[4] = csr_addr_i == 12'h327;
+  assign _0286_[5] = csr_addr_i == 12'h328;
+  assign _0286_[6] = csr_addr_i == 12'h329;
+  assign _0286_[7] = csr_addr_i == 12'h32a;
+  assign _0286_[8] = csr_addr_i == 12'h32b;
+  assign _0286_[9] = csr_addr_i == 12'h32c;
+  assign _0288_ = csr_addr_i == 12'h320;
+  assign _0289_ = csr_addr_i == 12'h7b3;
+  assign _0290_ = csr_addr_i == 12'h7b2;
+  assign _0291_ = csr_addr_i == 12'h7b1;
+  assign _0292_ = csr_addr_i == 12'h7b0;
+  assign _0293_ = csr_addr_i == 12'h3bf;
+  assign _0294_ = csr_addr_i == 12'h3be;
+  assign _0295_ = csr_addr_i == 12'h3bd;
+  assign _0296_ = csr_addr_i == 12'h3bc;
+  assign _0297_ = csr_addr_i == 12'h3bb;
+  assign _0298_ = csr_addr_i == 12'h3ba;
+  assign _0299_ = csr_addr_i == 12'h3b9;
+  assign _0300_ = csr_addr_i == 12'h3b8;
+  assign _0301_ = csr_addr_i == 12'h3b7;
+  assign _0302_ = csr_addr_i == 12'h3b6;
+  assign _0303_ = csr_addr_i == 12'h3b5;
+  assign _0304_ = csr_addr_i == 12'h3b4;
+  assign _0305_ = csr_addr_i == 12'h3b3;
+  assign _0306_ = csr_addr_i == 12'h3b2;
+  assign _0307_ = csr_addr_i == 12'h3b1;
+  assign _0308_ = csr_addr_i == 12'h3b0;
+  assign _0309_ = csr_addr_i == 12'h3a3;
+  assign _0310_ = csr_addr_i == 12'h3a2;
+  assign _0311_ = csr_addr_i == 12'h3a1;
+  assign _0312_ = csr_addr_i == 12'h3a0;
+  assign _0313_ = csr_addr_i == 12'h344;
+  assign _0314_ = csr_addr_i == 12'h343;
+  assign _0315_ = csr_addr_i == 12'h342;
+  assign _0316_ = csr_addr_i == 12'h341;
+  assign _0317_ = csr_addr_i == 12'h305;
+  assign _0318_ = csr_addr_i == 12'h340;
+  assign _0319_ = csr_addr_i == 12'h306;
+  assign _0320_ = csr_addr_i == 12'h304;
+  assign _0321_ = csr_addr_i == 12'h301;
+  assign _0322_ = csr_addr_i == 12'hf14;
+  assign _0323_ = csr_addr_i == 12'hf12;
+  assign _0324_ = _0091_ ? 1'h0 : 1'h1;
+  assign _0185_ = _0325_ ? _0324_ : 1'hx;
+  assign _0325_ = csr_addr_i == 12'hbc4;
+  assign _0326_ = _0090_ ? 1'h0 : 1'h1;
+  assign _0184_ = _0327_ ? _0326_ : 1'hx;
+  assign _0327_ = csr_addr_i == 12'hbc2;
+  assign _0328_ = _0089_ ? 1'h0 : 1'h1;
+  assign _0183_ = _0329_ ? _0328_ : 1'hx;
+  assign _0329_ = csr_addr_i == 12'hbc1;
+  function [0:0] _1950_;
     input [0:0] a;
     input [45:0] b;
     input [45:0] s;
     casez (s) // synopsys parallel_case
       46'b?????????????????????????????????????????????1:
-        _2647_ = b[0:0];
+        _1950_ = b[0:0];
       46'b????????????????????????????????????????????1?:
-        _2647_ = b[1:1];
+        _1950_ = b[1:1];
       46'b???????????????????????????????????????????1??:
-        _2647_ = b[2:2];
+        _1950_ = b[2:2];
       46'b??????????????????????????????????????????1???:
-        _2647_ = b[3:3];
+        _1950_ = b[3:3];
       46'b?????????????????????????????????????????1????:
-        _2647_ = b[4:4];
+        _1950_ = b[4:4];
       46'b????????????????????????????????????????1?????:
-        _2647_ = b[5:5];
+        _1950_ = b[5:5];
       46'b???????????????????????????????????????1??????:
-        _2647_ = b[6:6];
+        _1950_ = b[6:6];
       46'b??????????????????????????????????????1???????:
-        _2647_ = b[7:7];
+        _1950_ = b[7:7];
       46'b?????????????????????????????????????1????????:
-        _2647_ = b[8:8];
+        _1950_ = b[8:8];
       46'b????????????????????????????????????1?????????:
-        _2647_ = b[9:9];
+        _1950_ = b[9:9];
       46'b???????????????????????????????????1??????????:
-        _2647_ = b[10:10];
+        _1950_ = b[10:10];
       46'b??????????????????????????????????1???????????:
-        _2647_ = b[11:11];
+        _1950_ = b[11:11];
       46'b?????????????????????????????????1????????????:
-        _2647_ = b[12:12];
+        _1950_ = b[12:12];
       46'b????????????????????????????????1?????????????:
-        _2647_ = b[13:13];
+        _1950_ = b[13:13];
       46'b???????????????????????????????1??????????????:
-        _2647_ = b[14:14];
+        _1950_ = b[14:14];
       46'b??????????????????????????????1???????????????:
-        _2647_ = b[15:15];
+        _1950_ = b[15:15];
       46'b?????????????????????????????1????????????????:
-        _2647_ = b[16:16];
+        _1950_ = b[16:16];
       46'b????????????????????????????1?????????????????:
-        _2647_ = b[17:17];
+        _1950_ = b[17:17];
       46'b???????????????????????????1??????????????????:
-        _2647_ = b[18:18];
+        _1950_ = b[18:18];
       46'b??????????????????????????1???????????????????:
-        _2647_ = b[19:19];
+        _1950_ = b[19:19];
       46'b?????????????????????????1????????????????????:
-        _2647_ = b[20:20];
+        _1950_ = b[20:20];
       46'b????????????????????????1?????????????????????:
-        _2647_ = b[21:21];
+        _1950_ = b[21:21];
       46'b???????????????????????1??????????????????????:
-        _2647_ = b[22:22];
+        _1950_ = b[22:22];
       46'b??????????????????????1???????????????????????:
-        _2647_ = b[23:23];
+        _1950_ = b[23:23];
       46'b?????????????????????1????????????????????????:
-        _2647_ = b[24:24];
+        _1950_ = b[24:24];
       46'b????????????????????1?????????????????????????:
-        _2647_ = b[25:25];
+        _1950_ = b[25:25];
       46'b???????????????????1??????????????????????????:
-        _2647_ = b[26:26];
+        _1950_ = b[26:26];
       46'b??????????????????1???????????????????????????:
-        _2647_ = b[27:27];
+        _1950_ = b[27:27];
       46'b?????????????????1????????????????????????????:
-        _2647_ = b[28:28];
+        _1950_ = b[28:28];
       46'b????????????????1?????????????????????????????:
-        _2647_ = b[29:29];
+        _1950_ = b[29:29];
       46'b???????????????1??????????????????????????????:
-        _2647_ = b[30:30];
+        _1950_ = b[30:30];
       46'b??????????????1???????????????????????????????:
-        _2647_ = b[31:31];
+        _1950_ = b[31:31];
       46'b?????????????1????????????????????????????????:
-        _2647_ = b[32:32];
+        _1950_ = b[32:32];
       46'b????????????1?????????????????????????????????:
-        _2647_ = b[33:33];
+        _1950_ = b[33:33];
       46'b???????????1??????????????????????????????????:
-        _2647_ = b[34:34];
+        _1950_ = b[34:34];
       46'b??????????1???????????????????????????????????:
-        _2647_ = b[35:35];
+        _1950_ = b[35:35];
       46'b?????????1????????????????????????????????????:
-        _2647_ = b[36:36];
+        _1950_ = b[36:36];
       46'b????????1?????????????????????????????????????:
-        _2647_ = b[37:37];
+        _1950_ = b[37:37];
       46'b???????1??????????????????????????????????????:
-        _2647_ = b[38:38];
+        _1950_ = b[38:38];
       46'b??????1???????????????????????????????????????:
-        _2647_ = b[39:39];
+        _1950_ = b[39:39];
       46'b?????1????????????????????????????????????????:
-        _2647_ = b[40:40];
+        _1950_ = b[40:40];
       46'b????1?????????????????????????????????????????:
-        _2647_ = b[41:41];
+        _1950_ = b[41:41];
       46'b???1??????????????????????????????????????????:
-        _2647_ = b[42:42];
+        _1950_ = b[42:42];
       46'b??1???????????????????????????????????????????:
-        _2647_ = b[43:43];
+        _1950_ = b[43:43];
       46'b?1????????????????????????????????????????????:
-        _2647_ = b[44:44];
+        _1950_ = b[44:44];
       46'b1?????????????????????????????????????????????:
-        _2647_ = b[45:45];
+        _1950_ = b[45:45];
       default:
-        _2647_ = a;
+        _1950_ = a;
     endcase
   endfunction
-  assign csr_rdata_o[8] = _2647_(1'h0, { 1'h0, hart_id_i[8], 2'h2, mscratch_q[8], mtvec_q[8], mepc_q[8], _0024_[3], mtval_q[8], 20'h00000, dcsr_q[8], depc_q[8], dscratch0_q[8], dscratch1_q[8], 1'h0, _0048_[8], _0053_[8], _0064_[40], _0074_[8], _0083_[40], 4'h0, _0161_[8], _0162_[8], _0163_[8] }, { _0569_, _0568_, _0567_, _0566_, _0565_, _0564_, _0563_, _0562_, _0561_, _0560_, _0559_, _0558_, _0557_, _0556_, _0555_, _0554_, _0553_, _0552_, _0551_, _0550_, _0549_, _0548_, _0547_, _0546_, _0545_, _0544_, _0543_, _0542_, _0541_, _0540_, _0539_, _0538_, _0537_, _0536_, _0535_, _0533_, _0531_, _0529_, _0527_, _0525_, _0524_, _0523_, _0522_, _0521_, _0520_, _0519_ });
-  assign _0519_ = csr_addr_i == 12'hbc4;
-  assign _0520_ = csr_addr_i == 12'hbc2;
-  assign _0521_ = csr_addr_i == 12'hbc1;
-  assign _0522_ = csr_addr_i == 12'h7c0;
-  assign _0523_ = csr_addr_i == 12'h7a2;
-  assign _0524_ = csr_addr_i == 12'h7a1;
-  assign _0525_ = csr_addr_i == 12'h7a0;
-  assign _0527_ = | _0526_;
-  assign _0526_[0] = csr_addr_i == 12'hc80;
-  assign _0526_[1] = csr_addr_i == 12'hc82;
-  assign _0526_[10] = csr_addr_i == 12'hc8b;
-  assign _0526_[11] = csr_addr_i == 12'hc8c;
-  assign _0526_[12] = csr_addr_i == 12'hc8d;
-  assign _0526_[13] = csr_addr_i == 12'hc8e;
-  assign _0526_[14] = csr_addr_i == 12'hc8f;
-  assign _0526_[15] = csr_addr_i == 12'hc90;
-  assign _0526_[16] = csr_addr_i == 12'hc91;
-  assign _0526_[17] = csr_addr_i == 12'hc92;
-  assign _0526_[18] = csr_addr_i == 12'hc93;
-  assign _0526_[19] = csr_addr_i == 12'hc94;
-  assign _0526_[2] = csr_addr_i == 12'hc83;
-  assign _0526_[20] = csr_addr_i == 12'hc95;
-  assign _0526_[21] = csr_addr_i == 12'hc96;
-  assign _0526_[22] = csr_addr_i == 12'hc97;
-  assign _0526_[23] = csr_addr_i == 12'hc98;
-  assign _0526_[24] = csr_addr_i == 12'hc99;
-  assign _0526_[25] = csr_addr_i == 12'hc9a;
-  assign _0526_[26] = csr_addr_i == 12'hc9b;
-  assign _0526_[27] = csr_addr_i == 12'hc9c;
-  assign _0526_[28] = csr_addr_i == 12'hc9d;
-  assign _0526_[29] = csr_addr_i == 12'hc9e;
-  assign _0526_[3] = csr_addr_i == 12'hc84;
-  assign _0526_[30] = csr_addr_i == 12'hc9f;
-  assign _0526_[4] = csr_addr_i == 12'hc85;
-  assign _0526_[5] = csr_addr_i == 12'hc86;
-  assign _0526_[6] = csr_addr_i == 12'hc87;
-  assign _0526_[7] = csr_addr_i == 12'hc88;
-  assign _0526_[8] = csr_addr_i == 12'hc89;
-  assign _0526_[9] = csr_addr_i == 12'hc8a;
-  assign _0529_ = | _0528_;
-  assign _0528_[0] = csr_addr_i == 12'hc00;
-  assign _0528_[1] = csr_addr_i == 12'hc02;
-  assign _0528_[10] = csr_addr_i == 12'hc0b;
-  assign _0528_[11] = csr_addr_i == 12'hc0c;
-  assign _0528_[12] = csr_addr_i == 12'hc0d;
-  assign _0528_[13] = csr_addr_i == 12'hc0e;
-  assign _0528_[14] = csr_addr_i == 12'hc0f;
-  assign _0528_[15] = csr_addr_i == 12'hc10;
-  assign _0528_[16] = csr_addr_i == 12'hc11;
-  assign _0528_[17] = csr_addr_i == 12'hc12;
-  assign _0528_[18] = csr_addr_i == 12'hc13;
-  assign _0528_[19] = csr_addr_i == 12'hc14;
-  assign _0528_[2] = csr_addr_i == 12'hc03;
-  assign _0528_[20] = csr_addr_i == 12'hc15;
-  assign _0528_[21] = csr_addr_i == 12'hc16;
-  assign _0528_[22] = csr_addr_i == 12'hc17;
-  assign _0528_[23] = csr_addr_i == 12'hc18;
-  assign _0528_[24] = csr_addr_i == 12'hc19;
-  assign _0528_[25] = csr_addr_i == 12'hc1a;
-  assign _0528_[26] = csr_addr_i == 12'hc1b;
-  assign _0528_[27] = csr_addr_i == 12'hc1c;
-  assign _0528_[28] = csr_addr_i == 12'hc1d;
-  assign _0528_[29] = csr_addr_i == 12'hc1e;
-  assign _0528_[3] = csr_addr_i == 12'hc04;
-  assign _0528_[30] = csr_addr_i == 12'hc1f;
-  assign _0528_[4] = csr_addr_i == 12'hc05;
-  assign _0528_[5] = csr_addr_i == 12'hc06;
-  assign _0528_[6] = csr_addr_i == 12'hc07;
-  assign _0528_[7] = csr_addr_i == 12'hc08;
-  assign _0528_[8] = csr_addr_i == 12'hc09;
-  assign _0528_[9] = csr_addr_i == 12'hc0a;
-  assign _0531_ = | _0530_;
-  assign _0530_[0] = csr_addr_i == 12'hb80;
-  assign _0530_[1] = csr_addr_i == 12'hb82;
-  assign _0530_[10] = csr_addr_i == 12'hb8b;
-  assign _0530_[11] = csr_addr_i == 12'hb8c;
-  assign _0530_[12] = csr_addr_i == 12'hb8d;
-  assign _0530_[13] = csr_addr_i == 12'hb8e;
-  assign _0530_[14] = csr_addr_i == 12'hb8f;
-  assign _0530_[15] = csr_addr_i == 12'hb90;
-  assign _0530_[16] = csr_addr_i == 12'hb91;
-  assign _0530_[17] = csr_addr_i == 12'hb92;
-  assign _0530_[18] = csr_addr_i == 12'hb93;
-  assign _0530_[19] = csr_addr_i == 12'hb94;
-  assign _0530_[2] = csr_addr_i == 12'hb83;
-  assign _0530_[20] = csr_addr_i == 12'hb95;
-  assign _0530_[21] = csr_addr_i == 12'hb96;
-  assign _0530_[22] = csr_addr_i == 12'hb97;
-  assign _0530_[23] = csr_addr_i == 12'hb98;
-  assign _0530_[24] = csr_addr_i == 12'hb99;
-  assign _0530_[25] = csr_addr_i == 12'hb9a;
-  assign _0530_[26] = csr_addr_i == 12'hb9b;
-  assign _0530_[27] = csr_addr_i == 12'hb9c;
-  assign _0530_[28] = csr_addr_i == 12'hb9d;
-  assign _0530_[29] = csr_addr_i == 12'hb9e;
-  assign _0530_[3] = csr_addr_i == 12'hb84;
-  assign _0530_[30] = csr_addr_i == 12'hb9f;
-  assign _0530_[4] = csr_addr_i == 12'hb85;
-  assign _0530_[5] = csr_addr_i == 12'hb86;
-  assign _0530_[6] = csr_addr_i == 12'hb87;
-  assign _0530_[7] = csr_addr_i == 12'hb88;
-  assign _0530_[8] = csr_addr_i == 12'hb89;
-  assign _0530_[9] = csr_addr_i == 12'hb8a;
-  assign _0533_ = | _0532_;
-  assign _0532_[0] = csr_addr_i == 12'hb00;
-  assign _0532_[1] = csr_addr_i == 12'hb02;
-  assign _0532_[10] = csr_addr_i == 12'hb0b;
-  assign _0532_[11] = csr_addr_i == 12'hb0c;
-  assign _0532_[12] = csr_addr_i == 12'hb0d;
-  assign _0532_[13] = csr_addr_i == 12'hb0e;
-  assign _0532_[14] = csr_addr_i == 12'hb0f;
-  assign _0532_[15] = csr_addr_i == 12'hb10;
-  assign _0532_[16] = csr_addr_i == 12'hb11;
-  assign _0532_[17] = csr_addr_i == 12'hb12;
-  assign _0532_[18] = csr_addr_i == 12'hb13;
-  assign _0532_[19] = csr_addr_i == 12'hb14;
-  assign _0532_[2] = csr_addr_i == 12'hb03;
-  assign _0532_[20] = csr_addr_i == 12'hb15;
-  assign _0532_[21] = csr_addr_i == 12'hb16;
-  assign _0532_[22] = csr_addr_i == 12'hb17;
-  assign _0532_[23] = csr_addr_i == 12'hb18;
-  assign _0532_[24] = csr_addr_i == 12'hb19;
-  assign _0532_[25] = csr_addr_i == 12'hb1a;
-  assign _0532_[26] = csr_addr_i == 12'hb1b;
-  assign _0532_[27] = csr_addr_i == 12'hb1c;
-  assign _0532_[28] = csr_addr_i == 12'hb1d;
-  assign _0532_[29] = csr_addr_i == 12'hb1e;
-  assign _0532_[3] = csr_addr_i == 12'hb04;
-  assign _0532_[30] = csr_addr_i == 12'hb1f;
-  assign _0532_[4] = csr_addr_i == 12'hb05;
-  assign _0532_[5] = csr_addr_i == 12'hb06;
-  assign _0532_[6] = csr_addr_i == 12'hb07;
-  assign _0532_[7] = csr_addr_i == 12'hb08;
-  assign _0532_[8] = csr_addr_i == 12'hb09;
-  assign _0532_[9] = csr_addr_i == 12'hb0a;
-  assign _0535_ = | _0534_;
-  assign _0534_[0] = csr_addr_i == 12'h323;
-  assign _0534_[1] = csr_addr_i == 12'h324;
-  assign _0534_[10] = csr_addr_i == 12'h32d;
-  assign _0534_[11] = csr_addr_i == 12'h32e;
-  assign _0534_[12] = csr_addr_i == 12'h32f;
-  assign _0534_[13] = csr_addr_i == 12'h330;
-  assign _0534_[14] = csr_addr_i == 12'h331;
-  assign _0534_[15] = csr_addr_i == 12'h332;
-  assign _0534_[16] = csr_addr_i == 12'h333;
-  assign _0534_[17] = csr_addr_i == 12'h334;
-  assign _0534_[18] = csr_addr_i == 12'h335;
-  assign _0534_[19] = csr_addr_i == 12'h336;
-  assign _0534_[2] = csr_addr_i == 12'h325;
-  assign _0534_[20] = csr_addr_i == 12'h337;
-  assign _0534_[21] = csr_addr_i == 12'h338;
-  assign _0534_[22] = csr_addr_i == 12'h339;
-  assign _0534_[23] = csr_addr_i == 12'h33a;
-  assign _0534_[24] = csr_addr_i == 12'h33b;
-  assign _0534_[25] = csr_addr_i == 12'h33c;
-  assign _0534_[26] = csr_addr_i == 12'h33d;
-  assign _0534_[27] = csr_addr_i == 12'h33e;
-  assign _0534_[28] = csr_addr_i == 12'h33f;
-  assign _0534_[3] = csr_addr_i == 12'h326;
-  assign _0534_[4] = csr_addr_i == 12'h327;
-  assign _0534_[5] = csr_addr_i == 12'h328;
-  assign _0534_[6] = csr_addr_i == 12'h329;
-  assign _0534_[7] = csr_addr_i == 12'h32a;
-  assign _0534_[8] = csr_addr_i == 12'h32b;
-  assign _0534_[9] = csr_addr_i == 12'h32c;
-  assign _0536_ = csr_addr_i == 12'h320;
-  assign _0537_ = csr_addr_i == 12'h7b3;
-  assign _0538_ = csr_addr_i == 12'h7b2;
-  assign _0539_ = csr_addr_i == 12'h7b1;
-  assign _0540_ = csr_addr_i == 12'h7b0;
-  assign _0541_ = csr_addr_i == 12'h3bf;
-  assign _0542_ = csr_addr_i == 12'h3be;
-  assign _0543_ = csr_addr_i == 12'h3bd;
-  assign _0544_ = csr_addr_i == 12'h3bc;
-  assign _0545_ = csr_addr_i == 12'h3bb;
-  assign _0546_ = csr_addr_i == 12'h3ba;
-  assign _0547_ = csr_addr_i == 12'h3b9;
-  assign _0548_ = csr_addr_i == 12'h3b8;
-  assign _0549_ = csr_addr_i == 12'h3b7;
-  assign _0550_ = csr_addr_i == 12'h3b6;
-  assign _0551_ = csr_addr_i == 12'h3b5;
-  assign _0552_ = csr_addr_i == 12'h3b4;
-  assign _0553_ = csr_addr_i == 12'h3b3;
-  assign _0554_ = csr_addr_i == 12'h3b2;
-  assign _0555_ = csr_addr_i == 12'h3b1;
-  assign _0556_ = csr_addr_i == 12'h3b0;
-  assign _0557_ = csr_addr_i == 12'h3a3;
-  assign _0558_ = csr_addr_i == 12'h3a2;
-  assign _0559_ = csr_addr_i == 12'h3a1;
-  assign _0560_ = csr_addr_i == 12'h3a0;
-  assign _0561_ = csr_addr_i == 12'h343;
-  assign _0562_ = csr_addr_i == 12'h342;
-  assign _0563_ = csr_addr_i == 12'h341;
-  assign _0564_ = csr_addr_i == 12'h305;
-  assign _0565_ = csr_addr_i == 12'h340;
-  assign _0566_ = csr_addr_i == 12'h306;
-  assign _0567_ = csr_addr_i == 12'h301;
-  assign _0568_ = csr_addr_i == 12'hf14;
-  assign _0569_ = csr_addr_i == 12'hf12;
-  function [2:0] _2847_;
+  assign csr_rdata_o[8] = _1950_(1'h0, { 1'h0, hart_id_i[8], 2'h2, mscratch_q[8], mtvec_q[8], mepc_q[8], _0024_[3], mtval_q[8], 20'h00000, dcsr_q[8], depc_q[8], dscratch0_q[8], dscratch1_q[8], 1'h0, _0048_[8], _0053_[8], _0064_[40], _0074_[8], _0083_[40], 4'h0, _0161_[8], _0162_[8], _0163_[8] }, { _0380_, _0379_, _0378_, _0377_, _0376_, _0375_, _0374_, _0373_, _0372_, _0371_, _0370_, _0369_, _0368_, _0367_, _0366_, _0365_, _0364_, _0363_, _0362_, _0361_, _0360_, _0359_, _0358_, _0357_, _0356_, _0355_, _0354_, _0353_, _0352_, _0351_, _0350_, _0349_, _0348_, _0347_, _0346_, _0344_, _0342_, _0340_, _0338_, _0336_, _0335_, _0334_, _0333_, _0332_, _0331_, _0330_ });
+  assign _0330_ = csr_addr_i == 12'hbc4;
+  assign _0331_ = csr_addr_i == 12'hbc2;
+  assign _0332_ = csr_addr_i == 12'hbc1;
+  assign _0333_ = csr_addr_i == 12'h7c0;
+  assign _0334_ = csr_addr_i == 12'h7a2;
+  assign _0335_ = csr_addr_i == 12'h7a1;
+  assign _0336_ = csr_addr_i == 12'h7a0;
+  assign _0338_ = | _0337_;
+  assign _0337_[0] = csr_addr_i == 12'hc80;
+  assign _0337_[1] = csr_addr_i == 12'hc82;
+  assign _0337_[10] = csr_addr_i == 12'hc8b;
+  assign _0337_[11] = csr_addr_i == 12'hc8c;
+  assign _0337_[12] = csr_addr_i == 12'hc8d;
+  assign _0337_[13] = csr_addr_i == 12'hc8e;
+  assign _0337_[14] = csr_addr_i == 12'hc8f;
+  assign _0337_[15] = csr_addr_i == 12'hc90;
+  assign _0337_[16] = csr_addr_i == 12'hc91;
+  assign _0337_[17] = csr_addr_i == 12'hc92;
+  assign _0337_[18] = csr_addr_i == 12'hc93;
+  assign _0337_[19] = csr_addr_i == 12'hc94;
+  assign _0337_[2] = csr_addr_i == 12'hc83;
+  assign _0337_[20] = csr_addr_i == 12'hc95;
+  assign _0337_[21] = csr_addr_i == 12'hc96;
+  assign _0337_[22] = csr_addr_i == 12'hc97;
+  assign _0337_[23] = csr_addr_i == 12'hc98;
+  assign _0337_[24] = csr_addr_i == 12'hc99;
+  assign _0337_[25] = csr_addr_i == 12'hc9a;
+  assign _0337_[26] = csr_addr_i == 12'hc9b;
+  assign _0337_[27] = csr_addr_i == 12'hc9c;
+  assign _0337_[28] = csr_addr_i == 12'hc9d;
+  assign _0337_[29] = csr_addr_i == 12'hc9e;
+  assign _0337_[3] = csr_addr_i == 12'hc84;
+  assign _0337_[30] = csr_addr_i == 12'hc9f;
+  assign _0337_[4] = csr_addr_i == 12'hc85;
+  assign _0337_[5] = csr_addr_i == 12'hc86;
+  assign _0337_[6] = csr_addr_i == 12'hc87;
+  assign _0337_[7] = csr_addr_i == 12'hc88;
+  assign _0337_[8] = csr_addr_i == 12'hc89;
+  assign _0337_[9] = csr_addr_i == 12'hc8a;
+  assign _0340_ = | _0339_;
+  assign _0339_[0] = csr_addr_i == 12'hc00;
+  assign _0339_[1] = csr_addr_i == 12'hc02;
+  assign _0339_[10] = csr_addr_i == 12'hc0b;
+  assign _0339_[11] = csr_addr_i == 12'hc0c;
+  assign _0339_[12] = csr_addr_i == 12'hc0d;
+  assign _0339_[13] = csr_addr_i == 12'hc0e;
+  assign _0339_[14] = csr_addr_i == 12'hc0f;
+  assign _0339_[15] = csr_addr_i == 12'hc10;
+  assign _0339_[16] = csr_addr_i == 12'hc11;
+  assign _0339_[17] = csr_addr_i == 12'hc12;
+  assign _0339_[18] = csr_addr_i == 12'hc13;
+  assign _0339_[19] = csr_addr_i == 12'hc14;
+  assign _0339_[2] = csr_addr_i == 12'hc03;
+  assign _0339_[20] = csr_addr_i == 12'hc15;
+  assign _0339_[21] = csr_addr_i == 12'hc16;
+  assign _0339_[22] = csr_addr_i == 12'hc17;
+  assign _0339_[23] = csr_addr_i == 12'hc18;
+  assign _0339_[24] = csr_addr_i == 12'hc19;
+  assign _0339_[25] = csr_addr_i == 12'hc1a;
+  assign _0339_[26] = csr_addr_i == 12'hc1b;
+  assign _0339_[27] = csr_addr_i == 12'hc1c;
+  assign _0339_[28] = csr_addr_i == 12'hc1d;
+  assign _0339_[29] = csr_addr_i == 12'hc1e;
+  assign _0339_[3] = csr_addr_i == 12'hc04;
+  assign _0339_[30] = csr_addr_i == 12'hc1f;
+  assign _0339_[4] = csr_addr_i == 12'hc05;
+  assign _0339_[5] = csr_addr_i == 12'hc06;
+  assign _0339_[6] = csr_addr_i == 12'hc07;
+  assign _0339_[7] = csr_addr_i == 12'hc08;
+  assign _0339_[8] = csr_addr_i == 12'hc09;
+  assign _0339_[9] = csr_addr_i == 12'hc0a;
+  assign _0342_ = | _0341_;
+  assign _0341_[0] = csr_addr_i == 12'hb80;
+  assign _0341_[1] = csr_addr_i == 12'hb82;
+  assign _0341_[10] = csr_addr_i == 12'hb8b;
+  assign _0341_[11] = csr_addr_i == 12'hb8c;
+  assign _0341_[12] = csr_addr_i == 12'hb8d;
+  assign _0341_[13] = csr_addr_i == 12'hb8e;
+  assign _0341_[14] = csr_addr_i == 12'hb8f;
+  assign _0341_[15] = csr_addr_i == 12'hb90;
+  assign _0341_[16] = csr_addr_i == 12'hb91;
+  assign _0341_[17] = csr_addr_i == 12'hb92;
+  assign _0341_[18] = csr_addr_i == 12'hb93;
+  assign _0341_[19] = csr_addr_i == 12'hb94;
+  assign _0341_[2] = csr_addr_i == 12'hb83;
+  assign _0341_[20] = csr_addr_i == 12'hb95;
+  assign _0341_[21] = csr_addr_i == 12'hb96;
+  assign _0341_[22] = csr_addr_i == 12'hb97;
+  assign _0341_[23] = csr_addr_i == 12'hb98;
+  assign _0341_[24] = csr_addr_i == 12'hb99;
+  assign _0341_[25] = csr_addr_i == 12'hb9a;
+  assign _0341_[26] = csr_addr_i == 12'hb9b;
+  assign _0341_[27] = csr_addr_i == 12'hb9c;
+  assign _0341_[28] = csr_addr_i == 12'hb9d;
+  assign _0341_[29] = csr_addr_i == 12'hb9e;
+  assign _0341_[3] = csr_addr_i == 12'hb84;
+  assign _0341_[30] = csr_addr_i == 12'hb9f;
+  assign _0341_[4] = csr_addr_i == 12'hb85;
+  assign _0341_[5] = csr_addr_i == 12'hb86;
+  assign _0341_[6] = csr_addr_i == 12'hb87;
+  assign _0341_[7] = csr_addr_i == 12'hb88;
+  assign _0341_[8] = csr_addr_i == 12'hb89;
+  assign _0341_[9] = csr_addr_i == 12'hb8a;
+  assign _0344_ = | _0343_;
+  assign _0343_[0] = csr_addr_i == 12'hb00;
+  assign _0343_[1] = csr_addr_i == 12'hb02;
+  assign _0343_[10] = csr_addr_i == 12'hb0b;
+  assign _0343_[11] = csr_addr_i == 12'hb0c;
+  assign _0343_[12] = csr_addr_i == 12'hb0d;
+  assign _0343_[13] = csr_addr_i == 12'hb0e;
+  assign _0343_[14] = csr_addr_i == 12'hb0f;
+  assign _0343_[15] = csr_addr_i == 12'hb10;
+  assign _0343_[16] = csr_addr_i == 12'hb11;
+  assign _0343_[17] = csr_addr_i == 12'hb12;
+  assign _0343_[18] = csr_addr_i == 12'hb13;
+  assign _0343_[19] = csr_addr_i == 12'hb14;
+  assign _0343_[2] = csr_addr_i == 12'hb03;
+  assign _0343_[20] = csr_addr_i == 12'hb15;
+  assign _0343_[21] = csr_addr_i == 12'hb16;
+  assign _0343_[22] = csr_addr_i == 12'hb17;
+  assign _0343_[23] = csr_addr_i == 12'hb18;
+  assign _0343_[24] = csr_addr_i == 12'hb19;
+  assign _0343_[25] = csr_addr_i == 12'hb1a;
+  assign _0343_[26] = csr_addr_i == 12'hb1b;
+  assign _0343_[27] = csr_addr_i == 12'hb1c;
+  assign _0343_[28] = csr_addr_i == 12'hb1d;
+  assign _0343_[29] = csr_addr_i == 12'hb1e;
+  assign _0343_[3] = csr_addr_i == 12'hb04;
+  assign _0343_[30] = csr_addr_i == 12'hb1f;
+  assign _0343_[4] = csr_addr_i == 12'hb05;
+  assign _0343_[5] = csr_addr_i == 12'hb06;
+  assign _0343_[6] = csr_addr_i == 12'hb07;
+  assign _0343_[7] = csr_addr_i == 12'hb08;
+  assign _0343_[8] = csr_addr_i == 12'hb09;
+  assign _0343_[9] = csr_addr_i == 12'hb0a;
+  assign _0346_ = | _0345_;
+  assign _0345_[0] = csr_addr_i == 12'h323;
+  assign _0345_[1] = csr_addr_i == 12'h324;
+  assign _0345_[10] = csr_addr_i == 12'h32d;
+  assign _0345_[11] = csr_addr_i == 12'h32e;
+  assign _0345_[12] = csr_addr_i == 12'h32f;
+  assign _0345_[13] = csr_addr_i == 12'h330;
+  assign _0345_[14] = csr_addr_i == 12'h331;
+  assign _0345_[15] = csr_addr_i == 12'h332;
+  assign _0345_[16] = csr_addr_i == 12'h333;
+  assign _0345_[17] = csr_addr_i == 12'h334;
+  assign _0345_[18] = csr_addr_i == 12'h335;
+  assign _0345_[19] = csr_addr_i == 12'h336;
+  assign _0345_[2] = csr_addr_i == 12'h325;
+  assign _0345_[20] = csr_addr_i == 12'h337;
+  assign _0345_[21] = csr_addr_i == 12'h338;
+  assign _0345_[22] = csr_addr_i == 12'h339;
+  assign _0345_[23] = csr_addr_i == 12'h33a;
+  assign _0345_[24] = csr_addr_i == 12'h33b;
+  assign _0345_[25] = csr_addr_i == 12'h33c;
+  assign _0345_[26] = csr_addr_i == 12'h33d;
+  assign _0345_[27] = csr_addr_i == 12'h33e;
+  assign _0345_[28] = csr_addr_i == 12'h33f;
+  assign _0345_[3] = csr_addr_i == 12'h326;
+  assign _0345_[4] = csr_addr_i == 12'h327;
+  assign _0345_[5] = csr_addr_i == 12'h328;
+  assign _0345_[6] = csr_addr_i == 12'h329;
+  assign _0345_[7] = csr_addr_i == 12'h32a;
+  assign _0345_[8] = csr_addr_i == 12'h32b;
+  assign _0345_[9] = csr_addr_i == 12'h32c;
+  assign _0347_ = csr_addr_i == 12'h320;
+  assign _0348_ = csr_addr_i == 12'h7b3;
+  assign _0349_ = csr_addr_i == 12'h7b2;
+  assign _0350_ = csr_addr_i == 12'h7b1;
+  assign _0351_ = csr_addr_i == 12'h7b0;
+  assign _0352_ = csr_addr_i == 12'h3bf;
+  assign _0353_ = csr_addr_i == 12'h3be;
+  assign _0354_ = csr_addr_i == 12'h3bd;
+  assign _0355_ = csr_addr_i == 12'h3bc;
+  assign _0356_ = csr_addr_i == 12'h3bb;
+  assign _0357_ = csr_addr_i == 12'h3ba;
+  assign _0358_ = csr_addr_i == 12'h3b9;
+  assign _0359_ = csr_addr_i == 12'h3b8;
+  assign _0360_ = csr_addr_i == 12'h3b7;
+  assign _0361_ = csr_addr_i == 12'h3b6;
+  assign _0362_ = csr_addr_i == 12'h3b5;
+  assign _0363_ = csr_addr_i == 12'h3b4;
+  assign _0364_ = csr_addr_i == 12'h3b3;
+  assign _0365_ = csr_addr_i == 12'h3b2;
+  assign _0366_ = csr_addr_i == 12'h3b1;
+  assign _0367_ = csr_addr_i == 12'h3b0;
+  assign _0368_ = csr_addr_i == 12'h3a3;
+  assign _0369_ = csr_addr_i == 12'h3a2;
+  assign _0370_ = csr_addr_i == 12'h3a1;
+  assign _0371_ = csr_addr_i == 12'h3a0;
+  assign _0372_ = csr_addr_i == 12'h343;
+  assign _0373_ = csr_addr_i == 12'h342;
+  assign _0374_ = csr_addr_i == 12'h341;
+  assign _0375_ = csr_addr_i == 12'h305;
+  assign _0376_ = csr_addr_i == 12'h340;
+  assign _0377_ = csr_addr_i == 12'h306;
+  assign _0378_ = csr_addr_i == 12'h301;
+  assign _0379_ = csr_addr_i == 12'hf14;
+  assign _0380_ = csr_addr_i == 12'hf12;
+  function [2:0] _2150_;
     input [2:0] a;
     input [140:0] b;
     input [46:0] s;
     casez (s) // synopsys parallel_case
       47'b??????????????????????????????????????????????1:
-        _2847_ = b[2:0];
+        _2150_ = b[2:0];
       47'b?????????????????????????????????????????????1?:
-        _2847_ = b[5:3];
+        _2150_ = b[5:3];
       47'b????????????????????????????????????????????1??:
-        _2847_ = b[8:6];
+        _2150_ = b[8:6];
       47'b???????????????????????????????????????????1???:
-        _2847_ = b[11:9];
+        _2150_ = b[11:9];
       47'b??????????????????????????????????????????1????:
-        _2847_ = b[14:12];
+        _2150_ = b[14:12];
       47'b?????????????????????????????????????????1?????:
-        _2847_ = b[17:15];
+        _2150_ = b[17:15];
       47'b????????????????????????????????????????1??????:
-        _2847_ = b[20:18];
+        _2150_ = b[20:18];
       47'b???????????????????????????????????????1???????:
-        _2847_ = b[23:21];
+        _2150_ = b[23:21];
       47'b??????????????????????????????????????1????????:
-        _2847_ = b[26:24];
+        _2150_ = b[26:24];
       47'b?????????????????????????????????????1?????????:
-        _2847_ = b[29:27];
+        _2150_ = b[29:27];
       47'b????????????????????????????????????1??????????:
-        _2847_ = b[32:30];
+        _2150_ = b[32:30];
       47'b???????????????????????????????????1???????????:
-        _2847_ = b[35:33];
+        _2150_ = b[35:33];
       47'b??????????????????????????????????1????????????:
-        _2847_ = b[38:36];
+        _2150_ = b[38:36];
       47'b?????????????????????????????????1?????????????:
-        _2847_ = b[41:39];
+        _2150_ = b[41:39];
       47'b????????????????????????????????1??????????????:
-        _2847_ = b[44:42];
+        _2150_ = b[44:42];
       47'b???????????????????????????????1???????????????:
-        _2847_ = b[47:45];
+        _2150_ = b[47:45];
       47'b??????????????????????????????1????????????????:
-        _2847_ = b[50:48];
+        _2150_ = b[50:48];
       47'b?????????????????????????????1?????????????????:
-        _2847_ = b[53:51];
+        _2150_ = b[53:51];
       47'b????????????????????????????1??????????????????:
-        _2847_ = b[56:54];
+        _2150_ = b[56:54];
       47'b???????????????????????????1???????????????????:
-        _2847_ = b[59:57];
+        _2150_ = b[59:57];
       47'b??????????????????????????1????????????????????:
-        _2847_ = b[62:60];
+        _2150_ = b[62:60];
       47'b?????????????????????????1?????????????????????:
-        _2847_ = b[65:63];
+        _2150_ = b[65:63];
       47'b????????????????????????1??????????????????????:
-        _2847_ = b[68:66];
+        _2150_ = b[68:66];
       47'b???????????????????????1???????????????????????:
-        _2847_ = b[71:69];
+        _2150_ = b[71:69];
       47'b??????????????????????1????????????????????????:
-        _2847_ = b[74:72];
+        _2150_ = b[74:72];
       47'b?????????????????????1?????????????????????????:
-        _2847_ = b[77:75];
+        _2150_ = b[77:75];
       47'b????????????????????1??????????????????????????:
-        _2847_ = b[80:78];
+        _2150_ = b[80:78];
       47'b???????????????????1???????????????????????????:
-        _2847_ = b[83:81];
+        _2150_ = b[83:81];
       47'b??????????????????1????????????????????????????:
-        _2847_ = b[86:84];
+        _2150_ = b[86:84];
       47'b?????????????????1?????????????????????????????:
-        _2847_ = b[89:87];
+        _2150_ = b[89:87];
       47'b????????????????1??????????????????????????????:
-        _2847_ = b[92:90];
+        _2150_ = b[92:90];
       47'b???????????????1???????????????????????????????:
-        _2847_ = b[95:93];
+        _2150_ = b[95:93];
       47'b??????????????1????????????????????????????????:
-        _2847_ = b[98:96];
+        _2150_ = b[98:96];
       47'b?????????????1?????????????????????????????????:
-        _2847_ = b[101:99];
+        _2150_ = b[101:99];
       47'b????????????1??????????????????????????????????:
-        _2847_ = b[104:102];
+        _2150_ = b[104:102];
       47'b???????????1???????????????????????????????????:
-        _2847_ = b[107:105];
+        _2150_ = b[107:105];
       47'b??????????1????????????????????????????????????:
-        _2847_ = b[110:108];
+        _2150_ = b[110:108];
       47'b?????????1?????????????????????????????????????:
-        _2847_ = b[113:111];
+        _2150_ = b[113:111];
       47'b????????1??????????????????????????????????????:
-        _2847_ = b[116:114];
+        _2150_ = b[116:114];
       47'b???????1???????????????????????????????????????:
-        _2847_ = b[119:117];
+        _2150_ = b[119:117];
       47'b??????1????????????????????????????????????????:
-        _2847_ = b[122:120];
+        _2150_ = b[122:120];
       47'b?????1?????????????????????????????????????????:
-        _2847_ = b[125:123];
+        _2150_ = b[125:123];
       47'b????1??????????????????????????????????????????:
-        _2847_ = b[128:126];
+        _2150_ = b[128:126];
       47'b???1???????????????????????????????????????????:
-        _2847_ = b[131:129];
+        _2150_ = b[131:129];
       47'b??1????????????????????????????????????????????:
-        _2847_ = b[134:132];
+        _2150_ = b[134:132];
       47'b?1?????????????????????????????????????????????:
-        _2847_ = b[137:135];
+        _2150_ = b[137:135];
       47'b1??????????????????????????????????????????????:
-        _2847_ = b[140:138];
+        _2150_ = b[140:138];
       default:
-        _2847_ = a;
+        _2150_ = a;
     endcase
   endfunction
-  assign csr_rdata_o[20:18] = _2847_(3'h0, { 3'h0, hart_id_i[20:18], 3'h4, mie_q[4:2], 3'h0, mscratch_q[20:18], mtvec_q[20:18], mepc_q[20:18], _0024_[15:13], mtval_q[20:18], irq_fast_i[4:2], 60'h000000000000000, dcsr_q[20:18], depc_q[20:18], dscratch0_q[20:18], dscratch1_q[20:18], 3'h0, _0048_[20:18], _0053_[20:18], _0064_[52:50], _0074_[20:18], _0083_[52:50], 9'h000, _0161_[20:18], _0162_[20:18], _0163_[20:18] }, { _0621_, _0620_, _0619_, _0618_, _0617_, _0616_, _0615_, _0614_, _0613_, _0612_, _0611_, _0610_, _0609_, _0608_, _0607_, _0606_, _0605_, _0604_, _0603_, _0602_, _0601_, _0600_, _0599_, _0598_, _0597_, _0596_, _0595_, _0594_, _0593_, _0592_, _0591_, _0590_, _0589_, _0588_, _0587_, _0586_, _0585_, _0583_, _0581_, _0579_, _0577_, _0575_, _0574_, _0573_, _0572_, _0571_, _0570_ });
-  assign _0570_ = csr_addr_i == 12'hbc4;
-  assign _0571_ = csr_addr_i == 12'hbc2;
-  assign _0572_ = csr_addr_i == 12'hbc1;
-  assign _0573_ = csr_addr_i == 12'h7a2;
-  assign _0574_ = csr_addr_i == 12'h7a1;
-  assign _0575_ = csr_addr_i == 12'h7a0;
-  assign _0577_ = | _0576_;
-  assign _0576_[0] = csr_addr_i == 12'hc80;
-  assign _0576_[1] = csr_addr_i == 12'hc82;
-  assign _0576_[10] = csr_addr_i == 12'hc8b;
-  assign _0576_[11] = csr_addr_i == 12'hc8c;
-  assign _0576_[12] = csr_addr_i == 12'hc8d;
-  assign _0576_[13] = csr_addr_i == 12'hc8e;
-  assign _0576_[14] = csr_addr_i == 12'hc8f;
-  assign _0576_[15] = csr_addr_i == 12'hc90;
-  assign _0576_[16] = csr_addr_i == 12'hc91;
-  assign _0576_[17] = csr_addr_i == 12'hc92;
-  assign _0576_[18] = csr_addr_i == 12'hc93;
-  assign _0576_[19] = csr_addr_i == 12'hc94;
-  assign _0576_[2] = csr_addr_i == 12'hc83;
-  assign _0576_[20] = csr_addr_i == 12'hc95;
-  assign _0576_[21] = csr_addr_i == 12'hc96;
-  assign _0576_[22] = csr_addr_i == 12'hc97;
-  assign _0576_[23] = csr_addr_i == 12'hc98;
-  assign _0576_[24] = csr_addr_i == 12'hc99;
-  assign _0576_[25] = csr_addr_i == 12'hc9a;
-  assign _0576_[26] = csr_addr_i == 12'hc9b;
-  assign _0576_[27] = csr_addr_i == 12'hc9c;
-  assign _0576_[28] = csr_addr_i == 12'hc9d;
-  assign _0576_[29] = csr_addr_i == 12'hc9e;
-  assign _0576_[3] = csr_addr_i == 12'hc84;
-  assign _0576_[30] = csr_addr_i == 12'hc9f;
-  assign _0576_[4] = csr_addr_i == 12'hc85;
-  assign _0576_[5] = csr_addr_i == 12'hc86;
-  assign _0576_[6] = csr_addr_i == 12'hc87;
-  assign _0576_[7] = csr_addr_i == 12'hc88;
-  assign _0576_[8] = csr_addr_i == 12'hc89;
-  assign _0576_[9] = csr_addr_i == 12'hc8a;
-  assign _0579_ = | _0578_;
-  assign _0578_[0] = csr_addr_i == 12'hc00;
-  assign _0578_[1] = csr_addr_i == 12'hc02;
-  assign _0578_[10] = csr_addr_i == 12'hc0b;
-  assign _0578_[11] = csr_addr_i == 12'hc0c;
-  assign _0578_[12] = csr_addr_i == 12'hc0d;
-  assign _0578_[13] = csr_addr_i == 12'hc0e;
-  assign _0578_[14] = csr_addr_i == 12'hc0f;
-  assign _0578_[15] = csr_addr_i == 12'hc10;
-  assign _0578_[16] = csr_addr_i == 12'hc11;
-  assign _0578_[17] = csr_addr_i == 12'hc12;
-  assign _0578_[18] = csr_addr_i == 12'hc13;
-  assign _0578_[19] = csr_addr_i == 12'hc14;
-  assign _0578_[2] = csr_addr_i == 12'hc03;
-  assign _0578_[20] = csr_addr_i == 12'hc15;
-  assign _0578_[21] = csr_addr_i == 12'hc16;
-  assign _0578_[22] = csr_addr_i == 12'hc17;
-  assign _0578_[23] = csr_addr_i == 12'hc18;
-  assign _0578_[24] = csr_addr_i == 12'hc19;
-  assign _0578_[25] = csr_addr_i == 12'hc1a;
-  assign _0578_[26] = csr_addr_i == 12'hc1b;
-  assign _0578_[27] = csr_addr_i == 12'hc1c;
-  assign _0578_[28] = csr_addr_i == 12'hc1d;
-  assign _0578_[29] = csr_addr_i == 12'hc1e;
-  assign _0578_[3] = csr_addr_i == 12'hc04;
-  assign _0578_[30] = csr_addr_i == 12'hc1f;
-  assign _0578_[4] = csr_addr_i == 12'hc05;
-  assign _0578_[5] = csr_addr_i == 12'hc06;
-  assign _0578_[6] = csr_addr_i == 12'hc07;
-  assign _0578_[7] = csr_addr_i == 12'hc08;
-  assign _0578_[8] = csr_addr_i == 12'hc09;
-  assign _0578_[9] = csr_addr_i == 12'hc0a;
-  assign _0581_ = | _0580_;
-  assign _0580_[0] = csr_addr_i == 12'hb80;
-  assign _0580_[1] = csr_addr_i == 12'hb82;
-  assign _0580_[10] = csr_addr_i == 12'hb8b;
-  assign _0580_[11] = csr_addr_i == 12'hb8c;
-  assign _0580_[12] = csr_addr_i == 12'hb8d;
-  assign _0580_[13] = csr_addr_i == 12'hb8e;
-  assign _0580_[14] = csr_addr_i == 12'hb8f;
-  assign _0580_[15] = csr_addr_i == 12'hb90;
-  assign _0580_[16] = csr_addr_i == 12'hb91;
-  assign _0580_[17] = csr_addr_i == 12'hb92;
-  assign _0580_[18] = csr_addr_i == 12'hb93;
-  assign _0580_[19] = csr_addr_i == 12'hb94;
-  assign _0580_[2] = csr_addr_i == 12'hb83;
-  assign _0580_[20] = csr_addr_i == 12'hb95;
-  assign _0580_[21] = csr_addr_i == 12'hb96;
-  assign _0580_[22] = csr_addr_i == 12'hb97;
-  assign _0580_[23] = csr_addr_i == 12'hb98;
-  assign _0580_[24] = csr_addr_i == 12'hb99;
-  assign _0580_[25] = csr_addr_i == 12'hb9a;
-  assign _0580_[26] = csr_addr_i == 12'hb9b;
-  assign _0580_[27] = csr_addr_i == 12'hb9c;
-  assign _0580_[28] = csr_addr_i == 12'hb9d;
-  assign _0580_[29] = csr_addr_i == 12'hb9e;
-  assign _0580_[3] = csr_addr_i == 12'hb84;
-  assign _0580_[30] = csr_addr_i == 12'hb9f;
-  assign _0580_[4] = csr_addr_i == 12'hb85;
-  assign _0580_[5] = csr_addr_i == 12'hb86;
-  assign _0580_[6] = csr_addr_i == 12'hb87;
-  assign _0580_[7] = csr_addr_i == 12'hb88;
-  assign _0580_[8] = csr_addr_i == 12'hb89;
-  assign _0580_[9] = csr_addr_i == 12'hb8a;
-  assign _0583_ = | _0582_;
-  assign _0582_[0] = csr_addr_i == 12'hb00;
-  assign _0582_[1] = csr_addr_i == 12'hb02;
-  assign _0582_[10] = csr_addr_i == 12'hb0b;
-  assign _0582_[11] = csr_addr_i == 12'hb0c;
-  assign _0582_[12] = csr_addr_i == 12'hb0d;
-  assign _0582_[13] = csr_addr_i == 12'hb0e;
-  assign _0582_[14] = csr_addr_i == 12'hb0f;
-  assign _0582_[15] = csr_addr_i == 12'hb10;
-  assign _0582_[16] = csr_addr_i == 12'hb11;
-  assign _0582_[17] = csr_addr_i == 12'hb12;
-  assign _0582_[18] = csr_addr_i == 12'hb13;
-  assign _0582_[19] = csr_addr_i == 12'hb14;
-  assign _0582_[2] = csr_addr_i == 12'hb03;
-  assign _0582_[20] = csr_addr_i == 12'hb15;
-  assign _0582_[21] = csr_addr_i == 12'hb16;
-  assign _0582_[22] = csr_addr_i == 12'hb17;
-  assign _0582_[23] = csr_addr_i == 12'hb18;
-  assign _0582_[24] = csr_addr_i == 12'hb19;
-  assign _0582_[25] = csr_addr_i == 12'hb1a;
-  assign _0582_[26] = csr_addr_i == 12'hb1b;
-  assign _0582_[27] = csr_addr_i == 12'hb1c;
-  assign _0582_[28] = csr_addr_i == 12'hb1d;
-  assign _0582_[29] = csr_addr_i == 12'hb1e;
-  assign _0582_[3] = csr_addr_i == 12'hb04;
-  assign _0582_[30] = csr_addr_i == 12'hb1f;
-  assign _0582_[4] = csr_addr_i == 12'hb05;
-  assign _0582_[5] = csr_addr_i == 12'hb06;
-  assign _0582_[6] = csr_addr_i == 12'hb07;
-  assign _0582_[7] = csr_addr_i == 12'hb08;
-  assign _0582_[8] = csr_addr_i == 12'hb09;
-  assign _0582_[9] = csr_addr_i == 12'hb0a;
-  assign _0585_ = | _0584_;
-  assign _0584_[0] = csr_addr_i == 12'h323;
-  assign _0584_[1] = csr_addr_i == 12'h324;
-  assign _0584_[10] = csr_addr_i == 12'h32d;
-  assign _0584_[11] = csr_addr_i == 12'h32e;
-  assign _0584_[12] = csr_addr_i == 12'h32f;
-  assign _0584_[13] = csr_addr_i == 12'h330;
-  assign _0584_[14] = csr_addr_i == 12'h331;
-  assign _0584_[15] = csr_addr_i == 12'h332;
-  assign _0584_[16] = csr_addr_i == 12'h333;
-  assign _0584_[17] = csr_addr_i == 12'h334;
-  assign _0584_[18] = csr_addr_i == 12'h335;
-  assign _0584_[19] = csr_addr_i == 12'h336;
-  assign _0584_[2] = csr_addr_i == 12'h325;
-  assign _0584_[20] = csr_addr_i == 12'h337;
-  assign _0584_[21] = csr_addr_i == 12'h338;
-  assign _0584_[22] = csr_addr_i == 12'h339;
-  assign _0584_[23] = csr_addr_i == 12'h33a;
-  assign _0584_[24] = csr_addr_i == 12'h33b;
-  assign _0584_[25] = csr_addr_i == 12'h33c;
-  assign _0584_[26] = csr_addr_i == 12'h33d;
-  assign _0584_[27] = csr_addr_i == 12'h33e;
-  assign _0584_[28] = csr_addr_i == 12'h33f;
-  assign _0584_[3] = csr_addr_i == 12'h326;
-  assign _0584_[4] = csr_addr_i == 12'h327;
-  assign _0584_[5] = csr_addr_i == 12'h328;
-  assign _0584_[6] = csr_addr_i == 12'h329;
-  assign _0584_[7] = csr_addr_i == 12'h32a;
-  assign _0584_[8] = csr_addr_i == 12'h32b;
-  assign _0584_[9] = csr_addr_i == 12'h32c;
-  assign _0586_ = csr_addr_i == 12'h320;
-  assign _0587_ = csr_addr_i == 12'h7b3;
-  assign _0588_ = csr_addr_i == 12'h7b2;
-  assign _0589_ = csr_addr_i == 12'h7b1;
-  assign _0590_ = csr_addr_i == 12'h7b0;
-  assign _0591_ = csr_addr_i == 12'h3bf;
-  assign _0592_ = csr_addr_i == 12'h3be;
-  assign _0593_ = csr_addr_i == 12'h3bd;
-  assign _0594_ = csr_addr_i == 12'h3bc;
-  assign _0595_ = csr_addr_i == 12'h3bb;
-  assign _0596_ = csr_addr_i == 12'h3ba;
-  assign _0597_ = csr_addr_i == 12'h3b9;
-  assign _0598_ = csr_addr_i == 12'h3b8;
-  assign _0599_ = csr_addr_i == 12'h3b7;
-  assign _0600_ = csr_addr_i == 12'h3b6;
-  assign _0601_ = csr_addr_i == 12'h3b5;
-  assign _0602_ = csr_addr_i == 12'h3b4;
-  assign _0603_ = csr_addr_i == 12'h3b3;
-  assign _0604_ = csr_addr_i == 12'h3b2;
-  assign _0605_ = csr_addr_i == 12'h3b1;
-  assign _0606_ = csr_addr_i == 12'h3b0;
-  assign _0607_ = csr_addr_i == 12'h3a3;
-  assign _0608_ = csr_addr_i == 12'h3a2;
-  assign _0609_ = csr_addr_i == 12'h3a1;
-  assign _0610_ = csr_addr_i == 12'h3a0;
-  assign _0611_ = csr_addr_i == 12'h344;
-  assign _0612_ = csr_addr_i == 12'h343;
-  assign _0613_ = csr_addr_i == 12'h342;
-  assign _0614_ = csr_addr_i == 12'h341;
-  assign _0615_ = csr_addr_i == 12'h305;
-  assign _0616_ = csr_addr_i == 12'h340;
-  assign _0617_ = csr_addr_i == 12'h306;
-  assign _0618_ = csr_addr_i == 12'h304;
-  assign _0619_ = csr_addr_i == 12'h301;
-  assign _0620_ = csr_addr_i == 12'hf14;
-  assign _0621_ = csr_addr_i == 12'hf12;
-  function [2:0] _3048_;
+  assign csr_rdata_o[20:18] = _2150_(3'h0, { 3'h0, hart_id_i[20:18], 3'h4, mie_q[4:2], 3'h0, mscratch_q[20:18], mtvec_q[20:18], mepc_q[20:18], _0024_[15:13], mtval_q[20:18], irq_fast_i[4:2], 60'h000000000000000, dcsr_q[20:18], depc_q[20:18], dscratch0_q[20:18], dscratch1_q[20:18], 3'h0, _0048_[20:18], _0053_[20:18], _0064_[52:50], _0074_[20:18], _0083_[52:50], 9'h000, _0161_[20:18], _0162_[20:18], _0163_[20:18] }, { _0432_, _0431_, _0430_, _0429_, _0428_, _0427_, _0426_, _0425_, _0424_, _0423_, _0422_, _0421_, _0420_, _0419_, _0418_, _0417_, _0416_, _0415_, _0414_, _0413_, _0412_, _0411_, _0410_, _0409_, _0408_, _0407_, _0406_, _0405_, _0404_, _0403_, _0402_, _0401_, _0400_, _0399_, _0398_, _0397_, _0396_, _0394_, _0392_, _0390_, _0388_, _0386_, _0385_, _0384_, _0383_, _0382_, _0381_ });
+  assign _0381_ = csr_addr_i == 12'hbc4;
+  assign _0382_ = csr_addr_i == 12'hbc2;
+  assign _0383_ = csr_addr_i == 12'hbc1;
+  assign _0384_ = csr_addr_i == 12'h7a2;
+  assign _0385_ = csr_addr_i == 12'h7a1;
+  assign _0386_ = csr_addr_i == 12'h7a0;
+  assign _0388_ = | _0387_;
+  assign _0387_[0] = csr_addr_i == 12'hc80;
+  assign _0387_[1] = csr_addr_i == 12'hc82;
+  assign _0387_[10] = csr_addr_i == 12'hc8b;
+  assign _0387_[11] = csr_addr_i == 12'hc8c;
+  assign _0387_[12] = csr_addr_i == 12'hc8d;
+  assign _0387_[13] = csr_addr_i == 12'hc8e;
+  assign _0387_[14] = csr_addr_i == 12'hc8f;
+  assign _0387_[15] = csr_addr_i == 12'hc90;
+  assign _0387_[16] = csr_addr_i == 12'hc91;
+  assign _0387_[17] = csr_addr_i == 12'hc92;
+  assign _0387_[18] = csr_addr_i == 12'hc93;
+  assign _0387_[19] = csr_addr_i == 12'hc94;
+  assign _0387_[2] = csr_addr_i == 12'hc83;
+  assign _0387_[20] = csr_addr_i == 12'hc95;
+  assign _0387_[21] = csr_addr_i == 12'hc96;
+  assign _0387_[22] = csr_addr_i == 12'hc97;
+  assign _0387_[23] = csr_addr_i == 12'hc98;
+  assign _0387_[24] = csr_addr_i == 12'hc99;
+  assign _0387_[25] = csr_addr_i == 12'hc9a;
+  assign _0387_[26] = csr_addr_i == 12'hc9b;
+  assign _0387_[27] = csr_addr_i == 12'hc9c;
+  assign _0387_[28] = csr_addr_i == 12'hc9d;
+  assign _0387_[29] = csr_addr_i == 12'hc9e;
+  assign _0387_[3] = csr_addr_i == 12'hc84;
+  assign _0387_[30] = csr_addr_i == 12'hc9f;
+  assign _0387_[4] = csr_addr_i == 12'hc85;
+  assign _0387_[5] = csr_addr_i == 12'hc86;
+  assign _0387_[6] = csr_addr_i == 12'hc87;
+  assign _0387_[7] = csr_addr_i == 12'hc88;
+  assign _0387_[8] = csr_addr_i == 12'hc89;
+  assign _0387_[9] = csr_addr_i == 12'hc8a;
+  assign _0390_ = | _0389_;
+  assign _0389_[0] = csr_addr_i == 12'hc00;
+  assign _0389_[1] = csr_addr_i == 12'hc02;
+  assign _0389_[10] = csr_addr_i == 12'hc0b;
+  assign _0389_[11] = csr_addr_i == 12'hc0c;
+  assign _0389_[12] = csr_addr_i == 12'hc0d;
+  assign _0389_[13] = csr_addr_i == 12'hc0e;
+  assign _0389_[14] = csr_addr_i == 12'hc0f;
+  assign _0389_[15] = csr_addr_i == 12'hc10;
+  assign _0389_[16] = csr_addr_i == 12'hc11;
+  assign _0389_[17] = csr_addr_i == 12'hc12;
+  assign _0389_[18] = csr_addr_i == 12'hc13;
+  assign _0389_[19] = csr_addr_i == 12'hc14;
+  assign _0389_[2] = csr_addr_i == 12'hc03;
+  assign _0389_[20] = csr_addr_i == 12'hc15;
+  assign _0389_[21] = csr_addr_i == 12'hc16;
+  assign _0389_[22] = csr_addr_i == 12'hc17;
+  assign _0389_[23] = csr_addr_i == 12'hc18;
+  assign _0389_[24] = csr_addr_i == 12'hc19;
+  assign _0389_[25] = csr_addr_i == 12'hc1a;
+  assign _0389_[26] = csr_addr_i == 12'hc1b;
+  assign _0389_[27] = csr_addr_i == 12'hc1c;
+  assign _0389_[28] = csr_addr_i == 12'hc1d;
+  assign _0389_[29] = csr_addr_i == 12'hc1e;
+  assign _0389_[3] = csr_addr_i == 12'hc04;
+  assign _0389_[30] = csr_addr_i == 12'hc1f;
+  assign _0389_[4] = csr_addr_i == 12'hc05;
+  assign _0389_[5] = csr_addr_i == 12'hc06;
+  assign _0389_[6] = csr_addr_i == 12'hc07;
+  assign _0389_[7] = csr_addr_i == 12'hc08;
+  assign _0389_[8] = csr_addr_i == 12'hc09;
+  assign _0389_[9] = csr_addr_i == 12'hc0a;
+  assign _0392_ = | _0391_;
+  assign _0391_[0] = csr_addr_i == 12'hb80;
+  assign _0391_[1] = csr_addr_i == 12'hb82;
+  assign _0391_[10] = csr_addr_i == 12'hb8b;
+  assign _0391_[11] = csr_addr_i == 12'hb8c;
+  assign _0391_[12] = csr_addr_i == 12'hb8d;
+  assign _0391_[13] = csr_addr_i == 12'hb8e;
+  assign _0391_[14] = csr_addr_i == 12'hb8f;
+  assign _0391_[15] = csr_addr_i == 12'hb90;
+  assign _0391_[16] = csr_addr_i == 12'hb91;
+  assign _0391_[17] = csr_addr_i == 12'hb92;
+  assign _0391_[18] = csr_addr_i == 12'hb93;
+  assign _0391_[19] = csr_addr_i == 12'hb94;
+  assign _0391_[2] = csr_addr_i == 12'hb83;
+  assign _0391_[20] = csr_addr_i == 12'hb95;
+  assign _0391_[21] = csr_addr_i == 12'hb96;
+  assign _0391_[22] = csr_addr_i == 12'hb97;
+  assign _0391_[23] = csr_addr_i == 12'hb98;
+  assign _0391_[24] = csr_addr_i == 12'hb99;
+  assign _0391_[25] = csr_addr_i == 12'hb9a;
+  assign _0391_[26] = csr_addr_i == 12'hb9b;
+  assign _0391_[27] = csr_addr_i == 12'hb9c;
+  assign _0391_[28] = csr_addr_i == 12'hb9d;
+  assign _0391_[29] = csr_addr_i == 12'hb9e;
+  assign _0391_[3] = csr_addr_i == 12'hb84;
+  assign _0391_[30] = csr_addr_i == 12'hb9f;
+  assign _0391_[4] = csr_addr_i == 12'hb85;
+  assign _0391_[5] = csr_addr_i == 12'hb86;
+  assign _0391_[6] = csr_addr_i == 12'hb87;
+  assign _0391_[7] = csr_addr_i == 12'hb88;
+  assign _0391_[8] = csr_addr_i == 12'hb89;
+  assign _0391_[9] = csr_addr_i == 12'hb8a;
+  assign _0394_ = | _0393_;
+  assign _0393_[0] = csr_addr_i == 12'hb00;
+  assign _0393_[1] = csr_addr_i == 12'hb02;
+  assign _0393_[10] = csr_addr_i == 12'hb0b;
+  assign _0393_[11] = csr_addr_i == 12'hb0c;
+  assign _0393_[12] = csr_addr_i == 12'hb0d;
+  assign _0393_[13] = csr_addr_i == 12'hb0e;
+  assign _0393_[14] = csr_addr_i == 12'hb0f;
+  assign _0393_[15] = csr_addr_i == 12'hb10;
+  assign _0393_[16] = csr_addr_i == 12'hb11;
+  assign _0393_[17] = csr_addr_i == 12'hb12;
+  assign _0393_[18] = csr_addr_i == 12'hb13;
+  assign _0393_[19] = csr_addr_i == 12'hb14;
+  assign _0393_[2] = csr_addr_i == 12'hb03;
+  assign _0393_[20] = csr_addr_i == 12'hb15;
+  assign _0393_[21] = csr_addr_i == 12'hb16;
+  assign _0393_[22] = csr_addr_i == 12'hb17;
+  assign _0393_[23] = csr_addr_i == 12'hb18;
+  assign _0393_[24] = csr_addr_i == 12'hb19;
+  assign _0393_[25] = csr_addr_i == 12'hb1a;
+  assign _0393_[26] = csr_addr_i == 12'hb1b;
+  assign _0393_[27] = csr_addr_i == 12'hb1c;
+  assign _0393_[28] = csr_addr_i == 12'hb1d;
+  assign _0393_[29] = csr_addr_i == 12'hb1e;
+  assign _0393_[3] = csr_addr_i == 12'hb04;
+  assign _0393_[30] = csr_addr_i == 12'hb1f;
+  assign _0393_[4] = csr_addr_i == 12'hb05;
+  assign _0393_[5] = csr_addr_i == 12'hb06;
+  assign _0393_[6] = csr_addr_i == 12'hb07;
+  assign _0393_[7] = csr_addr_i == 12'hb08;
+  assign _0393_[8] = csr_addr_i == 12'hb09;
+  assign _0393_[9] = csr_addr_i == 12'hb0a;
+  assign _0396_ = | _0395_;
+  assign _0395_[0] = csr_addr_i == 12'h323;
+  assign _0395_[1] = csr_addr_i == 12'h324;
+  assign _0395_[10] = csr_addr_i == 12'h32d;
+  assign _0395_[11] = csr_addr_i == 12'h32e;
+  assign _0395_[12] = csr_addr_i == 12'h32f;
+  assign _0395_[13] = csr_addr_i == 12'h330;
+  assign _0395_[14] = csr_addr_i == 12'h331;
+  assign _0395_[15] = csr_addr_i == 12'h332;
+  assign _0395_[16] = csr_addr_i == 12'h333;
+  assign _0395_[17] = csr_addr_i == 12'h334;
+  assign _0395_[18] = csr_addr_i == 12'h335;
+  assign _0395_[19] = csr_addr_i == 12'h336;
+  assign _0395_[2] = csr_addr_i == 12'h325;
+  assign _0395_[20] = csr_addr_i == 12'h337;
+  assign _0395_[21] = csr_addr_i == 12'h338;
+  assign _0395_[22] = csr_addr_i == 12'h339;
+  assign _0395_[23] = csr_addr_i == 12'h33a;
+  assign _0395_[24] = csr_addr_i == 12'h33b;
+  assign _0395_[25] = csr_addr_i == 12'h33c;
+  assign _0395_[26] = csr_addr_i == 12'h33d;
+  assign _0395_[27] = csr_addr_i == 12'h33e;
+  assign _0395_[28] = csr_addr_i == 12'h33f;
+  assign _0395_[3] = csr_addr_i == 12'h326;
+  assign _0395_[4] = csr_addr_i == 12'h327;
+  assign _0395_[5] = csr_addr_i == 12'h328;
+  assign _0395_[6] = csr_addr_i == 12'h329;
+  assign _0395_[7] = csr_addr_i == 12'h32a;
+  assign _0395_[8] = csr_addr_i == 12'h32b;
+  assign _0395_[9] = csr_addr_i == 12'h32c;
+  assign _0397_ = csr_addr_i == 12'h320;
+  assign _0398_ = csr_addr_i == 12'h7b3;
+  assign _0399_ = csr_addr_i == 12'h7b2;
+  assign _0400_ = csr_addr_i == 12'h7b1;
+  assign _0401_ = csr_addr_i == 12'h7b0;
+  assign _0402_ = csr_addr_i == 12'h3bf;
+  assign _0403_ = csr_addr_i == 12'h3be;
+  assign _0404_ = csr_addr_i == 12'h3bd;
+  assign _0405_ = csr_addr_i == 12'h3bc;
+  assign _0406_ = csr_addr_i == 12'h3bb;
+  assign _0407_ = csr_addr_i == 12'h3ba;
+  assign _0408_ = csr_addr_i == 12'h3b9;
+  assign _0409_ = csr_addr_i == 12'h3b8;
+  assign _0410_ = csr_addr_i == 12'h3b7;
+  assign _0411_ = csr_addr_i == 12'h3b6;
+  assign _0412_ = csr_addr_i == 12'h3b5;
+  assign _0413_ = csr_addr_i == 12'h3b4;
+  assign _0414_ = csr_addr_i == 12'h3b3;
+  assign _0415_ = csr_addr_i == 12'h3b2;
+  assign _0416_ = csr_addr_i == 12'h3b1;
+  assign _0417_ = csr_addr_i == 12'h3b0;
+  assign _0418_ = csr_addr_i == 12'h3a3;
+  assign _0419_ = csr_addr_i == 12'h3a2;
+  assign _0420_ = csr_addr_i == 12'h3a1;
+  assign _0421_ = csr_addr_i == 12'h3a0;
+  assign _0422_ = csr_addr_i == 12'h344;
+  assign _0423_ = csr_addr_i == 12'h343;
+  assign _0424_ = csr_addr_i == 12'h342;
+  assign _0425_ = csr_addr_i == 12'h341;
+  assign _0426_ = csr_addr_i == 12'h305;
+  assign _0427_ = csr_addr_i == 12'h340;
+  assign _0428_ = csr_addr_i == 12'h306;
+  assign _0429_ = csr_addr_i == 12'h304;
+  assign _0430_ = csr_addr_i == 12'h301;
+  assign _0431_ = csr_addr_i == 12'hf14;
+  assign _0432_ = csr_addr_i == 12'hf12;
+  function [2:0] _2351_;
     input [2:0] a;
     input [134:0] b;
     input [44:0] s;
     casez (s) // synopsys parallel_case
       45'b????????????????????????????????????????????1:
-        _3048_ = b[2:0];
+        _2351_ = b[2:0];
       45'b???????????????????????????????????????????1?:
-        _3048_ = b[5:3];
+        _2351_ = b[5:3];
       45'b??????????????????????????????????????????1??:
-        _3048_ = b[8:6];
+        _2351_ = b[8:6];
       45'b?????????????????????????????????????????1???:
-        _3048_ = b[11:9];
+        _2351_ = b[11:9];
       45'b????????????????????????????????????????1????:
-        _3048_ = b[14:12];
+        _2351_ = b[14:12];
       45'b???????????????????????????????????????1?????:
-        _3048_ = b[17:15];
+        _2351_ = b[17:15];
       45'b??????????????????????????????????????1??????:
-        _3048_ = b[20:18];
+        _2351_ = b[20:18];
       45'b?????????????????????????????????????1???????:
-        _3048_ = b[23:21];
+        _2351_ = b[23:21];
       45'b????????????????????????????????????1????????:
-        _3048_ = b[26:24];
+        _2351_ = b[26:24];
       45'b???????????????????????????????????1?????????:
-        _3048_ = b[29:27];
+        _2351_ = b[29:27];
       45'b??????????????????????????????????1??????????:
-        _3048_ = b[32:30];
+        _2351_ = b[32:30];
       45'b?????????????????????????????????1???????????:
-        _3048_ = b[35:33];
+        _2351_ = b[35:33];
       45'b????????????????????????????????1????????????:
-        _3048_ = b[38:36];
+        _2351_ = b[38:36];
       45'b???????????????????????????????1?????????????:
-        _3048_ = b[41:39];
+        _2351_ = b[41:39];
       45'b??????????????????????????????1??????????????:
-        _3048_ = b[44:42];
+        _2351_ = b[44:42];
       45'b?????????????????????????????1???????????????:
-        _3048_ = b[47:45];
+        _2351_ = b[47:45];
       45'b????????????????????????????1????????????????:
-        _3048_ = b[50:48];
+        _2351_ = b[50:48];
       45'b???????????????????????????1?????????????????:
-        _3048_ = b[53:51];
+        _2351_ = b[53:51];
       45'b??????????????????????????1??????????????????:
-        _3048_ = b[56:54];
+        _2351_ = b[56:54];
       45'b?????????????????????????1???????????????????:
-        _3048_ = b[59:57];
+        _2351_ = b[59:57];
       45'b????????????????????????1????????????????????:
-        _3048_ = b[62:60];
+        _2351_ = b[62:60];
       45'b???????????????????????1?????????????????????:
-        _3048_ = b[65:63];
+        _2351_ = b[65:63];
       45'b??????????????????????1??????????????????????:
-        _3048_ = b[68:66];
+        _2351_ = b[68:66];
       45'b?????????????????????1???????????????????????:
-        _3048_ = b[71:69];
+        _2351_ = b[71:69];
       45'b????????????????????1????????????????????????:
-        _3048_ = b[74:72];
+        _2351_ = b[74:72];
       45'b???????????????????1?????????????????????????:
-        _3048_ = b[77:75];
+        _2351_ = b[77:75];
       45'b??????????????????1??????????????????????????:
-        _3048_ = b[80:78];
+        _2351_ = b[80:78];
       45'b?????????????????1???????????????????????????:
-        _3048_ = b[83:81];
+        _2351_ = b[83:81];
       45'b????????????????1????????????????????????????:
-        _3048_ = b[86:84];
+        _2351_ = b[86:84];
       45'b???????????????1?????????????????????????????:
-        _3048_ = b[89:87];
+        _2351_ = b[89:87];
       45'b??????????????1??????????????????????????????:
-        _3048_ = b[92:90];
+        _2351_ = b[92:90];
       45'b?????????????1???????????????????????????????:
-        _3048_ = b[95:93];
+        _2351_ = b[95:93];
       45'b????????????1????????????????????????????????:
-        _3048_ = b[98:96];
+        _2351_ = b[98:96];
       45'b???????????1?????????????????????????????????:
-        _3048_ = b[101:99];
+        _2351_ = b[101:99];
       45'b??????????1??????????????????????????????????:
-        _3048_ = b[104:102];
+        _2351_ = b[104:102];
       45'b?????????1???????????????????????????????????:
-        _3048_ = b[107:105];
+        _2351_ = b[107:105];
       45'b????????1????????????????????????????????????:
-        _3048_ = b[110:108];
+        _2351_ = b[110:108];
       45'b???????1?????????????????????????????????????:
-        _3048_ = b[113:111];
+        _2351_ = b[113:111];
       45'b??????1??????????????????????????????????????:
-        _3048_ = b[116:114];
+        _2351_ = b[116:114];
       45'b?????1???????????????????????????????????????:
-        _3048_ = b[119:117];
+        _2351_ = b[119:117];
       45'b????1????????????????????????????????????????:
-        _3048_ = b[122:120];
+        _2351_ = b[122:120];
       45'b???1?????????????????????????????????????????:
-        _3048_ = b[125:123];
+        _2351_ = b[125:123];
       45'b??1??????????????????????????????????????????:
-        _3048_ = b[128:126];
+        _2351_ = b[128:126];
       45'b?1???????????????????????????????????????????:
-        _3048_ = b[131:129];
+        _2351_ = b[131:129];
       45'b1????????????????????????????????????????????:
-        _3048_ = b[134:132];
+        _2351_ = b[134:132];
       default:
-        _3048_ = a;
+        _2351_ = a;
     endcase
   endfunction
-  assign csr_rdata_o[15:13] = _3048_(3'h0, { 3'h0, hart_id_i[15:13], 6'h00, mscratch_q[15:13], mtvec_q[15:13], mepc_q[15:13], _0024_[10:8], mtval_q[15:13], 60'h000000000000000, dcsr_q[15:13], depc_q[15:13], dscratch0_q[15:13], dscratch1_q[15:13], 3'h0, _0048_[15:13], _0053_[15:13], _0064_[47:45], _0074_[15:13], _0083_[47:45], 9'h000, _0161_[15:13], _0162_[15:13], _0163_[15:13] }, { _0671_, _0670_, _0669_, _0668_, _0667_, _0666_, _0665_, _0664_, _0663_, _0662_, _0661_, _0660_, _0659_, _0658_, _0657_, _0656_, _0655_, _0654_, _0653_, _0652_, _0651_, _0650_, _0649_, _0648_, _0647_, _0646_, _0645_, _0644_, _0643_, _0642_, _0641_, _0640_, _0639_, _0638_, _0637_, _0635_, _0633_, _0631_, _0629_, _0627_, _0626_, _0625_, _0624_, _0623_, _0622_ });
-  assign _0622_ = csr_addr_i == 12'hbc4;
-  assign _0623_ = csr_addr_i == 12'hbc2;
-  assign _0624_ = csr_addr_i == 12'hbc1;
-  assign _0625_ = csr_addr_i == 12'h7a2;
-  assign _0626_ = csr_addr_i == 12'h7a1;
-  assign _0627_ = csr_addr_i == 12'h7a0;
-  assign _0629_ = | _0628_;
-  assign _0628_[0] = csr_addr_i == 12'hc80;
-  assign _0628_[1] = csr_addr_i == 12'hc82;
-  assign _0628_[10] = csr_addr_i == 12'hc8b;
-  assign _0628_[11] = csr_addr_i == 12'hc8c;
-  assign _0628_[12] = csr_addr_i == 12'hc8d;
-  assign _0628_[13] = csr_addr_i == 12'hc8e;
-  assign _0628_[14] = csr_addr_i == 12'hc8f;
-  assign _0628_[15] = csr_addr_i == 12'hc90;
-  assign _0628_[16] = csr_addr_i == 12'hc91;
-  assign _0628_[17] = csr_addr_i == 12'hc92;
-  assign _0628_[18] = csr_addr_i == 12'hc93;
-  assign _0628_[19] = csr_addr_i == 12'hc94;
-  assign _0628_[2] = csr_addr_i == 12'hc83;
-  assign _0628_[20] = csr_addr_i == 12'hc95;
-  assign _0628_[21] = csr_addr_i == 12'hc96;
-  assign _0628_[22] = csr_addr_i == 12'hc97;
-  assign _0628_[23] = csr_addr_i == 12'hc98;
-  assign _0628_[24] = csr_addr_i == 12'hc99;
-  assign _0628_[25] = csr_addr_i == 12'hc9a;
-  assign _0628_[26] = csr_addr_i == 12'hc9b;
-  assign _0628_[27] = csr_addr_i == 12'hc9c;
-  assign _0628_[28] = csr_addr_i == 12'hc9d;
-  assign _0628_[29] = csr_addr_i == 12'hc9e;
-  assign _0628_[3] = csr_addr_i == 12'hc84;
-  assign _0628_[30] = csr_addr_i == 12'hc9f;
-  assign _0628_[4] = csr_addr_i == 12'hc85;
-  assign _0628_[5] = csr_addr_i == 12'hc86;
-  assign _0628_[6] = csr_addr_i == 12'hc87;
-  assign _0628_[7] = csr_addr_i == 12'hc88;
-  assign _0628_[8] = csr_addr_i == 12'hc89;
-  assign _0628_[9] = csr_addr_i == 12'hc8a;
-  assign _0631_ = | _0630_;
-  assign _0630_[0] = csr_addr_i == 12'hc00;
-  assign _0630_[1] = csr_addr_i == 12'hc02;
-  assign _0630_[10] = csr_addr_i == 12'hc0b;
-  assign _0630_[11] = csr_addr_i == 12'hc0c;
-  assign _0630_[12] = csr_addr_i == 12'hc0d;
-  assign _0630_[13] = csr_addr_i == 12'hc0e;
-  assign _0630_[14] = csr_addr_i == 12'hc0f;
-  assign _0630_[15] = csr_addr_i == 12'hc10;
-  assign _0630_[16] = csr_addr_i == 12'hc11;
-  assign _0630_[17] = csr_addr_i == 12'hc12;
-  assign _0630_[18] = csr_addr_i == 12'hc13;
-  assign _0630_[19] = csr_addr_i == 12'hc14;
-  assign _0630_[2] = csr_addr_i == 12'hc03;
-  assign _0630_[20] = csr_addr_i == 12'hc15;
-  assign _0630_[21] = csr_addr_i == 12'hc16;
-  assign _0630_[22] = csr_addr_i == 12'hc17;
-  assign _0630_[23] = csr_addr_i == 12'hc18;
-  assign _0630_[24] = csr_addr_i == 12'hc19;
-  assign _0630_[25] = csr_addr_i == 12'hc1a;
-  assign _0630_[26] = csr_addr_i == 12'hc1b;
-  assign _0630_[27] = csr_addr_i == 12'hc1c;
-  assign _0630_[28] = csr_addr_i == 12'hc1d;
-  assign _0630_[29] = csr_addr_i == 12'hc1e;
-  assign _0630_[3] = csr_addr_i == 12'hc04;
-  assign _0630_[30] = csr_addr_i == 12'hc1f;
-  assign _0630_[4] = csr_addr_i == 12'hc05;
-  assign _0630_[5] = csr_addr_i == 12'hc06;
-  assign _0630_[6] = csr_addr_i == 12'hc07;
-  assign _0630_[7] = csr_addr_i == 12'hc08;
-  assign _0630_[8] = csr_addr_i == 12'hc09;
-  assign _0630_[9] = csr_addr_i == 12'hc0a;
-  assign _0633_ = | _0632_;
-  assign _0632_[0] = csr_addr_i == 12'hb80;
-  assign _0632_[1] = csr_addr_i == 12'hb82;
-  assign _0632_[10] = csr_addr_i == 12'hb8b;
-  assign _0632_[11] = csr_addr_i == 12'hb8c;
-  assign _0632_[12] = csr_addr_i == 12'hb8d;
-  assign _0632_[13] = csr_addr_i == 12'hb8e;
-  assign _0632_[14] = csr_addr_i == 12'hb8f;
-  assign _0632_[15] = csr_addr_i == 12'hb90;
-  assign _0632_[16] = csr_addr_i == 12'hb91;
-  assign _0632_[17] = csr_addr_i == 12'hb92;
-  assign _0632_[18] = csr_addr_i == 12'hb93;
-  assign _0632_[19] = csr_addr_i == 12'hb94;
-  assign _0632_[2] = csr_addr_i == 12'hb83;
-  assign _0632_[20] = csr_addr_i == 12'hb95;
-  assign _0632_[21] = csr_addr_i == 12'hb96;
-  assign _0632_[22] = csr_addr_i == 12'hb97;
-  assign _0632_[23] = csr_addr_i == 12'hb98;
-  assign _0632_[24] = csr_addr_i == 12'hb99;
-  assign _0632_[25] = csr_addr_i == 12'hb9a;
-  assign _0632_[26] = csr_addr_i == 12'hb9b;
-  assign _0632_[27] = csr_addr_i == 12'hb9c;
-  assign _0632_[28] = csr_addr_i == 12'hb9d;
-  assign _0632_[29] = csr_addr_i == 12'hb9e;
-  assign _0632_[3] = csr_addr_i == 12'hb84;
-  assign _0632_[30] = csr_addr_i == 12'hb9f;
-  assign _0632_[4] = csr_addr_i == 12'hb85;
-  assign _0632_[5] = csr_addr_i == 12'hb86;
-  assign _0632_[6] = csr_addr_i == 12'hb87;
-  assign _0632_[7] = csr_addr_i == 12'hb88;
-  assign _0632_[8] = csr_addr_i == 12'hb89;
-  assign _0632_[9] = csr_addr_i == 12'hb8a;
-  assign _0635_ = | _0634_;
-  assign _0634_[0] = csr_addr_i == 12'hb00;
-  assign _0634_[1] = csr_addr_i == 12'hb02;
-  assign _0634_[10] = csr_addr_i == 12'hb0b;
-  assign _0634_[11] = csr_addr_i == 12'hb0c;
-  assign _0634_[12] = csr_addr_i == 12'hb0d;
-  assign _0634_[13] = csr_addr_i == 12'hb0e;
-  assign _0634_[14] = csr_addr_i == 12'hb0f;
-  assign _0634_[15] = csr_addr_i == 12'hb10;
-  assign _0634_[16] = csr_addr_i == 12'hb11;
-  assign _0634_[17] = csr_addr_i == 12'hb12;
-  assign _0634_[18] = csr_addr_i == 12'hb13;
-  assign _0634_[19] = csr_addr_i == 12'hb14;
-  assign _0634_[2] = csr_addr_i == 12'hb03;
-  assign _0634_[20] = csr_addr_i == 12'hb15;
-  assign _0634_[21] = csr_addr_i == 12'hb16;
-  assign _0634_[22] = csr_addr_i == 12'hb17;
-  assign _0634_[23] = csr_addr_i == 12'hb18;
-  assign _0634_[24] = csr_addr_i == 12'hb19;
-  assign _0634_[25] = csr_addr_i == 12'hb1a;
-  assign _0634_[26] = csr_addr_i == 12'hb1b;
-  assign _0634_[27] = csr_addr_i == 12'hb1c;
-  assign _0634_[28] = csr_addr_i == 12'hb1d;
-  assign _0634_[29] = csr_addr_i == 12'hb1e;
-  assign _0634_[3] = csr_addr_i == 12'hb04;
-  assign _0634_[30] = csr_addr_i == 12'hb1f;
-  assign _0634_[4] = csr_addr_i == 12'hb05;
-  assign _0634_[5] = csr_addr_i == 12'hb06;
-  assign _0634_[6] = csr_addr_i == 12'hb07;
-  assign _0634_[7] = csr_addr_i == 12'hb08;
-  assign _0634_[8] = csr_addr_i == 12'hb09;
-  assign _0634_[9] = csr_addr_i == 12'hb0a;
-  assign _0637_ = | _0636_;
-  assign _0636_[0] = csr_addr_i == 12'h323;
-  assign _0636_[1] = csr_addr_i == 12'h324;
-  assign _0636_[10] = csr_addr_i == 12'h32d;
-  assign _0636_[11] = csr_addr_i == 12'h32e;
-  assign _0636_[12] = csr_addr_i == 12'h32f;
-  assign _0636_[13] = csr_addr_i == 12'h330;
-  assign _0636_[14] = csr_addr_i == 12'h331;
-  assign _0636_[15] = csr_addr_i == 12'h332;
-  assign _0636_[16] = csr_addr_i == 12'h333;
-  assign _0636_[17] = csr_addr_i == 12'h334;
-  assign _0636_[18] = csr_addr_i == 12'h335;
-  assign _0636_[19] = csr_addr_i == 12'h336;
-  assign _0636_[2] = csr_addr_i == 12'h325;
-  assign _0636_[20] = csr_addr_i == 12'h337;
-  assign _0636_[21] = csr_addr_i == 12'h338;
-  assign _0636_[22] = csr_addr_i == 12'h339;
-  assign _0636_[23] = csr_addr_i == 12'h33a;
-  assign _0636_[24] = csr_addr_i == 12'h33b;
-  assign _0636_[25] = csr_addr_i == 12'h33c;
-  assign _0636_[26] = csr_addr_i == 12'h33d;
-  assign _0636_[27] = csr_addr_i == 12'h33e;
-  assign _0636_[28] = csr_addr_i == 12'h33f;
-  assign _0636_[3] = csr_addr_i == 12'h326;
-  assign _0636_[4] = csr_addr_i == 12'h327;
-  assign _0636_[5] = csr_addr_i == 12'h328;
-  assign _0636_[6] = csr_addr_i == 12'h329;
-  assign _0636_[7] = csr_addr_i == 12'h32a;
-  assign _0636_[8] = csr_addr_i == 12'h32b;
-  assign _0636_[9] = csr_addr_i == 12'h32c;
-  assign _0638_ = csr_addr_i == 12'h320;
-  assign _0639_ = csr_addr_i == 12'h7b3;
-  assign _0640_ = csr_addr_i == 12'h7b2;
-  assign _0641_ = csr_addr_i == 12'h7b1;
-  assign _0642_ = csr_addr_i == 12'h7b0;
-  assign _0643_ = csr_addr_i == 12'h3bf;
-  assign _0644_ = csr_addr_i == 12'h3be;
-  assign _0645_ = csr_addr_i == 12'h3bd;
-  assign _0646_ = csr_addr_i == 12'h3bc;
-  assign _0647_ = csr_addr_i == 12'h3bb;
-  assign _0648_ = csr_addr_i == 12'h3ba;
-  assign _0649_ = csr_addr_i == 12'h3b9;
-  assign _0650_ = csr_addr_i == 12'h3b8;
-  assign _0651_ = csr_addr_i == 12'h3b7;
-  assign _0652_ = csr_addr_i == 12'h3b6;
-  assign _0653_ = csr_addr_i == 12'h3b5;
-  assign _0654_ = csr_addr_i == 12'h3b4;
-  assign _0655_ = csr_addr_i == 12'h3b3;
-  assign _0656_ = csr_addr_i == 12'h3b2;
-  assign _0657_ = csr_addr_i == 12'h3b1;
-  assign _0658_ = csr_addr_i == 12'h3b0;
-  assign _0659_ = csr_addr_i == 12'h3a3;
-  assign _0660_ = csr_addr_i == 12'h3a2;
-  assign _0661_ = csr_addr_i == 12'h3a1;
-  assign _0662_ = csr_addr_i == 12'h3a0;
-  assign _0663_ = csr_addr_i == 12'h343;
-  assign _0664_ = csr_addr_i == 12'h342;
-  assign _0665_ = csr_addr_i == 12'h341;
-  assign _0666_ = csr_addr_i == 12'h305;
-  assign _0667_ = csr_addr_i == 12'h340;
-  assign _0668_ = csr_addr_i == 12'h306;
-  assign _0669_ = csr_addr_i == 12'h301;
-  assign _0670_ = csr_addr_i == 12'hf14;
-  assign _0671_ = csr_addr_i == 12'hf12;
-  function [0:0] _3247_;
+  assign csr_rdata_o[15:13] = _2351_(3'h0, { 3'h0, hart_id_i[15:13], 6'h00, mscratch_q[15:13], mtvec_q[15:13], mepc_q[15:13], _0024_[10:8], mtval_q[15:13], 60'h000000000000000, dcsr_q[15:13], depc_q[15:13], dscratch0_q[15:13], dscratch1_q[15:13], 3'h0, _0048_[15:13], _0053_[15:13], _0064_[47:45], _0074_[15:13], _0083_[47:45], 9'h000, _0161_[15:13], _0162_[15:13], _0163_[15:13] }, { _0482_, _0481_, _0480_, _0479_, _0478_, _0477_, _0476_, _0475_, _0474_, _0473_, _0472_, _0471_, _0470_, _0469_, _0468_, _0467_, _0466_, _0465_, _0464_, _0463_, _0462_, _0461_, _0460_, _0459_, _0458_, _0457_, _0456_, _0455_, _0454_, _0453_, _0452_, _0451_, _0450_, _0449_, _0448_, _0446_, _0444_, _0442_, _0440_, _0438_, _0437_, _0436_, _0435_, _0434_, _0433_ });
+  assign _0433_ = csr_addr_i == 12'hbc4;
+  assign _0434_ = csr_addr_i == 12'hbc2;
+  assign _0435_ = csr_addr_i == 12'hbc1;
+  assign _0436_ = csr_addr_i == 12'h7a2;
+  assign _0437_ = csr_addr_i == 12'h7a1;
+  assign _0438_ = csr_addr_i == 12'h7a0;
+  assign _0440_ = | _0439_;
+  assign _0439_[0] = csr_addr_i == 12'hc80;
+  assign _0439_[1] = csr_addr_i == 12'hc82;
+  assign _0439_[10] = csr_addr_i == 12'hc8b;
+  assign _0439_[11] = csr_addr_i == 12'hc8c;
+  assign _0439_[12] = csr_addr_i == 12'hc8d;
+  assign _0439_[13] = csr_addr_i == 12'hc8e;
+  assign _0439_[14] = csr_addr_i == 12'hc8f;
+  assign _0439_[15] = csr_addr_i == 12'hc90;
+  assign _0439_[16] = csr_addr_i == 12'hc91;
+  assign _0439_[17] = csr_addr_i == 12'hc92;
+  assign _0439_[18] = csr_addr_i == 12'hc93;
+  assign _0439_[19] = csr_addr_i == 12'hc94;
+  assign _0439_[2] = csr_addr_i == 12'hc83;
+  assign _0439_[20] = csr_addr_i == 12'hc95;
+  assign _0439_[21] = csr_addr_i == 12'hc96;
+  assign _0439_[22] = csr_addr_i == 12'hc97;
+  assign _0439_[23] = csr_addr_i == 12'hc98;
+  assign _0439_[24] = csr_addr_i == 12'hc99;
+  assign _0439_[25] = csr_addr_i == 12'hc9a;
+  assign _0439_[26] = csr_addr_i == 12'hc9b;
+  assign _0439_[27] = csr_addr_i == 12'hc9c;
+  assign _0439_[28] = csr_addr_i == 12'hc9d;
+  assign _0439_[29] = csr_addr_i == 12'hc9e;
+  assign _0439_[3] = csr_addr_i == 12'hc84;
+  assign _0439_[30] = csr_addr_i == 12'hc9f;
+  assign _0439_[4] = csr_addr_i == 12'hc85;
+  assign _0439_[5] = csr_addr_i == 12'hc86;
+  assign _0439_[6] = csr_addr_i == 12'hc87;
+  assign _0439_[7] = csr_addr_i == 12'hc88;
+  assign _0439_[8] = csr_addr_i == 12'hc89;
+  assign _0439_[9] = csr_addr_i == 12'hc8a;
+  assign _0442_ = | _0441_;
+  assign _0441_[0] = csr_addr_i == 12'hc00;
+  assign _0441_[1] = csr_addr_i == 12'hc02;
+  assign _0441_[10] = csr_addr_i == 12'hc0b;
+  assign _0441_[11] = csr_addr_i == 12'hc0c;
+  assign _0441_[12] = csr_addr_i == 12'hc0d;
+  assign _0441_[13] = csr_addr_i == 12'hc0e;
+  assign _0441_[14] = csr_addr_i == 12'hc0f;
+  assign _0441_[15] = csr_addr_i == 12'hc10;
+  assign _0441_[16] = csr_addr_i == 12'hc11;
+  assign _0441_[17] = csr_addr_i == 12'hc12;
+  assign _0441_[18] = csr_addr_i == 12'hc13;
+  assign _0441_[19] = csr_addr_i == 12'hc14;
+  assign _0441_[2] = csr_addr_i == 12'hc03;
+  assign _0441_[20] = csr_addr_i == 12'hc15;
+  assign _0441_[21] = csr_addr_i == 12'hc16;
+  assign _0441_[22] = csr_addr_i == 12'hc17;
+  assign _0441_[23] = csr_addr_i == 12'hc18;
+  assign _0441_[24] = csr_addr_i == 12'hc19;
+  assign _0441_[25] = csr_addr_i == 12'hc1a;
+  assign _0441_[26] = csr_addr_i == 12'hc1b;
+  assign _0441_[27] = csr_addr_i == 12'hc1c;
+  assign _0441_[28] = csr_addr_i == 12'hc1d;
+  assign _0441_[29] = csr_addr_i == 12'hc1e;
+  assign _0441_[3] = csr_addr_i == 12'hc04;
+  assign _0441_[30] = csr_addr_i == 12'hc1f;
+  assign _0441_[4] = csr_addr_i == 12'hc05;
+  assign _0441_[5] = csr_addr_i == 12'hc06;
+  assign _0441_[6] = csr_addr_i == 12'hc07;
+  assign _0441_[7] = csr_addr_i == 12'hc08;
+  assign _0441_[8] = csr_addr_i == 12'hc09;
+  assign _0441_[9] = csr_addr_i == 12'hc0a;
+  assign _0444_ = | _0443_;
+  assign _0443_[0] = csr_addr_i == 12'hb80;
+  assign _0443_[1] = csr_addr_i == 12'hb82;
+  assign _0443_[10] = csr_addr_i == 12'hb8b;
+  assign _0443_[11] = csr_addr_i == 12'hb8c;
+  assign _0443_[12] = csr_addr_i == 12'hb8d;
+  assign _0443_[13] = csr_addr_i == 12'hb8e;
+  assign _0443_[14] = csr_addr_i == 12'hb8f;
+  assign _0443_[15] = csr_addr_i == 12'hb90;
+  assign _0443_[16] = csr_addr_i == 12'hb91;
+  assign _0443_[17] = csr_addr_i == 12'hb92;
+  assign _0443_[18] = csr_addr_i == 12'hb93;
+  assign _0443_[19] = csr_addr_i == 12'hb94;
+  assign _0443_[2] = csr_addr_i == 12'hb83;
+  assign _0443_[20] = csr_addr_i == 12'hb95;
+  assign _0443_[21] = csr_addr_i == 12'hb96;
+  assign _0443_[22] = csr_addr_i == 12'hb97;
+  assign _0443_[23] = csr_addr_i == 12'hb98;
+  assign _0443_[24] = csr_addr_i == 12'hb99;
+  assign _0443_[25] = csr_addr_i == 12'hb9a;
+  assign _0443_[26] = csr_addr_i == 12'hb9b;
+  assign _0443_[27] = csr_addr_i == 12'hb9c;
+  assign _0443_[28] = csr_addr_i == 12'hb9d;
+  assign _0443_[29] = csr_addr_i == 12'hb9e;
+  assign _0443_[3] = csr_addr_i == 12'hb84;
+  assign _0443_[30] = csr_addr_i == 12'hb9f;
+  assign _0443_[4] = csr_addr_i == 12'hb85;
+  assign _0443_[5] = csr_addr_i == 12'hb86;
+  assign _0443_[6] = csr_addr_i == 12'hb87;
+  assign _0443_[7] = csr_addr_i == 12'hb88;
+  assign _0443_[8] = csr_addr_i == 12'hb89;
+  assign _0443_[9] = csr_addr_i == 12'hb8a;
+  assign _0446_ = | _0445_;
+  assign _0445_[0] = csr_addr_i == 12'hb00;
+  assign _0445_[1] = csr_addr_i == 12'hb02;
+  assign _0445_[10] = csr_addr_i == 12'hb0b;
+  assign _0445_[11] = csr_addr_i == 12'hb0c;
+  assign _0445_[12] = csr_addr_i == 12'hb0d;
+  assign _0445_[13] = csr_addr_i == 12'hb0e;
+  assign _0445_[14] = csr_addr_i == 12'hb0f;
+  assign _0445_[15] = csr_addr_i == 12'hb10;
+  assign _0445_[16] = csr_addr_i == 12'hb11;
+  assign _0445_[17] = csr_addr_i == 12'hb12;
+  assign _0445_[18] = csr_addr_i == 12'hb13;
+  assign _0445_[19] = csr_addr_i == 12'hb14;
+  assign _0445_[2] = csr_addr_i == 12'hb03;
+  assign _0445_[20] = csr_addr_i == 12'hb15;
+  assign _0445_[21] = csr_addr_i == 12'hb16;
+  assign _0445_[22] = csr_addr_i == 12'hb17;
+  assign _0445_[23] = csr_addr_i == 12'hb18;
+  assign _0445_[24] = csr_addr_i == 12'hb19;
+  assign _0445_[25] = csr_addr_i == 12'hb1a;
+  assign _0445_[26] = csr_addr_i == 12'hb1b;
+  assign _0445_[27] = csr_addr_i == 12'hb1c;
+  assign _0445_[28] = csr_addr_i == 12'hb1d;
+  assign _0445_[29] = csr_addr_i == 12'hb1e;
+  assign _0445_[3] = csr_addr_i == 12'hb04;
+  assign _0445_[30] = csr_addr_i == 12'hb1f;
+  assign _0445_[4] = csr_addr_i == 12'hb05;
+  assign _0445_[5] = csr_addr_i == 12'hb06;
+  assign _0445_[6] = csr_addr_i == 12'hb07;
+  assign _0445_[7] = csr_addr_i == 12'hb08;
+  assign _0445_[8] = csr_addr_i == 12'hb09;
+  assign _0445_[9] = csr_addr_i == 12'hb0a;
+  assign _0448_ = | _0447_;
+  assign _0447_[0] = csr_addr_i == 12'h323;
+  assign _0447_[1] = csr_addr_i == 12'h324;
+  assign _0447_[10] = csr_addr_i == 12'h32d;
+  assign _0447_[11] = csr_addr_i == 12'h32e;
+  assign _0447_[12] = csr_addr_i == 12'h32f;
+  assign _0447_[13] = csr_addr_i == 12'h330;
+  assign _0447_[14] = csr_addr_i == 12'h331;
+  assign _0447_[15] = csr_addr_i == 12'h332;
+  assign _0447_[16] = csr_addr_i == 12'h333;
+  assign _0447_[17] = csr_addr_i == 12'h334;
+  assign _0447_[18] = csr_addr_i == 12'h335;
+  assign _0447_[19] = csr_addr_i == 12'h336;
+  assign _0447_[2] = csr_addr_i == 12'h325;
+  assign _0447_[20] = csr_addr_i == 12'h337;
+  assign _0447_[21] = csr_addr_i == 12'h338;
+  assign _0447_[22] = csr_addr_i == 12'h339;
+  assign _0447_[23] = csr_addr_i == 12'h33a;
+  assign _0447_[24] = csr_addr_i == 12'h33b;
+  assign _0447_[25] = csr_addr_i == 12'h33c;
+  assign _0447_[26] = csr_addr_i == 12'h33d;
+  assign _0447_[27] = csr_addr_i == 12'h33e;
+  assign _0447_[28] = csr_addr_i == 12'h33f;
+  assign _0447_[3] = csr_addr_i == 12'h326;
+  assign _0447_[4] = csr_addr_i == 12'h327;
+  assign _0447_[5] = csr_addr_i == 12'h328;
+  assign _0447_[6] = csr_addr_i == 12'h329;
+  assign _0447_[7] = csr_addr_i == 12'h32a;
+  assign _0447_[8] = csr_addr_i == 12'h32b;
+  assign _0447_[9] = csr_addr_i == 12'h32c;
+  assign _0449_ = csr_addr_i == 12'h320;
+  assign _0450_ = csr_addr_i == 12'h7b3;
+  assign _0451_ = csr_addr_i == 12'h7b2;
+  assign _0452_ = csr_addr_i == 12'h7b1;
+  assign _0453_ = csr_addr_i == 12'h7b0;
+  assign _0454_ = csr_addr_i == 12'h3bf;
+  assign _0455_ = csr_addr_i == 12'h3be;
+  assign _0456_ = csr_addr_i == 12'h3bd;
+  assign _0457_ = csr_addr_i == 12'h3bc;
+  assign _0458_ = csr_addr_i == 12'h3bb;
+  assign _0459_ = csr_addr_i == 12'h3ba;
+  assign _0460_ = csr_addr_i == 12'h3b9;
+  assign _0461_ = csr_addr_i == 12'h3b8;
+  assign _0462_ = csr_addr_i == 12'h3b7;
+  assign _0463_ = csr_addr_i == 12'h3b6;
+  assign _0464_ = csr_addr_i == 12'h3b5;
+  assign _0465_ = csr_addr_i == 12'h3b4;
+  assign _0466_ = csr_addr_i == 12'h3b3;
+  assign _0467_ = csr_addr_i == 12'h3b2;
+  assign _0468_ = csr_addr_i == 12'h3b1;
+  assign _0469_ = csr_addr_i == 12'h3b0;
+  assign _0470_ = csr_addr_i == 12'h3a3;
+  assign _0471_ = csr_addr_i == 12'h3a2;
+  assign _0472_ = csr_addr_i == 12'h3a1;
+  assign _0473_ = csr_addr_i == 12'h3a0;
+  assign _0474_ = csr_addr_i == 12'h343;
+  assign _0475_ = csr_addr_i == 12'h342;
+  assign _0476_ = csr_addr_i == 12'h341;
+  assign _0477_ = csr_addr_i == 12'h305;
+  assign _0478_ = csr_addr_i == 12'h340;
+  assign _0479_ = csr_addr_i == 12'h306;
+  assign _0480_ = csr_addr_i == 12'h301;
+  assign _0481_ = csr_addr_i == 12'hf14;
+  assign _0482_ = csr_addr_i == 12'hf12;
+  function [0:0] _2550_;
     input [0:0] a;
     input [3:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        _3247_ = b[0:0];
+        _2550_ = b[0:0];
       4'b??1?:
-        _3247_ = b[1:1];
+        _2550_ = b[1:1];
       4'b?1??:
-        _3247_ = b[2:2];
+        _2550_ = b[2:2];
       4'b1???:
-        _3247_ = b[3:3];
+        _2550_ = b[3:3];
       default:
-        _3247_ = a;
+        _2550_ = a;
     endcase
   endfunction
-  assign dbg_csr = _3247_(1'h0, 4'hf, { _0675_, _0674_, _0673_, _0672_ });
-  assign _0672_ = csr_addr_i == 12'h7b3;
-  assign _0673_ = csr_addr_i == 12'h7b2;
-  assign _0674_ = csr_addr_i == 12'h7b1;
-  assign _0675_ = csr_addr_i == 12'h7b0;
-  function [0:0] _3252_;
+  assign dbg_csr = _2550_(1'h0, 4'hf, { _0486_, _0485_, _0484_, _0483_ });
+  assign _0483_ = csr_addr_i == 12'h7b3;
+  assign _0484_ = csr_addr_i == 12'h7b2;
+  assign _0485_ = csr_addr_i == 12'h7b1;
+  assign _0486_ = csr_addr_i == 12'h7b0;
+  function [0:0] _2555_;
     input [0:0] a;
     input [51:0] b;
     input [51:0] s;
     casez (s) // synopsys parallel_case
       52'b???????????????????????????????????????????????????1:
-        _3252_ = b[0:0];
+        _2555_ = b[0:0];
       52'b??????????????????????????????????????????????????1?:
-        _3252_ = b[1:1];
+        _2555_ = b[1:1];
       52'b?????????????????????????????????????????????????1??:
-        _3252_ = b[2:2];
+        _2555_ = b[2:2];
       52'b????????????????????????????????????????????????1???:
-        _3252_ = b[3:3];
+        _2555_ = b[3:3];
       52'b???????????????????????????????????????????????1????:
-        _3252_ = b[4:4];
+        _2555_ = b[4:4];
       52'b??????????????????????????????????????????????1?????:
-        _3252_ = b[5:5];
+        _2555_ = b[5:5];
       52'b?????????????????????????????????????????????1??????:
-        _3252_ = b[6:6];
+        _2555_ = b[6:6];
       52'b????????????????????????????????????????????1???????:
-        _3252_ = b[7:7];
+        _2555_ = b[7:7];
       52'b???????????????????????????????????????????1????????:
-        _3252_ = b[8:8];
+        _2555_ = b[8:8];
       52'b??????????????????????????????????????????1?????????:
-        _3252_ = b[9:9];
+        _2555_ = b[9:9];
       52'b?????????????????????????????????????????1??????????:
-        _3252_ = b[10:10];
+        _2555_ = b[10:10];
       52'b????????????????????????????????????????1???????????:
-        _3252_ = b[11:11];
+        _2555_ = b[11:11];
       52'b???????????????????????????????????????1????????????:
-        _3252_ = b[12:12];
+        _2555_ = b[12:12];
       52'b??????????????????????????????????????1?????????????:
-        _3252_ = b[13:13];
+        _2555_ = b[13:13];
       52'b?????????????????????????????????????1??????????????:
-        _3252_ = b[14:14];
+        _2555_ = b[14:14];
       52'b????????????????????????????????????1???????????????:
-        _3252_ = b[15:15];
+        _2555_ = b[15:15];
       52'b???????????????????????????????????1????????????????:
-        _3252_ = b[16:16];
+        _2555_ = b[16:16];
       52'b??????????????????????????????????1?????????????????:
-        _3252_ = b[17:17];
+        _2555_ = b[17:17];
       52'b?????????????????????????????????1??????????????????:
-        _3252_ = b[18:18];
+        _2555_ = b[18:18];
       52'b????????????????????????????????1???????????????????:
-        _3252_ = b[19:19];
+        _2555_ = b[19:19];
       52'b???????????????????????????????1????????????????????:
-        _3252_ = b[20:20];
+        _2555_ = b[20:20];
       52'b??????????????????????????????1?????????????????????:
-        _3252_ = b[21:21];
+        _2555_ = b[21:21];
       52'b?????????????????????????????1??????????????????????:
-        _3252_ = b[22:22];
+        _2555_ = b[22:22];
       52'b????????????????????????????1???????????????????????:
-        _3252_ = b[23:23];
+        _2555_ = b[23:23];
       52'b???????????????????????????1????????????????????????:
-        _3252_ = b[24:24];
+        _2555_ = b[24:24];
       52'b??????????????????????????1?????????????????????????:
-        _3252_ = b[25:25];
+        _2555_ = b[25:25];
       52'b?????????????????????????1??????????????????????????:
-        _3252_ = b[26:26];
+        _2555_ = b[26:26];
       52'b????????????????????????1???????????????????????????:
-        _3252_ = b[27:27];
+        _2555_ = b[27:27];
       52'b???????????????????????1????????????????????????????:
-        _3252_ = b[28:28];
+        _2555_ = b[28:28];
       52'b??????????????????????1?????????????????????????????:
-        _3252_ = b[29:29];
+        _2555_ = b[29:29];
       52'b?????????????????????1??????????????????????????????:
-        _3252_ = b[30:30];
+        _2555_ = b[30:30];
       52'b????????????????????1???????????????????????????????:
-        _3252_ = b[31:31];
+        _2555_ = b[31:31];
       52'b???????????????????1????????????????????????????????:
-        _3252_ = b[32:32];
+        _2555_ = b[32:32];
       52'b??????????????????1?????????????????????????????????:
-        _3252_ = b[33:33];
+        _2555_ = b[33:33];
       52'b?????????????????1??????????????????????????????????:
-        _3252_ = b[34:34];
+        _2555_ = b[34:34];
       52'b????????????????1???????????????????????????????????:
-        _3252_ = b[35:35];
+        _2555_ = b[35:35];
       52'b???????????????1????????????????????????????????????:
-        _3252_ = b[36:36];
+        _2555_ = b[36:36];
       52'b??????????????1?????????????????????????????????????:
-        _3252_ = b[37:37];
+        _2555_ = b[37:37];
       52'b?????????????1??????????????????????????????????????:
-        _3252_ = b[38:38];
+        _2555_ = b[38:38];
       52'b????????????1???????????????????????????????????????:
-        _3252_ = b[39:39];
+        _2555_ = b[39:39];
       52'b???????????1????????????????????????????????????????:
-        _3252_ = b[40:40];
+        _2555_ = b[40:40];
       52'b??????????1?????????????????????????????????????????:
-        _3252_ = b[41:41];
+        _2555_ = b[41:41];
       52'b?????????1??????????????????????????????????????????:
-        _3252_ = b[42:42];
+        _2555_ = b[42:42];
       52'b????????1???????????????????????????????????????????:
-        _3252_ = b[43:43];
+        _2555_ = b[43:43];
       52'b???????1????????????????????????????????????????????:
-        _3252_ = b[44:44];
+        _2555_ = b[44:44];
       52'b??????1?????????????????????????????????????????????:
-        _3252_ = b[45:45];
+        _2555_ = b[45:45];
       52'b?????1??????????????????????????????????????????????:
-        _3252_ = b[46:46];
+        _2555_ = b[46:46];
       52'b????1???????????????????????????????????????????????:
-        _3252_ = b[47:47];
+        _2555_ = b[47:47];
       52'b???1????????????????????????????????????????????????:
-        _3252_ = b[48:48];
+        _2555_ = b[48:48];
       52'b??1?????????????????????????????????????????????????:
-        _3252_ = b[49:49];
+        _2555_ = b[49:49];
       52'b?1??????????????????????????????????????????????????:
-        _3252_ = b[50:50];
+        _2555_ = b[50:50];
       52'b1???????????????????????????????????????????????????:
-        _3252_ = b[51:51];
+        _2555_ = b[51:51];
       default:
-        _3252_ = a;
+        _2555_ = a;
     endcase
   endfunction
-  assign _0186_ = _3252_(1'h1, { 45'h000000000000, _0078_, _0088_, 2'h0, _0183_, _0184_, _0185_ }, { _0733_, _0732_, _0731_, _0730_, _0729_, _0728_, _0727_, _0726_, _0724_, _0723_, _0722_, _0721_, _0720_, _0719_, _0718_, _0717_, _0716_, _0715_, _0714_, _0713_, _0712_, _0711_, _0710_, _0709_, _0708_, _0707_, _0706_, _0705_, _0704_, _0703_, _0702_, _0701_, _0700_, _0699_, _0698_, _0697_, _0696_, _0695_, _0694_, _0693_, _0692_, _0691_, _0690_, _0688_, _0686_, _0684_, _0682_, _0680_, _0679_, _0678_, _0677_, _0676_ });
-  assign _0676_ = csr_addr_i == 12'hbc4;
-  assign _0677_ = csr_addr_i == 12'hbc2;
-  assign _0678_ = csr_addr_i == 12'hbc1;
-  assign _0679_ = csr_addr_i == 12'h7c1;
-  assign _0680_ = csr_addr_i == 12'h7c0;
-  assign _0682_ = | _0681_;
-  assign _0681_[0] = csr_addr_i == 12'hc80;
-  assign _0681_[1] = csr_addr_i == 12'hc82;
-  assign _0681_[10] = csr_addr_i == 12'hc8b;
-  assign _0681_[11] = csr_addr_i == 12'hc8c;
-  assign _0681_[12] = csr_addr_i == 12'hc8d;
-  assign _0681_[13] = csr_addr_i == 12'hc8e;
-  assign _0681_[14] = csr_addr_i == 12'hc8f;
-  assign _0681_[15] = csr_addr_i == 12'hc90;
-  assign _0681_[16] = csr_addr_i == 12'hc91;
-  assign _0681_[17] = csr_addr_i == 12'hc92;
-  assign _0681_[18] = csr_addr_i == 12'hc93;
-  assign _0681_[19] = csr_addr_i == 12'hc94;
-  assign _0681_[2] = csr_addr_i == 12'hc83;
-  assign _0681_[20] = csr_addr_i == 12'hc95;
-  assign _0681_[21] = csr_addr_i == 12'hc96;
-  assign _0681_[22] = csr_addr_i == 12'hc97;
-  assign _0681_[23] = csr_addr_i == 12'hc98;
-  assign _0681_[24] = csr_addr_i == 12'hc99;
-  assign _0681_[25] = csr_addr_i == 12'hc9a;
-  assign _0681_[26] = csr_addr_i == 12'hc9b;
-  assign _0681_[27] = csr_addr_i == 12'hc9c;
-  assign _0681_[28] = csr_addr_i == 12'hc9d;
-  assign _0681_[29] = csr_addr_i == 12'hc9e;
-  assign _0681_[3] = csr_addr_i == 12'hc84;
-  assign _0681_[30] = csr_addr_i == 12'hc9f;
-  assign _0681_[4] = csr_addr_i == 12'hc85;
-  assign _0681_[5] = csr_addr_i == 12'hc86;
-  assign _0681_[6] = csr_addr_i == 12'hc87;
-  assign _0681_[7] = csr_addr_i == 12'hc88;
-  assign _0681_[8] = csr_addr_i == 12'hc89;
-  assign _0681_[9] = csr_addr_i == 12'hc8a;
-  assign _0684_ = | _0683_;
-  assign _0683_[0] = csr_addr_i == 12'hc00;
-  assign _0683_[1] = csr_addr_i == 12'hc02;
-  assign _0683_[10] = csr_addr_i == 12'hc0b;
-  assign _0683_[11] = csr_addr_i == 12'hc0c;
-  assign _0683_[12] = csr_addr_i == 12'hc0d;
-  assign _0683_[13] = csr_addr_i == 12'hc0e;
-  assign _0683_[14] = csr_addr_i == 12'hc0f;
-  assign _0683_[15] = csr_addr_i == 12'hc10;
-  assign _0683_[16] = csr_addr_i == 12'hc11;
-  assign _0683_[17] = csr_addr_i == 12'hc12;
-  assign _0683_[18] = csr_addr_i == 12'hc13;
-  assign _0683_[19] = csr_addr_i == 12'hc14;
-  assign _0683_[2] = csr_addr_i == 12'hc03;
-  assign _0683_[20] = csr_addr_i == 12'hc15;
-  assign _0683_[21] = csr_addr_i == 12'hc16;
-  assign _0683_[22] = csr_addr_i == 12'hc17;
-  assign _0683_[23] = csr_addr_i == 12'hc18;
-  assign _0683_[24] = csr_addr_i == 12'hc19;
-  assign _0683_[25] = csr_addr_i == 12'hc1a;
-  assign _0683_[26] = csr_addr_i == 12'hc1b;
-  assign _0683_[27] = csr_addr_i == 12'hc1c;
-  assign _0683_[28] = csr_addr_i == 12'hc1d;
-  assign _0683_[29] = csr_addr_i == 12'hc1e;
-  assign _0683_[3] = csr_addr_i == 12'hc04;
-  assign _0683_[30] = csr_addr_i == 12'hc1f;
-  assign _0683_[4] = csr_addr_i == 12'hc05;
-  assign _0683_[5] = csr_addr_i == 12'hc06;
-  assign _0683_[6] = csr_addr_i == 12'hc07;
-  assign _0683_[7] = csr_addr_i == 12'hc08;
-  assign _0683_[8] = csr_addr_i == 12'hc09;
-  assign _0683_[9] = csr_addr_i == 12'hc0a;
-  assign _0686_ = | _0685_;
-  assign _0685_[0] = csr_addr_i == 12'hb80;
-  assign _0685_[1] = csr_addr_i == 12'hb82;
-  assign _0685_[10] = csr_addr_i == 12'hb8b;
-  assign _0685_[11] = csr_addr_i == 12'hb8c;
-  assign _0685_[12] = csr_addr_i == 12'hb8d;
-  assign _0685_[13] = csr_addr_i == 12'hb8e;
-  assign _0685_[14] = csr_addr_i == 12'hb8f;
-  assign _0685_[15] = csr_addr_i == 12'hb90;
-  assign _0685_[16] = csr_addr_i == 12'hb91;
-  assign _0685_[17] = csr_addr_i == 12'hb92;
-  assign _0685_[18] = csr_addr_i == 12'hb93;
-  assign _0685_[19] = csr_addr_i == 12'hb94;
-  assign _0685_[2] = csr_addr_i == 12'hb83;
-  assign _0685_[20] = csr_addr_i == 12'hb95;
-  assign _0685_[21] = csr_addr_i == 12'hb96;
-  assign _0685_[22] = csr_addr_i == 12'hb97;
-  assign _0685_[23] = csr_addr_i == 12'hb98;
-  assign _0685_[24] = csr_addr_i == 12'hb99;
-  assign _0685_[25] = csr_addr_i == 12'hb9a;
-  assign _0685_[26] = csr_addr_i == 12'hb9b;
-  assign _0685_[27] = csr_addr_i == 12'hb9c;
-  assign _0685_[28] = csr_addr_i == 12'hb9d;
-  assign _0685_[29] = csr_addr_i == 12'hb9e;
-  assign _0685_[3] = csr_addr_i == 12'hb84;
-  assign _0685_[30] = csr_addr_i == 12'hb9f;
-  assign _0685_[4] = csr_addr_i == 12'hb85;
-  assign _0685_[5] = csr_addr_i == 12'hb86;
-  assign _0685_[6] = csr_addr_i == 12'hb87;
-  assign _0685_[7] = csr_addr_i == 12'hb88;
-  assign _0685_[8] = csr_addr_i == 12'hb89;
-  assign _0685_[9] = csr_addr_i == 12'hb8a;
-  assign _0688_ = | _0687_;
-  assign _0687_[0] = csr_addr_i == 12'hb00;
-  assign _0687_[1] = csr_addr_i == 12'hb02;
-  assign _0687_[10] = csr_addr_i == 12'hb0b;
-  assign _0687_[11] = csr_addr_i == 12'hb0c;
-  assign _0687_[12] = csr_addr_i == 12'hb0d;
-  assign _0687_[13] = csr_addr_i == 12'hb0e;
-  assign _0687_[14] = csr_addr_i == 12'hb0f;
-  assign _0687_[15] = csr_addr_i == 12'hb10;
-  assign _0687_[16] = csr_addr_i == 12'hb11;
-  assign _0687_[17] = csr_addr_i == 12'hb12;
-  assign _0687_[18] = csr_addr_i == 12'hb13;
-  assign _0687_[19] = csr_addr_i == 12'hb14;
-  assign _0687_[2] = csr_addr_i == 12'hb03;
-  assign _0687_[20] = csr_addr_i == 12'hb15;
-  assign _0687_[21] = csr_addr_i == 12'hb16;
-  assign _0687_[22] = csr_addr_i == 12'hb17;
-  assign _0687_[23] = csr_addr_i == 12'hb18;
-  assign _0687_[24] = csr_addr_i == 12'hb19;
-  assign _0687_[25] = csr_addr_i == 12'hb1a;
-  assign _0687_[26] = csr_addr_i == 12'hb1b;
-  assign _0687_[27] = csr_addr_i == 12'hb1c;
-  assign _0687_[28] = csr_addr_i == 12'hb1d;
-  assign _0687_[29] = csr_addr_i == 12'hb1e;
-  assign _0687_[3] = csr_addr_i == 12'hb04;
-  assign _0687_[30] = csr_addr_i == 12'hb1f;
-  assign _0687_[4] = csr_addr_i == 12'hb05;
-  assign _0687_[5] = csr_addr_i == 12'hb06;
-  assign _0687_[6] = csr_addr_i == 12'hb07;
-  assign _0687_[7] = csr_addr_i == 12'hb08;
-  assign _0687_[8] = csr_addr_i == 12'hb09;
-  assign _0687_[9] = csr_addr_i == 12'hb0a;
-  assign _0690_ = | _0689_;
-  assign _0689_[0] = csr_addr_i == 12'h323;
-  assign _0689_[1] = csr_addr_i == 12'h324;
-  assign _0689_[10] = csr_addr_i == 12'h32d;
-  assign _0689_[11] = csr_addr_i == 12'h32e;
-  assign _0689_[12] = csr_addr_i == 12'h32f;
-  assign _0689_[13] = csr_addr_i == 12'h330;
-  assign _0689_[14] = csr_addr_i == 12'h331;
-  assign _0689_[15] = csr_addr_i == 12'h332;
-  assign _0689_[16] = csr_addr_i == 12'h333;
-  assign _0689_[17] = csr_addr_i == 12'h334;
-  assign _0689_[18] = csr_addr_i == 12'h335;
-  assign _0689_[19] = csr_addr_i == 12'h336;
-  assign _0689_[2] = csr_addr_i == 12'h325;
-  assign _0689_[20] = csr_addr_i == 12'h337;
-  assign _0689_[21] = csr_addr_i == 12'h338;
-  assign _0689_[22] = csr_addr_i == 12'h339;
-  assign _0689_[23] = csr_addr_i == 12'h33a;
-  assign _0689_[24] = csr_addr_i == 12'h33b;
-  assign _0689_[25] = csr_addr_i == 12'h33c;
-  assign _0689_[26] = csr_addr_i == 12'h33d;
-  assign _0689_[27] = csr_addr_i == 12'h33e;
-  assign _0689_[28] = csr_addr_i == 12'h33f;
-  assign _0689_[3] = csr_addr_i == 12'h326;
-  assign _0689_[4] = csr_addr_i == 12'h327;
-  assign _0689_[5] = csr_addr_i == 12'h328;
-  assign _0689_[6] = csr_addr_i == 12'h329;
-  assign _0689_[7] = csr_addr_i == 12'h32a;
-  assign _0689_[8] = csr_addr_i == 12'h32b;
-  assign _0689_[9] = csr_addr_i == 12'h32c;
-  assign _0691_ = csr_addr_i == 12'h320;
-  assign _0692_ = csr_addr_i == 12'h7b3;
-  assign _0693_ = csr_addr_i == 12'h7b2;
-  assign _0694_ = csr_addr_i == 12'h7b1;
-  assign _0695_ = csr_addr_i == 12'h7b0;
-  assign _0696_ = csr_addr_i == 12'h3bf;
-  assign _0697_ = csr_addr_i == 12'h3be;
-  assign _0698_ = csr_addr_i == 12'h3bd;
-  assign _0699_ = csr_addr_i == 12'h3bc;
-  assign _0700_ = csr_addr_i == 12'h3bb;
-  assign _0701_ = csr_addr_i == 12'h3ba;
-  assign _0702_ = csr_addr_i == 12'h3b9;
-  assign _0703_ = csr_addr_i == 12'h3b8;
-  assign _0704_ = csr_addr_i == 12'h3b7;
-  assign _0705_ = csr_addr_i == 12'h3b6;
-  assign _0706_ = csr_addr_i == 12'h3b5;
-  assign _0707_ = csr_addr_i == 12'h3b4;
-  assign _0708_ = csr_addr_i == 12'h3b3;
-  assign _0709_ = csr_addr_i == 12'h3b2;
-  assign _0710_ = csr_addr_i == 12'h3b1;
-  assign _0711_ = csr_addr_i == 12'h3b0;
-  assign _0712_ = csr_addr_i == 12'h3a3;
-  assign _0713_ = csr_addr_i == 12'h3a2;
-  assign _0714_ = csr_addr_i == 12'h3a1;
-  assign _0715_ = csr_addr_i == 12'h3a0;
-  assign _0716_ = csr_addr_i == 12'h344;
-  assign _0717_ = csr_addr_i == 12'h343;
-  assign _0718_ = csr_addr_i == 12'h342;
-  assign _0719_ = csr_addr_i == 12'h341;
-  assign _0720_ = csr_addr_i == 12'h305;
-  assign _0721_ = csr_addr_i == 12'h340;
-  assign _0722_ = csr_addr_i == 12'h306;
-  assign _0723_ = csr_addr_i == 12'h304;
-  assign _0724_ = csr_addr_i == 12'h301;
-  assign _0726_ = | _0725_;
-  assign _0725_[0] = csr_addr_i == 12'h30a;
-  assign _0725_[1] = csr_addr_i == 12'h31a;
-  assign _0727_ = csr_addr_i == 12'h310;
-  assign _0728_ = csr_addr_i == 12'h300;
-  assign _0729_ = csr_addr_i == 12'hf15;
-  assign _0730_ = csr_addr_i == 12'hf14;
-  assign _0731_ = csr_addr_i == 12'hf13;
-  assign _0732_ = csr_addr_i == 12'hf12;
-  assign _0733_ = csr_addr_i == 12'hf11;
+  assign _0186_ = _2555_(1'h1, { 45'h000000000000, _0078_, _0088_, 2'h0, _0183_, _0184_, _0185_ }, { _0544_, _0543_, _0542_, _0541_, _0540_, _0539_, _0538_, _0537_, _0535_, _0534_, _0533_, _0532_, _0531_, _0530_, _0529_, _0528_, _0527_, _0526_, _0525_, _0524_, _0523_, _0522_, _0521_, _0520_, _0519_, _0518_, _0517_, _0516_, _0515_, _0514_, _0513_, _0512_, _0511_, _0510_, _0509_, _0508_, _0507_, _0506_, _0505_, _0504_, _0503_, _0502_, _0501_, _0499_, _0497_, _0495_, _0493_, _0491_, _0490_, _0489_, _0488_, _0487_ });
+  assign _0487_ = csr_addr_i == 12'hbc4;
+  assign _0488_ = csr_addr_i == 12'hbc2;
+  assign _0489_ = csr_addr_i == 12'hbc1;
+  assign _0490_ = csr_addr_i == 12'h7c1;
+  assign _0491_ = csr_addr_i == 12'h7c0;
+  assign _0493_ = | _0492_;
+  assign _0492_[0] = csr_addr_i == 12'hc80;
+  assign _0492_[1] = csr_addr_i == 12'hc82;
+  assign _0492_[10] = csr_addr_i == 12'hc8b;
+  assign _0492_[11] = csr_addr_i == 12'hc8c;
+  assign _0492_[12] = csr_addr_i == 12'hc8d;
+  assign _0492_[13] = csr_addr_i == 12'hc8e;
+  assign _0492_[14] = csr_addr_i == 12'hc8f;
+  assign _0492_[15] = csr_addr_i == 12'hc90;
+  assign _0492_[16] = csr_addr_i == 12'hc91;
+  assign _0492_[17] = csr_addr_i == 12'hc92;
+  assign _0492_[18] = csr_addr_i == 12'hc93;
+  assign _0492_[19] = csr_addr_i == 12'hc94;
+  assign _0492_[2] = csr_addr_i == 12'hc83;
+  assign _0492_[20] = csr_addr_i == 12'hc95;
+  assign _0492_[21] = csr_addr_i == 12'hc96;
+  assign _0492_[22] = csr_addr_i == 12'hc97;
+  assign _0492_[23] = csr_addr_i == 12'hc98;
+  assign _0492_[24] = csr_addr_i == 12'hc99;
+  assign _0492_[25] = csr_addr_i == 12'hc9a;
+  assign _0492_[26] = csr_addr_i == 12'hc9b;
+  assign _0492_[27] = csr_addr_i == 12'hc9c;
+  assign _0492_[28] = csr_addr_i == 12'hc9d;
+  assign _0492_[29] = csr_addr_i == 12'hc9e;
+  assign _0492_[3] = csr_addr_i == 12'hc84;
+  assign _0492_[30] = csr_addr_i == 12'hc9f;
+  assign _0492_[4] = csr_addr_i == 12'hc85;
+  assign _0492_[5] = csr_addr_i == 12'hc86;
+  assign _0492_[6] = csr_addr_i == 12'hc87;
+  assign _0492_[7] = csr_addr_i == 12'hc88;
+  assign _0492_[8] = csr_addr_i == 12'hc89;
+  assign _0492_[9] = csr_addr_i == 12'hc8a;
+  assign _0495_ = | _0494_;
+  assign _0494_[0] = csr_addr_i == 12'hc00;
+  assign _0494_[1] = csr_addr_i == 12'hc02;
+  assign _0494_[10] = csr_addr_i == 12'hc0b;
+  assign _0494_[11] = csr_addr_i == 12'hc0c;
+  assign _0494_[12] = csr_addr_i == 12'hc0d;
+  assign _0494_[13] = csr_addr_i == 12'hc0e;
+  assign _0494_[14] = csr_addr_i == 12'hc0f;
+  assign _0494_[15] = csr_addr_i == 12'hc10;
+  assign _0494_[16] = csr_addr_i == 12'hc11;
+  assign _0494_[17] = csr_addr_i == 12'hc12;
+  assign _0494_[18] = csr_addr_i == 12'hc13;
+  assign _0494_[19] = csr_addr_i == 12'hc14;
+  assign _0494_[2] = csr_addr_i == 12'hc03;
+  assign _0494_[20] = csr_addr_i == 12'hc15;
+  assign _0494_[21] = csr_addr_i == 12'hc16;
+  assign _0494_[22] = csr_addr_i == 12'hc17;
+  assign _0494_[23] = csr_addr_i == 12'hc18;
+  assign _0494_[24] = csr_addr_i == 12'hc19;
+  assign _0494_[25] = csr_addr_i == 12'hc1a;
+  assign _0494_[26] = csr_addr_i == 12'hc1b;
+  assign _0494_[27] = csr_addr_i == 12'hc1c;
+  assign _0494_[28] = csr_addr_i == 12'hc1d;
+  assign _0494_[29] = csr_addr_i == 12'hc1e;
+  assign _0494_[3] = csr_addr_i == 12'hc04;
+  assign _0494_[30] = csr_addr_i == 12'hc1f;
+  assign _0494_[4] = csr_addr_i == 12'hc05;
+  assign _0494_[5] = csr_addr_i == 12'hc06;
+  assign _0494_[6] = csr_addr_i == 12'hc07;
+  assign _0494_[7] = csr_addr_i == 12'hc08;
+  assign _0494_[8] = csr_addr_i == 12'hc09;
+  assign _0494_[9] = csr_addr_i == 12'hc0a;
+  assign _0497_ = | _0496_;
+  assign _0496_[0] = csr_addr_i == 12'hb80;
+  assign _0496_[1] = csr_addr_i == 12'hb82;
+  assign _0496_[10] = csr_addr_i == 12'hb8b;
+  assign _0496_[11] = csr_addr_i == 12'hb8c;
+  assign _0496_[12] = csr_addr_i == 12'hb8d;
+  assign _0496_[13] = csr_addr_i == 12'hb8e;
+  assign _0496_[14] = csr_addr_i == 12'hb8f;
+  assign _0496_[15] = csr_addr_i == 12'hb90;
+  assign _0496_[16] = csr_addr_i == 12'hb91;
+  assign _0496_[17] = csr_addr_i == 12'hb92;
+  assign _0496_[18] = csr_addr_i == 12'hb93;
+  assign _0496_[19] = csr_addr_i == 12'hb94;
+  assign _0496_[2] = csr_addr_i == 12'hb83;
+  assign _0496_[20] = csr_addr_i == 12'hb95;
+  assign _0496_[21] = csr_addr_i == 12'hb96;
+  assign _0496_[22] = csr_addr_i == 12'hb97;
+  assign _0496_[23] = csr_addr_i == 12'hb98;
+  assign _0496_[24] = csr_addr_i == 12'hb99;
+  assign _0496_[25] = csr_addr_i == 12'hb9a;
+  assign _0496_[26] = csr_addr_i == 12'hb9b;
+  assign _0496_[27] = csr_addr_i == 12'hb9c;
+  assign _0496_[28] = csr_addr_i == 12'hb9d;
+  assign _0496_[29] = csr_addr_i == 12'hb9e;
+  assign _0496_[3] = csr_addr_i == 12'hb84;
+  assign _0496_[30] = csr_addr_i == 12'hb9f;
+  assign _0496_[4] = csr_addr_i == 12'hb85;
+  assign _0496_[5] = csr_addr_i == 12'hb86;
+  assign _0496_[6] = csr_addr_i == 12'hb87;
+  assign _0496_[7] = csr_addr_i == 12'hb88;
+  assign _0496_[8] = csr_addr_i == 12'hb89;
+  assign _0496_[9] = csr_addr_i == 12'hb8a;
+  assign _0499_ = | _0498_;
+  assign _0498_[0] = csr_addr_i == 12'hb00;
+  assign _0498_[1] = csr_addr_i == 12'hb02;
+  assign _0498_[10] = csr_addr_i == 12'hb0b;
+  assign _0498_[11] = csr_addr_i == 12'hb0c;
+  assign _0498_[12] = csr_addr_i == 12'hb0d;
+  assign _0498_[13] = csr_addr_i == 12'hb0e;
+  assign _0498_[14] = csr_addr_i == 12'hb0f;
+  assign _0498_[15] = csr_addr_i == 12'hb10;
+  assign _0498_[16] = csr_addr_i == 12'hb11;
+  assign _0498_[17] = csr_addr_i == 12'hb12;
+  assign _0498_[18] = csr_addr_i == 12'hb13;
+  assign _0498_[19] = csr_addr_i == 12'hb14;
+  assign _0498_[2] = csr_addr_i == 12'hb03;
+  assign _0498_[20] = csr_addr_i == 12'hb15;
+  assign _0498_[21] = csr_addr_i == 12'hb16;
+  assign _0498_[22] = csr_addr_i == 12'hb17;
+  assign _0498_[23] = csr_addr_i == 12'hb18;
+  assign _0498_[24] = csr_addr_i == 12'hb19;
+  assign _0498_[25] = csr_addr_i == 12'hb1a;
+  assign _0498_[26] = csr_addr_i == 12'hb1b;
+  assign _0498_[27] = csr_addr_i == 12'hb1c;
+  assign _0498_[28] = csr_addr_i == 12'hb1d;
+  assign _0498_[29] = csr_addr_i == 12'hb1e;
+  assign _0498_[3] = csr_addr_i == 12'hb04;
+  assign _0498_[30] = csr_addr_i == 12'hb1f;
+  assign _0498_[4] = csr_addr_i == 12'hb05;
+  assign _0498_[5] = csr_addr_i == 12'hb06;
+  assign _0498_[6] = csr_addr_i == 12'hb07;
+  assign _0498_[7] = csr_addr_i == 12'hb08;
+  assign _0498_[8] = csr_addr_i == 12'hb09;
+  assign _0498_[9] = csr_addr_i == 12'hb0a;
+  assign _0501_ = | _0500_;
+  assign _0500_[0] = csr_addr_i == 12'h323;
+  assign _0500_[1] = csr_addr_i == 12'h324;
+  assign _0500_[10] = csr_addr_i == 12'h32d;
+  assign _0500_[11] = csr_addr_i == 12'h32e;
+  assign _0500_[12] = csr_addr_i == 12'h32f;
+  assign _0500_[13] = csr_addr_i == 12'h330;
+  assign _0500_[14] = csr_addr_i == 12'h331;
+  assign _0500_[15] = csr_addr_i == 12'h332;
+  assign _0500_[16] = csr_addr_i == 12'h333;
+  assign _0500_[17] = csr_addr_i == 12'h334;
+  assign _0500_[18] = csr_addr_i == 12'h335;
+  assign _0500_[19] = csr_addr_i == 12'h336;
+  assign _0500_[2] = csr_addr_i == 12'h325;
+  assign _0500_[20] = csr_addr_i == 12'h337;
+  assign _0500_[21] = csr_addr_i == 12'h338;
+  assign _0500_[22] = csr_addr_i == 12'h339;
+  assign _0500_[23] = csr_addr_i == 12'h33a;
+  assign _0500_[24] = csr_addr_i == 12'h33b;
+  assign _0500_[25] = csr_addr_i == 12'h33c;
+  assign _0500_[26] = csr_addr_i == 12'h33d;
+  assign _0500_[27] = csr_addr_i == 12'h33e;
+  assign _0500_[28] = csr_addr_i == 12'h33f;
+  assign _0500_[3] = csr_addr_i == 12'h326;
+  assign _0500_[4] = csr_addr_i == 12'h327;
+  assign _0500_[5] = csr_addr_i == 12'h328;
+  assign _0500_[6] = csr_addr_i == 12'h329;
+  assign _0500_[7] = csr_addr_i == 12'h32a;
+  assign _0500_[8] = csr_addr_i == 12'h32b;
+  assign _0500_[9] = csr_addr_i == 12'h32c;
+  assign _0502_ = csr_addr_i == 12'h320;
+  assign _0503_ = csr_addr_i == 12'h7b3;
+  assign _0504_ = csr_addr_i == 12'h7b2;
+  assign _0505_ = csr_addr_i == 12'h7b1;
+  assign _0506_ = csr_addr_i == 12'h7b0;
+  assign _0507_ = csr_addr_i == 12'h3bf;
+  assign _0508_ = csr_addr_i == 12'h3be;
+  assign _0509_ = csr_addr_i == 12'h3bd;
+  assign _0510_ = csr_addr_i == 12'h3bc;
+  assign _0511_ = csr_addr_i == 12'h3bb;
+  assign _0512_ = csr_addr_i == 12'h3ba;
+  assign _0513_ = csr_addr_i == 12'h3b9;
+  assign _0514_ = csr_addr_i == 12'h3b8;
+  assign _0515_ = csr_addr_i == 12'h3b7;
+  assign _0516_ = csr_addr_i == 12'h3b6;
+  assign _0517_ = csr_addr_i == 12'h3b5;
+  assign _0518_ = csr_addr_i == 12'h3b4;
+  assign _0519_ = csr_addr_i == 12'h3b3;
+  assign _0520_ = csr_addr_i == 12'h3b2;
+  assign _0521_ = csr_addr_i == 12'h3b1;
+  assign _0522_ = csr_addr_i == 12'h3b0;
+  assign _0523_ = csr_addr_i == 12'h3a3;
+  assign _0524_ = csr_addr_i == 12'h3a2;
+  assign _0525_ = csr_addr_i == 12'h3a1;
+  assign _0526_ = csr_addr_i == 12'h3a0;
+  assign _0527_ = csr_addr_i == 12'h344;
+  assign _0528_ = csr_addr_i == 12'h343;
+  assign _0529_ = csr_addr_i == 12'h342;
+  assign _0530_ = csr_addr_i == 12'h341;
+  assign _0531_ = csr_addr_i == 12'h305;
+  assign _0532_ = csr_addr_i == 12'h340;
+  assign _0533_ = csr_addr_i == 12'h306;
+  assign _0534_ = csr_addr_i == 12'h304;
+  assign _0535_ = csr_addr_i == 12'h301;
+  assign _0537_ = | _0536_;
+  assign _0536_[0] = csr_addr_i == 12'h30a;
+  assign _0536_[1] = csr_addr_i == 12'h31a;
+  assign _0538_ = csr_addr_i == 12'h310;
+  assign _0539_ = csr_addr_i == 12'h300;
+  assign _0540_ = csr_addr_i == 12'hf15;
+  assign _0541_ = csr_addr_i == 12'hf14;
+  assign _0542_ = csr_addr_i == 12'hf13;
+  assign _0543_ = csr_addr_i == 12'hf12;
+  assign _0544_ = csr_addr_i == 12'hf11;
   assign mcounteren_d = mcounteren_we ? { csr_wdata_int[2], 1'h0, csr_wdata_int[0] } : mcounteren_q;
-  function [31:0] _3461_;
+  function [31:0] _2764_;
     input [31:0] a;
     input [127:0] b;
     input [3:0] s;
     casez (s) // synopsys parallel_case
       4'b???1:
-        _3461_ = b[31:0];
+        _2764_ = b[31:0];
       4'b??1?:
-        _3461_ = b[63:32];
+        _2764_ = b[63:32];
       4'b?1??:
-        _3461_ = b[95:64];
+        _2764_ = b[95:64];
       4'b1???:
-        _3461_ = b[127:96];
+        _2764_ = b[127:96];
       default:
-        _3461_ = a;
+        _2764_ = a;
     endcase
   endfunction
-  assign csr_wdata_int = _3461_(32'hxxxxxxxx, { csr_wdata_i, _0015_, _0017_, csr_wdata_i }, { _0737_, _0736_, _0735_, _0734_ });
-  assign _0734_ = ! csr_op_i;
-  assign _0735_ = csr_op_i == 2'h3;
-  assign _0736_ = csr_op_i == 2'h2;
-  assign _0737_ = csr_op_i == 2'h1;
+  assign csr_wdata_int = _2764_(32'hxxxxxxxx, { csr_wdata_i, _0015_, _0017_, csr_wdata_i }, { _0548_, _0547_, _0546_, _0545_ });
+  assign _0545_ = ! csr_op_i;
+  assign _0546_ = csr_op_i == 2'h3;
+  assign _0547_ = csr_op_i == 2'h2;
+  assign _0548_ = csr_op_i == 2'h1;
   assign mcountinhibit_d = mcountinhibit_we ? { csr_wdata_int[2], 1'h0, csr_wdata_int[0] } : mcountinhibit_q;
   assign cpuctrlsts_part_d[7] = csr_save_cause_i ? _0154_[1] : _0151_[7];
-  function [0:0] _3468_;
+  function [0:0] _2771_;
     input [0:0] a;
     input [1:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        _3468_ = b[0:0];
+        _2771_ = b[0:0];
       2'b1?:
-        _3468_ = b[1:1];
+        _2771_ = b[1:1];
       default:
-        _3468_ = a;
+        _2771_ = a;
     endcase
   endfunction
-  assign cpuctrlsts_part_d[6] = _3468_(_0151_[6], { _0154_[0], 1'h0 }, { csr_save_cause_i, csr_restore_mret_i });
-  assign _0738_ = nmi_mode_i ? 1'h1 : _0191_;
-  assign _0194_ = csr_restore_mret_i ? _0738_ : 1'hx;
-  assign _0739_ = nmi_mode_i ? mstack_cause_q : { _0113_, _0114_, csr_wdata_int[4:0] };
-  assign _0189_ = csr_restore_mret_i ? _0739_ : 7'hxx;
-  assign _0740_ = nmi_mode_i ? 1'h1 : _0201_;
-  assign _0204_ = csr_restore_mret_i ? _0740_ : 1'hx;
-  assign _0741_ = nmi_mode_i ? mstack_epc_q : { csr_wdata_int[31:1], 1'h0 };
-  assign _0199_ = csr_restore_mret_i ? _0741_ : 32'hxxxxxxxx;
-  assign _0742_ = _0014_ ? 1'h0 : _0212_[1];
-  assign _0213_ = csr_restore_mret_i ? _0742_ : 1'hx;
+  assign cpuctrlsts_part_d[6] = _2771_(_0151_[6], { _0154_[0], 1'h0 }, { csr_save_cause_i, csr_restore_mret_i });
+  assign _0549_ = nmi_mode_i ? 1'h1 : _0191_;
+  assign _0194_ = csr_restore_mret_i ? _0549_ : 1'hx;
+  assign _0550_ = nmi_mode_i ? mstack_cause_q : { _0113_, _0114_, csr_wdata_int[4:0] };
+  assign _0189_ = csr_restore_mret_i ? _0550_ : 7'hxx;
+  assign _0551_ = nmi_mode_i ? 1'h1 : _0201_;
+  assign _0204_ = csr_restore_mret_i ? _0551_ : 1'hx;
+  assign _0552_ = nmi_mode_i ? mstack_epc_q : { csr_wdata_int[31:1], 1'h0 };
+  assign _0199_ = csr_restore_mret_i ? _0552_ : 32'hxxxxxxxx;
+  assign _0553_ = _0014_ ? 1'h0 : _0212_[1];
+  assign _0213_ = csr_restore_mret_i ? _0553_ : 1'hx;
   assign mstatus_d_combi[1] = csr_restore_mret_i ? _0213_ : _0212_[1];
-  assign _0743_ = nmi_mode_i ? mstack_q : 3'h4;
-  assign _0215_ = csr_restore_mret_i ? _0743_ : 3'hx;
-  assign _0744_ = cpuctrlsts_part_q[6] ? 1'h1 : 1'h0;
-  assign _0745_ = _0013_ ? 1'hx : _0744_;
-  assign _0746_ = debug_mode_i ? 1'hx : _0745_;
-  assign _0747_ = debug_csr_save_i ? 1'hx : _0746_;
-  assign _0176_ = csr_save_cause_i ? _0747_ : 1'hx;
-  assign _0748_ = _0013_ ? _0157_ : 1'h1;
-  assign _0749_ = debug_mode_i ? 1'hx : _0748_;
-  assign _0750_ = debug_csr_save_i ? 1'hx : _0749_;
-  assign _0158_ = csr_save_cause_i ? _0750_ : 1'hx;
-  assign _0751_ = _0013_ ? _0151_[7:6] : { _0155_, 1'h1 };
-  assign _0752_ = debug_mode_i ? 2'hx : _0751_;
-  assign _0753_ = debug_csr_save_i ? 2'hx : _0752_;
-  assign _0152_ = csr_save_cause_i ? _0753_ : 2'hx;
-  assign _0754_ = _0013_ ? 1'h0 : _0176_;
-  assign _0755_ = debug_mode_i ? 1'hx : _0754_;
-  assign _0756_ = debug_csr_save_i ? 1'hx : _0755_;
-  assign _0177_ = csr_save_cause_i ? _0756_ : 1'hx;
-  assign _0757_ = debug_mode_i ? _0157_ : _0158_;
-  assign _0758_ = debug_csr_save_i ? 1'hx : _0757_;
-  assign _0159_ = csr_save_cause_i ? _0758_ : 1'hx;
-  assign _0759_ = debug_mode_i ? _0151_[7:6] : _0152_;
-  assign _0760_ = debug_csr_save_i ? 2'hx : _0759_;
-  assign _0153_ = csr_save_cause_i ? _0760_ : 2'hx;
-  assign _0761_ = debug_mode_i ? 1'h0 : 1'h1;
-  assign _0762_ = debug_csr_save_i ? 1'hx : _0761_;
-  assign _0209_ = csr_save_cause_i ? _0762_ : 1'hx;
-  assign _0763_ = debug_mode_i ? _0225_ : 1'h1;
-  assign _0764_ = debug_csr_save_i ? 1'hx : _0763_;
-  assign _0226_ = csr_save_cause_i ? _0764_ : 1'hx;
-  assign _0765_ = debug_mode_i ? csr_wdata_int : csr_mtval_i;
-  assign _0766_ = debug_csr_save_i ? 32'hxxxxxxxx : _0765_;
-  assign _0222_ = csr_save_cause_i ? _0766_ : 32'hxxxxxxxx;
-  assign _0767_ = debug_mode_i ? _0191_ : 1'h1;
-  assign _0768_ = debug_csr_save_i ? 1'hx : _0767_;
-  assign _0192_ = csr_save_cause_i ? _0768_ : 1'hx;
-  assign _0769_ = debug_mode_i ? { _0113_, _0114_, csr_wdata_int[4:0] } : csr_mcause_i;
-  assign _0770_ = debug_csr_save_i ? 7'hxx : _0769_;
-  assign _0187_ = csr_save_cause_i ? _0770_ : 7'hxx;
-  assign _0771_ = debug_mode_i ? _0201_ : 1'h1;
-  assign _0772_ = debug_csr_save_i ? 1'hx : _0771_;
-  assign _0202_ = csr_save_cause_i ? _0772_ : 1'hx;
-  assign _0773_ = debug_mode_i ? { csr_wdata_int[31:1], 1'h0 } : _0182_;
-  assign _0774_ = debug_csr_save_i ? 32'hxxxxxxxx : _0773_;
-  assign _0197_ = csr_save_cause_i ? _0774_ : 32'hxxxxxxxx;
-  assign _0775_ = debug_mode_i ? _0219_ : 1'h1;
-  assign _0776_ = debug_csr_save_i ? 1'hx : _0775_;
-  assign _0220_ = csr_save_cause_i ? _0776_ : 1'hx;
-  assign _0777_ = debug_mode_i ? _0212_[5:2] : { 1'h0, mstatus_q[5], priv_lvl_q };
-  assign _0778_ = debug_csr_save_i ? 4'hx : _0777_;
-  assign _0216_ = csr_save_cause_i ? _0778_ : 4'hx;
-  assign _0779_ = debug_mode_i ? 1'h0 : _0177_;
-  assign _0780_ = debug_csr_save_i ? 1'hx : _0779_;
-  assign _0178_ = csr_save_cause_i ? _0780_ : 1'hx;
-  assign _0781_ = debug_csr_save_i ? _0157_ : _0159_;
-  assign _0160_ = csr_save_cause_i ? _0781_ : 1'hx;
-  assign _0782_ = debug_csr_save_i ? _0151_[7:6] : _0153_;
-  assign _0154_ = csr_save_cause_i ? _0782_ : 2'hx;
-  assign _0783_ = debug_csr_save_i ? 1'h0 : _0209_;
-  assign _0210_ = csr_save_cause_i ? _0783_ : 1'hx;
-  assign _0784_ = debug_csr_save_i ? 1'h1 : _0174_;
-  assign _0175_ = csr_save_cause_i ? _0784_ : 1'hx;
-  assign _0785_ = debug_csr_save_i ? _0182_ : { csr_wdata_int[31:1], 1'h0 };
-  assign _0172_ = csr_save_cause_i ? _0785_ : 32'hxxxxxxxx;
-  assign _0786_ = debug_csr_save_i ? 1'h1 : _0170_;
-  assign _0171_ = csr_save_cause_i ? _0786_ : 1'hx;
-  assign _0787_ = debug_csr_save_i ? debug_cause_i : _0165_[8:6];
-  assign _0168_ = csr_save_cause_i ? _0787_ : 3'hx;
-  assign _0788_ = debug_csr_save_i ? priv_lvl_q : _0165_[1:0];
-  assign _0167_ = csr_save_cause_i ? _0788_ : 2'hx;
-  assign _0789_ = debug_csr_save_i ? _0225_ : _0226_;
-  assign _0227_ = csr_save_cause_i ? _0789_ : 1'hx;
-  assign _0790_ = debug_csr_save_i ? csr_wdata_int : _0222_;
-  assign _0223_ = csr_save_cause_i ? _0790_ : 32'hxxxxxxxx;
-  assign _0791_ = debug_csr_save_i ? _0191_ : _0192_;
-  assign _0193_ = csr_save_cause_i ? _0791_ : 1'hx;
-  assign _0792_ = debug_csr_save_i ? { _0113_, _0114_, csr_wdata_int[4:0] } : _0187_;
-  assign _0188_ = csr_save_cause_i ? _0792_ : 7'hxx;
-  assign _0793_ = debug_csr_save_i ? _0201_ : _0202_;
-  assign _0203_ = csr_save_cause_i ? _0793_ : 1'hx;
-  assign _0794_ = debug_csr_save_i ? { csr_wdata_int[31:1], 1'h0 } : _0197_;
-  assign _0198_ = csr_save_cause_i ? _0794_ : 32'hxxxxxxxx;
-  assign _0795_ = debug_csr_save_i ? _0219_ : _0220_;
-  assign _0221_ = csr_save_cause_i ? _0795_ : 1'hx;
-  assign _0796_ = debug_csr_save_i ? _0212_[5:2] : _0216_;
-  assign _0217_ = csr_save_cause_i ? _0796_ : 4'hx;
-  assign _0797_ = debug_csr_save_i ? 1'h0 : _0178_;
-  assign _0179_ = csr_save_cause_i ? _0797_ : 1'hx;
-  function [31:0] _3569_;
+  assign _0554_ = nmi_mode_i ? mstack_q : 3'h4;
+  assign _0215_ = csr_restore_mret_i ? _0554_ : 3'hx;
+  assign _0555_ = cpuctrlsts_part_q[6] ? 1'h1 : 1'h0;
+  assign _0556_ = _0013_ ? 1'hx : _0555_;
+  assign _0557_ = debug_mode_i ? 1'hx : _0556_;
+  assign _0558_ = debug_csr_save_i ? 1'hx : _0557_;
+  assign _0176_ = csr_save_cause_i ? _0558_ : 1'hx;
+  assign _0559_ = _0013_ ? _0157_ : 1'h1;
+  assign _0560_ = debug_mode_i ? 1'hx : _0559_;
+  assign _0561_ = debug_csr_save_i ? 1'hx : _0560_;
+  assign _0158_ = csr_save_cause_i ? _0561_ : 1'hx;
+  assign _0562_ = _0013_ ? _0151_[7:6] : { _0155_, 1'h1 };
+  assign _0563_ = debug_mode_i ? 2'hx : _0562_;
+  assign _0564_ = debug_csr_save_i ? 2'hx : _0563_;
+  assign _0152_ = csr_save_cause_i ? _0564_ : 2'hx;
+  assign _0565_ = _0013_ ? 1'h0 : _0176_;
+  assign _0566_ = debug_mode_i ? 1'hx : _0565_;
+  assign _0567_ = debug_csr_save_i ? 1'hx : _0566_;
+  assign _0177_ = csr_save_cause_i ? _0567_ : 1'hx;
+  assign _0568_ = debug_mode_i ? _0157_ : _0158_;
+  assign _0569_ = debug_csr_save_i ? 1'hx : _0568_;
+  assign _0159_ = csr_save_cause_i ? _0569_ : 1'hx;
+  assign _0570_ = debug_mode_i ? _0151_[7:6] : _0152_;
+  assign _0571_ = debug_csr_save_i ? 2'hx : _0570_;
+  assign _0153_ = csr_save_cause_i ? _0571_ : 2'hx;
+  assign _0572_ = debug_mode_i ? 1'h0 : 1'h1;
+  assign _0573_ = debug_csr_save_i ? 1'hx : _0572_;
+  assign _0209_ = csr_save_cause_i ? _0573_ : 1'hx;
+  assign _0574_ = debug_mode_i ? _0225_ : 1'h1;
+  assign _0575_ = debug_csr_save_i ? 1'hx : _0574_;
+  assign _0226_ = csr_save_cause_i ? _0575_ : 1'hx;
+  assign _0576_ = debug_mode_i ? csr_wdata_int : csr_mtval_i;
+  assign _0577_ = debug_csr_save_i ? 32'hxxxxxxxx : _0576_;
+  assign _0222_ = csr_save_cause_i ? _0577_ : 32'hxxxxxxxx;
+  assign _0578_ = debug_mode_i ? _0191_ : 1'h1;
+  assign _0579_ = debug_csr_save_i ? 1'hx : _0578_;
+  assign _0192_ = csr_save_cause_i ? _0579_ : 1'hx;
+  assign _0580_ = debug_mode_i ? { _0113_, _0114_, csr_wdata_int[4:0] } : csr_mcause_i;
+  assign _0581_ = debug_csr_save_i ? 7'hxx : _0580_;
+  assign _0187_ = csr_save_cause_i ? _0581_ : 7'hxx;
+  assign _0582_ = debug_mode_i ? _0201_ : 1'h1;
+  assign _0583_ = debug_csr_save_i ? 1'hx : _0582_;
+  assign _0202_ = csr_save_cause_i ? _0583_ : 1'hx;
+  assign _0584_ = debug_mode_i ? { csr_wdata_int[31:1], 1'h0 } : _0182_;
+  assign _0585_ = debug_csr_save_i ? 32'hxxxxxxxx : _0584_;
+  assign _0197_ = csr_save_cause_i ? _0585_ : 32'hxxxxxxxx;
+  assign _0586_ = debug_mode_i ? _0219_ : 1'h1;
+  assign _0587_ = debug_csr_save_i ? 1'hx : _0586_;
+  assign _0220_ = csr_save_cause_i ? _0587_ : 1'hx;
+  assign _0588_ = debug_mode_i ? _0212_[5:2] : { 1'h0, mstatus_q[5], priv_lvl_q };
+  assign _0589_ = debug_csr_save_i ? 4'hx : _0588_;
+  assign _0216_ = csr_save_cause_i ? _0589_ : 4'hx;
+  assign _0590_ = debug_mode_i ? 1'h0 : _0177_;
+  assign _0591_ = debug_csr_save_i ? 1'hx : _0590_;
+  assign _0178_ = csr_save_cause_i ? _0591_ : 1'hx;
+  assign _0592_ = debug_csr_save_i ? _0157_ : _0159_;
+  assign _0160_ = csr_save_cause_i ? _0592_ : 1'hx;
+  assign _0593_ = debug_csr_save_i ? _0151_[7:6] : _0153_;
+  assign _0154_ = csr_save_cause_i ? _0593_ : 2'hx;
+  assign _0594_ = debug_csr_save_i ? 1'h0 : _0209_;
+  assign _0210_ = csr_save_cause_i ? _0594_ : 1'hx;
+  assign _0595_ = debug_csr_save_i ? 1'h1 : _0174_;
+  assign _0175_ = csr_save_cause_i ? _0595_ : 1'hx;
+  assign _0596_ = debug_csr_save_i ? _0182_ : { csr_wdata_int[31:1], 1'h0 };
+  assign _0172_ = csr_save_cause_i ? _0596_ : 32'hxxxxxxxx;
+  assign _0597_ = debug_csr_save_i ? 1'h1 : _0170_;
+  assign _0171_ = csr_save_cause_i ? _0597_ : 1'hx;
+  assign _0598_ = debug_csr_save_i ? debug_cause_i : _0165_[8:6];
+  assign _0168_ = csr_save_cause_i ? _0598_ : 3'hx;
+  assign _0599_ = debug_csr_save_i ? priv_lvl_q : _0165_[1:0];
+  assign _0167_ = csr_save_cause_i ? _0599_ : 2'hx;
+  assign _0600_ = debug_csr_save_i ? _0225_ : _0226_;
+  assign _0227_ = csr_save_cause_i ? _0600_ : 1'hx;
+  assign _0601_ = debug_csr_save_i ? csr_wdata_int : _0222_;
+  assign _0223_ = csr_save_cause_i ? _0601_ : 32'hxxxxxxxx;
+  assign _0602_ = debug_csr_save_i ? _0191_ : _0192_;
+  assign _0193_ = csr_save_cause_i ? _0602_ : 1'hx;
+  assign _0603_ = debug_csr_save_i ? { _0113_, _0114_, csr_wdata_int[4:0] } : _0187_;
+  assign _0188_ = csr_save_cause_i ? _0603_ : 7'hxx;
+  assign _0604_ = debug_csr_save_i ? _0201_ : _0202_;
+  assign _0203_ = csr_save_cause_i ? _0604_ : 1'hx;
+  assign _0605_ = debug_csr_save_i ? { csr_wdata_int[31:1], 1'h0 } : _0197_;
+  assign _0198_ = csr_save_cause_i ? _0605_ : 32'hxxxxxxxx;
+  assign _0606_ = debug_csr_save_i ? _0219_ : _0220_;
+  assign _0221_ = csr_save_cause_i ? _0606_ : 1'hx;
+  assign _0607_ = debug_csr_save_i ? _0212_[5:2] : _0216_;
+  assign _0217_ = csr_save_cause_i ? _0607_ : 4'hx;
+  assign _0608_ = debug_csr_save_i ? 1'h0 : _0178_;
+  assign _0179_ = csr_save_cause_i ? _0608_ : 1'hx;
+  function [31:0] _2872_;
     input [31:0] a;
     input [63:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        _3569_ = b[31:0];
+        _2872_ = b[31:0];
       2'b1?:
-        _3569_ = b[63:32];
+        _2872_ = b[63:32];
       default:
-        _3569_ = a;
+        _2872_ = a;
     endcase
   endfunction
-  assign _0798_ = _3569_(pc_id_i, { pc_if_i, pc_wb_i }, { csr_save_if_i, csr_save_wb_i });
-  assign _0182_ = csr_save_cause_i ? _0798_ : 32'hxxxxxxxx;
-  function [0:0] _3571_;
+  assign _0609_ = _2872_(pc_id_i, { pc_if_i, pc_wb_i }, { csr_save_if_i, csr_save_wb_i });
+  assign _0182_ = csr_save_cause_i ? _0609_ : 32'hxxxxxxxx;
+  function [0:0] _2874_;
     input [0:0] a;
     input [1:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        _3571_ = b[0:0];
+        _2874_ = b[0:0];
       2'b1?:
-        _3571_ = b[1:1];
+        _2874_ = b[1:1];
       default:
-        _3571_ = a;
+        _2874_ = a;
     endcase
   endfunction
-  assign cpuctrlsts_part_we = _3571_(_0157_, { _0160_, 1'h1 }, { csr_save_cause_i, csr_restore_mret_i });
-  function [3:0] _3572_;
+  assign cpuctrlsts_part_we = _2874_(_0157_, { _0160_, 1'h1 }, { csr_save_cause_i, csr_restore_mret_i });
+  function [3:0] _2875_;
     input [3:0] a;
     input [7:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        _3572_ = b[3:0];
+        _2875_ = b[3:0];
       2'b1?:
-        _3572_ = b[7:4];
+        _2875_ = b[7:4];
       default:
-        _3572_ = a;
+        _2875_ = a;
     endcase
   endfunction
-  assign { mstatus_d[5], mstatus_d_combi[4:2] } = _3572_(_0212_[5:2], { _0217_, mstatus_q[4], _0215_ }, { csr_save_cause_i, csr_restore_mret_i });
+  assign { mstatus_d[5], mstatus_d_combi[4:2] } = _2875_(_0212_[5:2], { _0217_, mstatus_q[4], _0215_ }, { csr_save_cause_i, csr_restore_mret_i });
   assign mstack_en = csr_save_cause_i ? _0210_ : 1'h0;
   assign depc_en = csr_save_cause_i ? _0175_ : _0174_;
   assign depc_d = csr_save_cause_i ? _0172_ : { csr_wdata_int[31:1], 1'h0 };
@@ -10075,225 +8964,225 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   assign dcsr_d[1:0] = csr_save_cause_i ? _0167_ : _0165_[1:0];
   assign mtval_en = csr_save_cause_i ? _0227_ : _0225_;
   assign mtval_d = csr_save_cause_i ? _0223_ : csr_wdata_int;
-  function [0:0] _3581_;
+  function [0:0] _2884_;
     input [0:0] a;
     input [1:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        _3581_ = b[0:0];
+        _2884_ = b[0:0];
       2'b1?:
-        _3581_ = b[1:1];
+        _2884_ = b[1:1];
       default:
-        _3581_ = a;
+        _2884_ = a;
     endcase
   endfunction
-  assign mcause_en = _3581_(_0191_, { _0193_, _0194_ }, { csr_save_cause_i, csr_restore_mret_i });
-  function [6:0] _3582_;
+  assign mcause_en = _2884_(_0191_, { _0193_, _0194_ }, { csr_save_cause_i, csr_restore_mret_i });
+  function [6:0] _2885_;
     input [6:0] a;
     input [13:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        _3582_ = b[6:0];
+        _2885_ = b[6:0];
       2'b1?:
-        _3582_ = b[13:7];
+        _2885_ = b[13:7];
       default:
-        _3582_ = a;
+        _2885_ = a;
     endcase
   endfunction
-  assign mcause_d = _3582_({ _0113_, _0114_, csr_wdata_int[4:0] }, { _0188_, _0189_ }, { csr_save_cause_i, csr_restore_mret_i });
-  function [0:0] _3583_;
+  assign mcause_d = _2885_({ _0113_, _0114_, csr_wdata_int[4:0] }, { _0188_, _0189_ }, { csr_save_cause_i, csr_restore_mret_i });
+  function [0:0] _2886_;
     input [0:0] a;
     input [1:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        _3583_ = b[0:0];
+        _2886_ = b[0:0];
       2'b1?:
-        _3583_ = b[1:1];
+        _2886_ = b[1:1];
       default:
-        _3583_ = a;
+        _2886_ = a;
     endcase
   endfunction
-  assign mepc_en = _3583_(_0201_, { _0203_, _0204_ }, { csr_save_cause_i, csr_restore_mret_i });
-  function [31:0] _3584_;
+  assign mepc_en = _2886_(_0201_, { _0203_, _0204_ }, { csr_save_cause_i, csr_restore_mret_i });
+  function [31:0] _2887_;
     input [31:0] a;
     input [63:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        _3584_ = b[31:0];
+        _2887_ = b[31:0];
       2'b1?:
-        _3584_ = b[63:32];
+        _2887_ = b[63:32];
       default:
-        _3584_ = a;
+        _2887_ = a;
     endcase
   endfunction
-  assign mepc_d = _3584_({ csr_wdata_int[31:1], 1'h0 }, { _0198_, _0199_ }, { csr_save_cause_i, csr_restore_mret_i });
-  function [0:0] _3585_;
+  assign mepc_d = _2887_({ csr_wdata_int[31:1], 1'h0 }, { _0198_, _0199_ }, { csr_save_cause_i, csr_restore_mret_i });
+  function [0:0] _2888_;
     input [0:0] a;
     input [1:0] b;
     input [1:0] s;
     casez (s) // synopsys parallel_case
       2'b?1:
-        _3585_ = b[0:0];
+        _2888_ = b[0:0];
       2'b1?:
-        _3585_ = b[1:1];
+        _2888_ = b[1:1];
       default:
-        _3585_ = a;
+        _2888_ = a;
     endcase
   endfunction
-  assign mstatus_en = _3585_(_0219_, { _0221_, 1'h1 }, { csr_save_cause_i, csr_restore_mret_i });
-  assign _0799_ = cpuctrlsts_part_q[6] ? 1'h1 : _0151_[7];
-  assign _0800_ = _0013_ ? 1'hx : _0799_;
-  assign _0801_ = debug_mode_i ? 1'hx : _0800_;
-  assign _0802_ = debug_csr_save_i ? 1'hx : _0801_;
-  assign _0155_ = csr_save_cause_i ? _0802_ : 1'hx;
-  function [1:0] _3591_;
+  assign mstatus_en = _2888_(_0219_, { _0221_, 1'h1 }, { csr_save_cause_i, csr_restore_mret_i });
+  assign _0610_ = cpuctrlsts_part_q[6] ? 1'h1 : _0151_[7];
+  assign _0611_ = _0013_ ? 1'hx : _0610_;
+  assign _0612_ = debug_mode_i ? 1'hx : _0611_;
+  assign _0613_ = debug_csr_save_i ? 1'hx : _0612_;
+  assign _0155_ = csr_save_cause_i ? _0613_ : 1'hx;
+  function [1:0] _2894_;
     input [1:0] a;
     input [5:0] b;
     input [2:0] s;
     casez (s) // synopsys parallel_case
       3'b??1:
-        _3591_ = b[1:0];
+        _2894_ = b[1:0];
       3'b?1?:
-        _3591_ = b[3:2];
+        _2894_ = b[3:2];
       3'b1??:
-        _3591_ = b[5:4];
+        _2894_ = b[5:4];
       default:
-        _3591_ = a;
+        _2894_ = a;
     endcase
   endfunction
-  assign priv_lvl_d = _3591_(priv_lvl_q, { 2'h3, dcsr_q[1:0], mstatus_q[3:2] }, { csr_save_cause_i, csr_restore_dret_i, csr_restore_mret_i });
+  assign priv_lvl_d = _2894_(priv_lvl_q, { 2'h3, dcsr_q[1:0], mstatus_q[3:2] }, { csr_save_cause_i, csr_restore_dret_i, csr_restore_mret_i });
   assign double_fault_seen_o = csr_save_cause_i ? _0179_ : 1'h0;
-  assign _0803_ = _0006_ ? 2'h0 : csr_wdata_int[1:0];
-  assign _0804_ = _0805_ ? _0803_ : 2'hx;
-  assign _0805_ = csr_addr_i == 12'h7b0;
-  assign _0166_ = csr_we_int ? _0804_ : 2'hx;
-  assign _0806_ = _0002_ ? 2'h0 : csr_wdata_int[12:11];
-  assign _0807_ = _0808_ ? _0806_ : 2'hx;
-  assign _0808_ = csr_addr_i == 12'h300;
-  assign _0214_ = csr_we_int ? _0807_ : 2'hx;
-  assign _0809_ = _0810_ ? 1'h1 : 1'h0;
-  assign _0810_ = csr_addr_i == 12'h7c0;
-  assign _0156_ = csr_we_int ? _0809_ : 1'hx;
-  assign _0811_ = _0812_ ? { csr_wdata_int[7:6], 6'h00 } : cpuctrlsts_part_q;
-  assign _0812_ = csr_addr_i == 12'h7c0;
-  assign _0150_ = csr_we_int ? _0811_ : 8'hxx;
-  assign _0813_ = _0815_ ? _0009_ : 32'd0;
-  assign _0815_ = | _0814_;
-  assign _0814_[0] = csr_addr_i == 12'hb80;
-  assign _0814_[1] = csr_addr_i == 12'hb82;
-  assign _0814_[10] = csr_addr_i == 12'hb8b;
-  assign _0814_[11] = csr_addr_i == 12'hb8c;
-  assign _0814_[12] = csr_addr_i == 12'hb8d;
-  assign _0814_[13] = csr_addr_i == 12'hb8e;
-  assign _0814_[14] = csr_addr_i == 12'hb8f;
-  assign _0814_[15] = csr_addr_i == 12'hb90;
-  assign _0814_[16] = csr_addr_i == 12'hb91;
-  assign _0814_[17] = csr_addr_i == 12'hb92;
-  assign _0814_[18] = csr_addr_i == 12'hb93;
-  assign _0814_[19] = csr_addr_i == 12'hb94;
-  assign _0814_[2] = csr_addr_i == 12'hb83;
-  assign _0814_[20] = csr_addr_i == 12'hb95;
-  assign _0814_[21] = csr_addr_i == 12'hb96;
-  assign _0814_[22] = csr_addr_i == 12'hb97;
-  assign _0814_[23] = csr_addr_i == 12'hb98;
-  assign _0814_[24] = csr_addr_i == 12'hb99;
-  assign _0814_[25] = csr_addr_i == 12'hb9a;
-  assign _0814_[26] = csr_addr_i == 12'hb9b;
-  assign _0814_[27] = csr_addr_i == 12'hb9c;
-  assign _0814_[28] = csr_addr_i == 12'hb9d;
-  assign _0814_[29] = csr_addr_i == 12'hb9e;
-  assign _0814_[3] = csr_addr_i == 12'hb84;
-  assign _0814_[30] = csr_addr_i == 12'hb9f;
-  assign _0814_[4] = csr_addr_i == 12'hb85;
-  assign _0814_[5] = csr_addr_i == 12'hb86;
-  assign _0814_[6] = csr_addr_i == 12'hb87;
-  assign _0814_[7] = csr_addr_i == 12'hb88;
-  assign _0814_[8] = csr_addr_i == 12'hb89;
-  assign _0814_[9] = csr_addr_i == 12'hb8a;
-  assign _0206_ = csr_we_int ? _0813_ : 32'hxxxxxxxx;
-  assign _0816_ = _0818_ ? _0008_ : 32'd0;
-  assign _0818_ = | _0817_;
-  assign _0817_[0] = csr_addr_i == 12'hb00;
-  assign _0817_[1] = csr_addr_i == 12'hb02;
-  assign _0817_[10] = csr_addr_i == 12'hb0b;
-  assign _0817_[11] = csr_addr_i == 12'hb0c;
-  assign _0817_[12] = csr_addr_i == 12'hb0d;
-  assign _0817_[13] = csr_addr_i == 12'hb0e;
-  assign _0817_[14] = csr_addr_i == 12'hb0f;
-  assign _0817_[15] = csr_addr_i == 12'hb10;
-  assign _0817_[16] = csr_addr_i == 12'hb11;
-  assign _0817_[17] = csr_addr_i == 12'hb12;
-  assign _0817_[18] = csr_addr_i == 12'hb13;
-  assign _0817_[19] = csr_addr_i == 12'hb14;
-  assign _0817_[2] = csr_addr_i == 12'hb03;
-  assign _0817_[20] = csr_addr_i == 12'hb15;
-  assign _0817_[21] = csr_addr_i == 12'hb16;
-  assign _0817_[22] = csr_addr_i == 12'hb17;
-  assign _0817_[23] = csr_addr_i == 12'hb18;
-  assign _0817_[24] = csr_addr_i == 12'hb19;
-  assign _0817_[25] = csr_addr_i == 12'hb1a;
-  assign _0817_[26] = csr_addr_i == 12'hb1b;
-  assign _0817_[27] = csr_addr_i == 12'hb1c;
-  assign _0817_[28] = csr_addr_i == 12'hb1d;
-  assign _0817_[29] = csr_addr_i == 12'hb1e;
-  assign _0817_[3] = csr_addr_i == 12'hb04;
-  assign _0817_[30] = csr_addr_i == 12'hb1f;
-  assign _0817_[4] = csr_addr_i == 12'hb05;
-  assign _0817_[5] = csr_addr_i == 12'hb06;
-  assign _0817_[6] = csr_addr_i == 12'hb07;
-  assign _0817_[7] = csr_addr_i == 12'hb08;
-  assign _0817_[8] = csr_addr_i == 12'hb09;
-  assign _0817_[9] = csr_addr_i == 12'hb0a;
-  assign _0205_ = csr_we_int ? _0816_ : 32'hxxxxxxxx;
-  assign _0819_ = _0820_ ? _0007_ : 1'h0;
-  assign _0820_ = csr_addr_i == 12'h306;
-  assign _0195_ = csr_we_int ? _0819_ : 1'hx;
-  assign _0821_ = _0822_ ? 1'h1 : 1'h0;
-  assign _0822_ = csr_addr_i == 12'h320;
-  assign _0196_ = csr_we_int ? _0821_ : 1'hx;
-  assign _0823_ = _0824_ ? 1'h1 : 1'h0;
-  assign _0824_ = csr_addr_i == 12'h7b3;
-  assign _0181_ = csr_we_int ? _0823_ : 1'hx;
-  assign _0825_ = _0826_ ? 1'h1 : 1'h0;
-  assign _0826_ = csr_addr_i == 12'h7b2;
-  assign _0180_ = csr_we_int ? _0825_ : 1'hx;
-  assign _0827_ = _0828_ ? 1'h1 : 1'h0;
-  assign _0828_ = csr_addr_i == 12'h7b1;
-  assign _0173_ = csr_we_int ? _0827_ : 1'hx;
-  assign _0829_ = _0830_ ? 1'h1 : 1'h0;
-  assign _0830_ = csr_addr_i == 12'h7b0;
-  assign _0169_ = csr_we_int ? _0829_ : 1'hx;
-  assign _0831_ = _0832_ ? { 16'h4000, csr_wdata_int[15], 1'h0, csr_wdata_int[13:12], 3'h0, dcsr_q[8:6], 3'h0, csr_wdata_int[2], _0166_ } : dcsr_q;
-  assign _0832_ = csr_addr_i == 12'h7b0;
-  assign _0164_ = csr_we_int ? _0831_ : 32'hxxxxxxxx;
-  assign _0833_ = _0834_ ? 1'h1 : csr_mtvec_init_i;
-  assign _0834_ = csr_addr_i == 12'h305;
-  assign _0228_ = csr_we_int ? _0833_ : 1'hx;
-  assign _0835_ = _0836_ ? 1'h1 : 1'h0;
-  assign _0836_ = csr_addr_i == 12'h343;
-  assign _0224_ = csr_we_int ? _0835_ : 1'hx;
-  assign _0837_ = _0838_ ? 1'h1 : 1'h0;
-  assign _0838_ = csr_addr_i == 12'h342;
-  assign _0190_ = csr_we_int ? _0837_ : 1'hx;
-  assign _0839_ = _0840_ ? 1'h1 : 1'h0;
-  assign _0840_ = csr_addr_i == 12'h341;
-  assign _0200_ = csr_we_int ? _0839_ : 1'hx;
-  assign _0841_ = _0842_ ? 1'h1 : 1'h0;
-  assign _0842_ = csr_addr_i == 12'h340;
-  assign _0208_ = csr_we_int ? _0841_ : 1'hx;
-  assign _0843_ = _0844_ ? 1'h1 : 1'h0;
-  assign _0844_ = csr_addr_i == 12'h304;
-  assign _0207_ = csr_we_int ? _0843_ : 1'hx;
-  assign _0845_ = _0846_ ? 1'h1 : 1'h0;
-  assign _0846_ = csr_addr_i == 12'h300;
-  assign _0218_ = csr_we_int ? _0845_ : 1'hx;
-  assign _0847_ = _0848_ ? { csr_wdata_int[3], csr_wdata_int[7], _0214_, csr_wdata_int[17], csr_wdata_int[21] } : mstatus_q;
-  assign _0848_ = csr_addr_i == 12'h300;
-  assign _0211_ = csr_we_int ? _0847_ : 6'hxx;
+  assign _0614_ = _0006_ ? 2'h0 : csr_wdata_int[1:0];
+  assign _0615_ = _0616_ ? _0614_ : 2'hx;
+  assign _0616_ = csr_addr_i == 12'h7b0;
+  assign _0166_ = csr_we_int ? _0615_ : 2'hx;
+  assign _0617_ = _0002_ ? 2'h0 : csr_wdata_int[12:11];
+  assign _0618_ = _0619_ ? _0617_ : 2'hx;
+  assign _0619_ = csr_addr_i == 12'h300;
+  assign _0214_ = csr_we_int ? _0618_ : 2'hx;
+  assign _0620_ = _0621_ ? 1'h1 : 1'h0;
+  assign _0621_ = csr_addr_i == 12'h7c0;
+  assign _0156_ = csr_we_int ? _0620_ : 1'hx;
+  assign _0622_ = _0623_ ? { csr_wdata_int[7:6], 6'h00 } : cpuctrlsts_part_q;
+  assign _0623_ = csr_addr_i == 12'h7c0;
+  assign _0150_ = csr_we_int ? _0622_ : 8'hxx;
+  assign _0624_ = _0626_ ? _0009_ : 32'd0;
+  assign _0626_ = | _0625_;
+  assign _0625_[0] = csr_addr_i == 12'hb80;
+  assign _0625_[1] = csr_addr_i == 12'hb82;
+  assign _0625_[10] = csr_addr_i == 12'hb8b;
+  assign _0625_[11] = csr_addr_i == 12'hb8c;
+  assign _0625_[12] = csr_addr_i == 12'hb8d;
+  assign _0625_[13] = csr_addr_i == 12'hb8e;
+  assign _0625_[14] = csr_addr_i == 12'hb8f;
+  assign _0625_[15] = csr_addr_i == 12'hb90;
+  assign _0625_[16] = csr_addr_i == 12'hb91;
+  assign _0625_[17] = csr_addr_i == 12'hb92;
+  assign _0625_[18] = csr_addr_i == 12'hb93;
+  assign _0625_[19] = csr_addr_i == 12'hb94;
+  assign _0625_[2] = csr_addr_i == 12'hb83;
+  assign _0625_[20] = csr_addr_i == 12'hb95;
+  assign _0625_[21] = csr_addr_i == 12'hb96;
+  assign _0625_[22] = csr_addr_i == 12'hb97;
+  assign _0625_[23] = csr_addr_i == 12'hb98;
+  assign _0625_[24] = csr_addr_i == 12'hb99;
+  assign _0625_[25] = csr_addr_i == 12'hb9a;
+  assign _0625_[26] = csr_addr_i == 12'hb9b;
+  assign _0625_[27] = csr_addr_i == 12'hb9c;
+  assign _0625_[28] = csr_addr_i == 12'hb9d;
+  assign _0625_[29] = csr_addr_i == 12'hb9e;
+  assign _0625_[3] = csr_addr_i == 12'hb84;
+  assign _0625_[30] = csr_addr_i == 12'hb9f;
+  assign _0625_[4] = csr_addr_i == 12'hb85;
+  assign _0625_[5] = csr_addr_i == 12'hb86;
+  assign _0625_[6] = csr_addr_i == 12'hb87;
+  assign _0625_[7] = csr_addr_i == 12'hb88;
+  assign _0625_[8] = csr_addr_i == 12'hb89;
+  assign _0625_[9] = csr_addr_i == 12'hb8a;
+  assign _0206_ = csr_we_int ? _0624_ : 32'hxxxxxxxx;
+  assign _0627_ = _0629_ ? _0008_ : 32'd0;
+  assign _0629_ = | _0628_;
+  assign _0628_[0] = csr_addr_i == 12'hb00;
+  assign _0628_[1] = csr_addr_i == 12'hb02;
+  assign _0628_[10] = csr_addr_i == 12'hb0b;
+  assign _0628_[11] = csr_addr_i == 12'hb0c;
+  assign _0628_[12] = csr_addr_i == 12'hb0d;
+  assign _0628_[13] = csr_addr_i == 12'hb0e;
+  assign _0628_[14] = csr_addr_i == 12'hb0f;
+  assign _0628_[15] = csr_addr_i == 12'hb10;
+  assign _0628_[16] = csr_addr_i == 12'hb11;
+  assign _0628_[17] = csr_addr_i == 12'hb12;
+  assign _0628_[18] = csr_addr_i == 12'hb13;
+  assign _0628_[19] = csr_addr_i == 12'hb14;
+  assign _0628_[2] = csr_addr_i == 12'hb03;
+  assign _0628_[20] = csr_addr_i == 12'hb15;
+  assign _0628_[21] = csr_addr_i == 12'hb16;
+  assign _0628_[22] = csr_addr_i == 12'hb17;
+  assign _0628_[23] = csr_addr_i == 12'hb18;
+  assign _0628_[24] = csr_addr_i == 12'hb19;
+  assign _0628_[25] = csr_addr_i == 12'hb1a;
+  assign _0628_[26] = csr_addr_i == 12'hb1b;
+  assign _0628_[27] = csr_addr_i == 12'hb1c;
+  assign _0628_[28] = csr_addr_i == 12'hb1d;
+  assign _0628_[29] = csr_addr_i == 12'hb1e;
+  assign _0628_[3] = csr_addr_i == 12'hb04;
+  assign _0628_[30] = csr_addr_i == 12'hb1f;
+  assign _0628_[4] = csr_addr_i == 12'hb05;
+  assign _0628_[5] = csr_addr_i == 12'hb06;
+  assign _0628_[6] = csr_addr_i == 12'hb07;
+  assign _0628_[7] = csr_addr_i == 12'hb08;
+  assign _0628_[8] = csr_addr_i == 12'hb09;
+  assign _0628_[9] = csr_addr_i == 12'hb0a;
+  assign _0205_ = csr_we_int ? _0627_ : 32'hxxxxxxxx;
+  assign _0630_ = _0631_ ? _0007_ : 1'h0;
+  assign _0631_ = csr_addr_i == 12'h306;
+  assign _0195_ = csr_we_int ? _0630_ : 1'hx;
+  assign _0632_ = _0633_ ? 1'h1 : 1'h0;
+  assign _0633_ = csr_addr_i == 12'h320;
+  assign _0196_ = csr_we_int ? _0632_ : 1'hx;
+  assign _0634_ = _0635_ ? 1'h1 : 1'h0;
+  assign _0635_ = csr_addr_i == 12'h7b3;
+  assign _0181_ = csr_we_int ? _0634_ : 1'hx;
+  assign _0636_ = _0637_ ? 1'h1 : 1'h0;
+  assign _0637_ = csr_addr_i == 12'h7b2;
+  assign _0180_ = csr_we_int ? _0636_ : 1'hx;
+  assign _0638_ = _0639_ ? 1'h1 : 1'h0;
+  assign _0639_ = csr_addr_i == 12'h7b1;
+  assign _0173_ = csr_we_int ? _0638_ : 1'hx;
+  assign _0640_ = _0641_ ? 1'h1 : 1'h0;
+  assign _0641_ = csr_addr_i == 12'h7b0;
+  assign _0169_ = csr_we_int ? _0640_ : 1'hx;
+  assign _0642_ = _0643_ ? { 16'h4000, csr_wdata_int[15], 1'h0, csr_wdata_int[13:12], 3'h0, dcsr_q[8:6], 3'h0, csr_wdata_int[2], _0166_ } : dcsr_q;
+  assign _0643_ = csr_addr_i == 12'h7b0;
+  assign _0164_ = csr_we_int ? _0642_ : 32'hxxxxxxxx;
+  assign _0644_ = _0645_ ? 1'h1 : csr_mtvec_init_i;
+  assign _0645_ = csr_addr_i == 12'h305;
+  assign _0228_ = csr_we_int ? _0644_ : 1'hx;
+  assign _0646_ = _0647_ ? 1'h1 : 1'h0;
+  assign _0647_ = csr_addr_i == 12'h343;
+  assign _0224_ = csr_we_int ? _0646_ : 1'hx;
+  assign _0648_ = _0649_ ? 1'h1 : 1'h0;
+  assign _0649_ = csr_addr_i == 12'h342;
+  assign _0190_ = csr_we_int ? _0648_ : 1'hx;
+  assign _0650_ = _0651_ ? 1'h1 : 1'h0;
+  assign _0651_ = csr_addr_i == 12'h341;
+  assign _0200_ = csr_we_int ? _0650_ : 1'hx;
+  assign _0652_ = _0653_ ? 1'h1 : 1'h0;
+  assign _0653_ = csr_addr_i == 12'h340;
+  assign _0208_ = csr_we_int ? _0652_ : 1'hx;
+  assign _0654_ = _0655_ ? 1'h1 : 1'h0;
+  assign _0655_ = csr_addr_i == 12'h304;
+  assign _0207_ = csr_we_int ? _0654_ : 1'hx;
+  assign _0656_ = _0657_ ? 1'h1 : 1'h0;
+  assign _0657_ = csr_addr_i == 12'h300;
+  assign _0218_ = csr_we_int ? _0656_ : 1'hx;
+  assign _0658_ = _0659_ ? { csr_wdata_int[3], csr_wdata_int[7], _0214_, csr_wdata_int[17], csr_wdata_int[21] } : mstatus_q;
+  assign _0659_ = csr_addr_i == 12'h300;
+  assign _0211_ = csr_we_int ? _0658_ : 6'hxx;
   assign _0157_ = csr_we_int ? _0156_ : 1'h0;
   assign { _0151_[7:6], cpuctrlsts_part_d[5:0] } = csr_we_int ? _0150_ : cpuctrlsts_part_q;
   assign mhpmcounterh_we = csr_we_int ? _0206_ : 32'd0;
@@ -10314,2117 +9203,3228 @@ module ibex_small__cs_registers(clk_i, rst_ni, cheriot_enable_i, hart_id_i, boot
   assign _0219_ = csr_we_int ? _0218_ : 1'h0;
   assign { _0212_[5:1], mstatus_d_combi[0] } = csr_we_int ? _0211_ : mstatus_q;
   assign illegal_csr = _0112_ ? 1'h1 : _0186_;
-  function [0:0] _3740_;
+  function [0:0] _3043_;
     input [0:0] a;
     input [44:0] b;
     input [44:0] s;
     casez (s) // synopsys parallel_case
       45'b????????????????????????????????????????????1:
-        _3740_ = b[0:0];
+        _3043_ = b[0:0];
       45'b???????????????????????????????????????????1?:
-        _3740_ = b[1:1];
+        _3043_ = b[1:1];
       45'b??????????????????????????????????????????1??:
-        _3740_ = b[2:2];
+        _3043_ = b[2:2];
       45'b?????????????????????????????????????????1???:
-        _3740_ = b[3:3];
+        _3043_ = b[3:3];
       45'b????????????????????????????????????????1????:
-        _3740_ = b[4:4];
+        _3043_ = b[4:4];
       45'b???????????????????????????????????????1?????:
-        _3740_ = b[5:5];
+        _3043_ = b[5:5];
       45'b??????????????????????????????????????1??????:
-        _3740_ = b[6:6];
+        _3043_ = b[6:6];
       45'b?????????????????????????????????????1???????:
-        _3740_ = b[7:7];
+        _3043_ = b[7:7];
       45'b????????????????????????????????????1????????:
-        _3740_ = b[8:8];
+        _3043_ = b[8:8];
       45'b???????????????????????????????????1?????????:
-        _3740_ = b[9:9];
+        _3043_ = b[9:9];
       45'b??????????????????????????????????1??????????:
-        _3740_ = b[10:10];
+        _3043_ = b[10:10];
       45'b?????????????????????????????????1???????????:
-        _3740_ = b[11:11];
+        _3043_ = b[11:11];
       45'b????????????????????????????????1????????????:
-        _3740_ = b[12:12];
+        _3043_ = b[12:12];
       45'b???????????????????????????????1?????????????:
-        _3740_ = b[13:13];
+        _3043_ = b[13:13];
       45'b??????????????????????????????1??????????????:
-        _3740_ = b[14:14];
+        _3043_ = b[14:14];
       45'b?????????????????????????????1???????????????:
-        _3740_ = b[15:15];
+        _3043_ = b[15:15];
       45'b????????????????????????????1????????????????:
-        _3740_ = b[16:16];
+        _3043_ = b[16:16];
       45'b???????????????????????????1?????????????????:
-        _3740_ = b[17:17];
+        _3043_ = b[17:17];
       45'b??????????????????????????1??????????????????:
-        _3740_ = b[18:18];
+        _3043_ = b[18:18];
       45'b?????????????????????????1???????????????????:
-        _3740_ = b[19:19];
+        _3043_ = b[19:19];
       45'b????????????????????????1????????????????????:
-        _3740_ = b[20:20];
+        _3043_ = b[20:20];
       45'b???????????????????????1?????????????????????:
-        _3740_ = b[21:21];
+        _3043_ = b[21:21];
       45'b??????????????????????1??????????????????????:
-        _3740_ = b[22:22];
+        _3043_ = b[22:22];
       45'b?????????????????????1???????????????????????:
-        _3740_ = b[23:23];
+        _3043_ = b[23:23];
       45'b????????????????????1????????????????????????:
-        _3740_ = b[24:24];
+        _3043_ = b[24:24];
       45'b???????????????????1?????????????????????????:
-        _3740_ = b[25:25];
+        _3043_ = b[25:25];
       45'b??????????????????1??????????????????????????:
-        _3740_ = b[26:26];
+        _3043_ = b[26:26];
       45'b?????????????????1???????????????????????????:
-        _3740_ = b[27:27];
+        _3043_ = b[27:27];
       45'b????????????????1????????????????????????????:
-        _3740_ = b[28:28];
+        _3043_ = b[28:28];
       45'b???????????????1?????????????????????????????:
-        _3740_ = b[29:29];
+        _3043_ = b[29:29];
       45'b??????????????1??????????????????????????????:
-        _3740_ = b[30:30];
+        _3043_ = b[30:30];
       45'b?????????????1???????????????????????????????:
-        _3740_ = b[31:31];
+        _3043_ = b[31:31];
       45'b????????????1????????????????????????????????:
-        _3740_ = b[32:32];
+        _3043_ = b[32:32];
       45'b???????????1?????????????????????????????????:
-        _3740_ = b[33:33];
+        _3043_ = b[33:33];
       45'b??????????1??????????????????????????????????:
-        _3740_ = b[34:34];
+        _3043_ = b[34:34];
       45'b?????????1???????????????????????????????????:
-        _3740_ = b[35:35];
+        _3043_ = b[35:35];
       45'b????????1????????????????????????????????????:
-        _3740_ = b[36:36];
+        _3043_ = b[36:36];
       45'b???????1?????????????????????????????????????:
-        _3740_ = b[37:37];
+        _3043_ = b[37:37];
       45'b??????1??????????????????????????????????????:
-        _3740_ = b[38:38];
+        _3043_ = b[38:38];
       45'b?????1???????????????????????????????????????:
-        _3740_ = b[39:39];
+        _3043_ = b[39:39];
       45'b????1????????????????????????????????????????:
-        _3740_ = b[40:40];
+        _3043_ = b[40:40];
       45'b???1?????????????????????????????????????????:
-        _3740_ = b[41:41];
+        _3043_ = b[41:41];
       45'b??1??????????????????????????????????????????:
-        _3740_ = b[42:42];
+        _3043_ = b[42:42];
       45'b?1???????????????????????????????????????????:
-        _3740_ = b[43:43];
+        _3043_ = b[43:43];
       45'b1????????????????????????????????????????????:
-        _3740_ = b[44:44];
+        _3043_ = b[44:44];
       default:
-        _3740_ = a;
+        _3043_ = a;
     endcase
   endfunction
-  assign csr_rdata_o[31] = _3740_(1'h0, { 1'h0, hart_id_i[31], 2'h0, mscratch_q[31], mtvec_q[31], mepc_q[31], _0023_, mtval_q[31], 20'h00000, dcsr_q[31], depc_q[31], dscratch0_q[31], dscratch1_q[31], 1'h0, _0048_[31], _0053_[31], _0064_[63], _0074_[31], _0083_[63], 3'h0, _0161_[31], _0162_[31], _0163_[31] }, { _0898_, _0897_, _0896_, _0895_, _0894_, _0893_, _0892_, _0891_, _0890_, _0889_, _0888_, _0887_, _0886_, _0885_, _0884_, _0883_, _0882_, _0881_, _0880_, _0879_, _0878_, _0877_, _0876_, _0875_, _0874_, _0873_, _0872_, _0871_, _0870_, _0869_, _0868_, _0867_, _0866_, _0865_, _0864_, _0862_, _0860_, _0858_, _0856_, _0854_, _0853_, _0852_, _0851_, _0850_, _0849_ });
-  assign _0849_ = csr_addr_i == 12'hbc4;
-  assign _0850_ = csr_addr_i == 12'hbc2;
-  assign _0851_ = csr_addr_i == 12'hbc1;
-  assign _0852_ = csr_addr_i == 12'h7a2;
-  assign _0853_ = csr_addr_i == 12'h7a1;
-  assign _0854_ = csr_addr_i == 12'h7a0;
-  assign _0856_ = | _0855_;
-  assign _0855_[0] = csr_addr_i == 12'hc80;
-  assign _0855_[1] = csr_addr_i == 12'hc82;
-  assign _0855_[10] = csr_addr_i == 12'hc8b;
-  assign _0855_[11] = csr_addr_i == 12'hc8c;
-  assign _0855_[12] = csr_addr_i == 12'hc8d;
-  assign _0855_[13] = csr_addr_i == 12'hc8e;
-  assign _0855_[14] = csr_addr_i == 12'hc8f;
-  assign _0855_[15] = csr_addr_i == 12'hc90;
-  assign _0855_[16] = csr_addr_i == 12'hc91;
-  assign _0855_[17] = csr_addr_i == 12'hc92;
-  assign _0855_[18] = csr_addr_i == 12'hc93;
-  assign _0855_[19] = csr_addr_i == 12'hc94;
-  assign _0855_[2] = csr_addr_i == 12'hc83;
-  assign _0855_[20] = csr_addr_i == 12'hc95;
-  assign _0855_[21] = csr_addr_i == 12'hc96;
-  assign _0855_[22] = csr_addr_i == 12'hc97;
-  assign _0855_[23] = csr_addr_i == 12'hc98;
-  assign _0855_[24] = csr_addr_i == 12'hc99;
-  assign _0855_[25] = csr_addr_i == 12'hc9a;
-  assign _0855_[26] = csr_addr_i == 12'hc9b;
-  assign _0855_[27] = csr_addr_i == 12'hc9c;
-  assign _0855_[28] = csr_addr_i == 12'hc9d;
-  assign _0855_[29] = csr_addr_i == 12'hc9e;
-  assign _0855_[3] = csr_addr_i == 12'hc84;
-  assign _0855_[30] = csr_addr_i == 12'hc9f;
-  assign _0855_[4] = csr_addr_i == 12'hc85;
-  assign _0855_[5] = csr_addr_i == 12'hc86;
-  assign _0855_[6] = csr_addr_i == 12'hc87;
-  assign _0855_[7] = csr_addr_i == 12'hc88;
-  assign _0855_[8] = csr_addr_i == 12'hc89;
-  assign _0855_[9] = csr_addr_i == 12'hc8a;
-  assign _0858_ = | _0857_;
-  assign _0857_[0] = csr_addr_i == 12'hc00;
-  assign _0857_[1] = csr_addr_i == 12'hc02;
-  assign _0857_[10] = csr_addr_i == 12'hc0b;
-  assign _0857_[11] = csr_addr_i == 12'hc0c;
-  assign _0857_[12] = csr_addr_i == 12'hc0d;
-  assign _0857_[13] = csr_addr_i == 12'hc0e;
-  assign _0857_[14] = csr_addr_i == 12'hc0f;
-  assign _0857_[15] = csr_addr_i == 12'hc10;
-  assign _0857_[16] = csr_addr_i == 12'hc11;
-  assign _0857_[17] = csr_addr_i == 12'hc12;
-  assign _0857_[18] = csr_addr_i == 12'hc13;
-  assign _0857_[19] = csr_addr_i == 12'hc14;
-  assign _0857_[2] = csr_addr_i == 12'hc03;
-  assign _0857_[20] = csr_addr_i == 12'hc15;
-  assign _0857_[21] = csr_addr_i == 12'hc16;
-  assign _0857_[22] = csr_addr_i == 12'hc17;
-  assign _0857_[23] = csr_addr_i == 12'hc18;
-  assign _0857_[24] = csr_addr_i == 12'hc19;
-  assign _0857_[25] = csr_addr_i == 12'hc1a;
-  assign _0857_[26] = csr_addr_i == 12'hc1b;
-  assign _0857_[27] = csr_addr_i == 12'hc1c;
-  assign _0857_[28] = csr_addr_i == 12'hc1d;
-  assign _0857_[29] = csr_addr_i == 12'hc1e;
-  assign _0857_[3] = csr_addr_i == 12'hc04;
-  assign _0857_[30] = csr_addr_i == 12'hc1f;
-  assign _0857_[4] = csr_addr_i == 12'hc05;
-  assign _0857_[5] = csr_addr_i == 12'hc06;
-  assign _0857_[6] = csr_addr_i == 12'hc07;
-  assign _0857_[7] = csr_addr_i == 12'hc08;
-  assign _0857_[8] = csr_addr_i == 12'hc09;
-  assign _0857_[9] = csr_addr_i == 12'hc0a;
-  assign _0860_ = | _0859_;
-  assign _0859_[0] = csr_addr_i == 12'hb80;
-  assign _0859_[1] = csr_addr_i == 12'hb82;
-  assign _0859_[10] = csr_addr_i == 12'hb8b;
-  assign _0859_[11] = csr_addr_i == 12'hb8c;
-  assign _0859_[12] = csr_addr_i == 12'hb8d;
-  assign _0859_[13] = csr_addr_i == 12'hb8e;
-  assign _0859_[14] = csr_addr_i == 12'hb8f;
-  assign _0859_[15] = csr_addr_i == 12'hb90;
-  assign _0859_[16] = csr_addr_i == 12'hb91;
-  assign _0859_[17] = csr_addr_i == 12'hb92;
-  assign _0859_[18] = csr_addr_i == 12'hb93;
-  assign _0859_[19] = csr_addr_i == 12'hb94;
-  assign _0859_[2] = csr_addr_i == 12'hb83;
-  assign _0859_[20] = csr_addr_i == 12'hb95;
-  assign _0859_[21] = csr_addr_i == 12'hb96;
-  assign _0859_[22] = csr_addr_i == 12'hb97;
-  assign _0859_[23] = csr_addr_i == 12'hb98;
-  assign _0859_[24] = csr_addr_i == 12'hb99;
-  assign _0859_[25] = csr_addr_i == 12'hb9a;
-  assign _0859_[26] = csr_addr_i == 12'hb9b;
-  assign _0859_[27] = csr_addr_i == 12'hb9c;
-  assign _0859_[28] = csr_addr_i == 12'hb9d;
-  assign _0859_[29] = csr_addr_i == 12'hb9e;
-  assign _0859_[3] = csr_addr_i == 12'hb84;
-  assign _0859_[30] = csr_addr_i == 12'hb9f;
-  assign _0859_[4] = csr_addr_i == 12'hb85;
-  assign _0859_[5] = csr_addr_i == 12'hb86;
-  assign _0859_[6] = csr_addr_i == 12'hb87;
-  assign _0859_[7] = csr_addr_i == 12'hb88;
-  assign _0859_[8] = csr_addr_i == 12'hb89;
-  assign _0859_[9] = csr_addr_i == 12'hb8a;
-  assign _0862_ = | _0861_;
-  assign _0861_[0] = csr_addr_i == 12'hb00;
-  assign _0861_[1] = csr_addr_i == 12'hb02;
-  assign _0861_[10] = csr_addr_i == 12'hb0b;
-  assign _0861_[11] = csr_addr_i == 12'hb0c;
-  assign _0861_[12] = csr_addr_i == 12'hb0d;
-  assign _0861_[13] = csr_addr_i == 12'hb0e;
-  assign _0861_[14] = csr_addr_i == 12'hb0f;
-  assign _0861_[15] = csr_addr_i == 12'hb10;
-  assign _0861_[16] = csr_addr_i == 12'hb11;
-  assign _0861_[17] = csr_addr_i == 12'hb12;
-  assign _0861_[18] = csr_addr_i == 12'hb13;
-  assign _0861_[19] = csr_addr_i == 12'hb14;
-  assign _0861_[2] = csr_addr_i == 12'hb03;
-  assign _0861_[20] = csr_addr_i == 12'hb15;
-  assign _0861_[21] = csr_addr_i == 12'hb16;
-  assign _0861_[22] = csr_addr_i == 12'hb17;
-  assign _0861_[23] = csr_addr_i == 12'hb18;
-  assign _0861_[24] = csr_addr_i == 12'hb19;
-  assign _0861_[25] = csr_addr_i == 12'hb1a;
-  assign _0861_[26] = csr_addr_i == 12'hb1b;
-  assign _0861_[27] = csr_addr_i == 12'hb1c;
-  assign _0861_[28] = csr_addr_i == 12'hb1d;
-  assign _0861_[29] = csr_addr_i == 12'hb1e;
-  assign _0861_[3] = csr_addr_i == 12'hb04;
-  assign _0861_[30] = csr_addr_i == 12'hb1f;
-  assign _0861_[4] = csr_addr_i == 12'hb05;
-  assign _0861_[5] = csr_addr_i == 12'hb06;
-  assign _0861_[6] = csr_addr_i == 12'hb07;
-  assign _0861_[7] = csr_addr_i == 12'hb08;
-  assign _0861_[8] = csr_addr_i == 12'hb09;
-  assign _0861_[9] = csr_addr_i == 12'hb0a;
-  assign _0864_ = | _0863_;
-  assign _0863_[0] = csr_addr_i == 12'h323;
-  assign _0863_[1] = csr_addr_i == 12'h324;
-  assign _0863_[10] = csr_addr_i == 12'h32d;
-  assign _0863_[11] = csr_addr_i == 12'h32e;
-  assign _0863_[12] = csr_addr_i == 12'h32f;
-  assign _0863_[13] = csr_addr_i == 12'h330;
-  assign _0863_[14] = csr_addr_i == 12'h331;
-  assign _0863_[15] = csr_addr_i == 12'h332;
-  assign _0863_[16] = csr_addr_i == 12'h333;
-  assign _0863_[17] = csr_addr_i == 12'h334;
-  assign _0863_[18] = csr_addr_i == 12'h335;
-  assign _0863_[19] = csr_addr_i == 12'h336;
-  assign _0863_[2] = csr_addr_i == 12'h325;
-  assign _0863_[20] = csr_addr_i == 12'h337;
-  assign _0863_[21] = csr_addr_i == 12'h338;
-  assign _0863_[22] = csr_addr_i == 12'h339;
-  assign _0863_[23] = csr_addr_i == 12'h33a;
-  assign _0863_[24] = csr_addr_i == 12'h33b;
-  assign _0863_[25] = csr_addr_i == 12'h33c;
-  assign _0863_[26] = csr_addr_i == 12'h33d;
-  assign _0863_[27] = csr_addr_i == 12'h33e;
-  assign _0863_[28] = csr_addr_i == 12'h33f;
-  assign _0863_[3] = csr_addr_i == 12'h326;
-  assign _0863_[4] = csr_addr_i == 12'h327;
-  assign _0863_[5] = csr_addr_i == 12'h328;
-  assign _0863_[6] = csr_addr_i == 12'h329;
-  assign _0863_[7] = csr_addr_i == 12'h32a;
-  assign _0863_[8] = csr_addr_i == 12'h32b;
-  assign _0863_[9] = csr_addr_i == 12'h32c;
-  assign _0865_ = csr_addr_i == 12'h320;
-  assign _0866_ = csr_addr_i == 12'h7b3;
-  assign _0867_ = csr_addr_i == 12'h7b2;
-  assign _0868_ = csr_addr_i == 12'h7b1;
-  assign _0869_ = csr_addr_i == 12'h7b0;
-  assign _0870_ = csr_addr_i == 12'h3bf;
-  assign _0871_ = csr_addr_i == 12'h3be;
-  assign _0872_ = csr_addr_i == 12'h3bd;
-  assign _0873_ = csr_addr_i == 12'h3bc;
-  assign _0874_ = csr_addr_i == 12'h3bb;
-  assign _0875_ = csr_addr_i == 12'h3ba;
-  assign _0876_ = csr_addr_i == 12'h3b9;
-  assign _0877_ = csr_addr_i == 12'h3b8;
-  assign _0878_ = csr_addr_i == 12'h3b7;
-  assign _0879_ = csr_addr_i == 12'h3b6;
-  assign _0880_ = csr_addr_i == 12'h3b5;
-  assign _0881_ = csr_addr_i == 12'h3b4;
-  assign _0882_ = csr_addr_i == 12'h3b3;
-  assign _0883_ = csr_addr_i == 12'h3b2;
-  assign _0884_ = csr_addr_i == 12'h3b1;
-  assign _0885_ = csr_addr_i == 12'h3b0;
-  assign _0886_ = csr_addr_i == 12'h3a3;
-  assign _0887_ = csr_addr_i == 12'h3a2;
-  assign _0888_ = csr_addr_i == 12'h3a1;
-  assign _0889_ = csr_addr_i == 12'h3a0;
-  assign _0890_ = csr_addr_i == 12'h343;
-  assign _0891_ = csr_addr_i == 12'h342;
-  assign _0892_ = csr_addr_i == 12'h341;
-  assign _0893_ = csr_addr_i == 12'h305;
-  assign _0894_ = csr_addr_i == 12'h340;
-  assign _0895_ = csr_addr_i == 12'h306;
-  assign _0896_ = csr_addr_i == 12'h301;
-  assign _0897_ = csr_addr_i == 12'hf14;
-  assign _0898_ = csr_addr_i == 12'hf12;
-  assign _0899_ = _0091_ ? 32'd0 : 32'd0;
-  assign _0163_ = _0900_ ? _0899_ : 32'hxxxxxxxx;
-  assign _0900_ = csr_addr_i == 12'hbc4;
-  function [8:0] _3942_;
+  assign csr_rdata_o[31] = _3043_(1'h0, { 1'h0, hart_id_i[31], 2'h0, mscratch_q[31], mtvec_q[31], mepc_q[31], _0023_, mtval_q[31], 20'h00000, dcsr_q[31], depc_q[31], dscratch0_q[31], dscratch1_q[31], 1'h0, _0048_[31], _0053_[31], _0064_[63], _0074_[31], _0083_[63], 3'h0, _0161_[31], _0162_[31], _0163_[31] }, { _0709_, _0708_, _0707_, _0706_, _0705_, _0704_, _0703_, _0702_, _0701_, _0700_, _0699_, _0698_, _0697_, _0696_, _0695_, _0694_, _0693_, _0692_, _0691_, _0690_, _0689_, _0688_, _0687_, _0686_, _0685_, _0684_, _0683_, _0682_, _0681_, _0680_, _0679_, _0678_, _0677_, _0676_, _0675_, _0673_, _0671_, _0669_, _0667_, _0665_, _0664_, _0663_, _0662_, _0661_, _0660_ });
+  assign _0660_ = csr_addr_i == 12'hbc4;
+  assign _0661_ = csr_addr_i == 12'hbc2;
+  assign _0662_ = csr_addr_i == 12'hbc1;
+  assign _0663_ = csr_addr_i == 12'h7a2;
+  assign _0664_ = csr_addr_i == 12'h7a1;
+  assign _0665_ = csr_addr_i == 12'h7a0;
+  assign _0667_ = | _0666_;
+  assign _0666_[0] = csr_addr_i == 12'hc80;
+  assign _0666_[1] = csr_addr_i == 12'hc82;
+  assign _0666_[10] = csr_addr_i == 12'hc8b;
+  assign _0666_[11] = csr_addr_i == 12'hc8c;
+  assign _0666_[12] = csr_addr_i == 12'hc8d;
+  assign _0666_[13] = csr_addr_i == 12'hc8e;
+  assign _0666_[14] = csr_addr_i == 12'hc8f;
+  assign _0666_[15] = csr_addr_i == 12'hc90;
+  assign _0666_[16] = csr_addr_i == 12'hc91;
+  assign _0666_[17] = csr_addr_i == 12'hc92;
+  assign _0666_[18] = csr_addr_i == 12'hc93;
+  assign _0666_[19] = csr_addr_i == 12'hc94;
+  assign _0666_[2] = csr_addr_i == 12'hc83;
+  assign _0666_[20] = csr_addr_i == 12'hc95;
+  assign _0666_[21] = csr_addr_i == 12'hc96;
+  assign _0666_[22] = csr_addr_i == 12'hc97;
+  assign _0666_[23] = csr_addr_i == 12'hc98;
+  assign _0666_[24] = csr_addr_i == 12'hc99;
+  assign _0666_[25] = csr_addr_i == 12'hc9a;
+  assign _0666_[26] = csr_addr_i == 12'hc9b;
+  assign _0666_[27] = csr_addr_i == 12'hc9c;
+  assign _0666_[28] = csr_addr_i == 12'hc9d;
+  assign _0666_[29] = csr_addr_i == 12'hc9e;
+  assign _0666_[3] = csr_addr_i == 12'hc84;
+  assign _0666_[30] = csr_addr_i == 12'hc9f;
+  assign _0666_[4] = csr_addr_i == 12'hc85;
+  assign _0666_[5] = csr_addr_i == 12'hc86;
+  assign _0666_[6] = csr_addr_i == 12'hc87;
+  assign _0666_[7] = csr_addr_i == 12'hc88;
+  assign _0666_[8] = csr_addr_i == 12'hc89;
+  assign _0666_[9] = csr_addr_i == 12'hc8a;
+  assign _0669_ = | _0668_;
+  assign _0668_[0] = csr_addr_i == 12'hc00;
+  assign _0668_[1] = csr_addr_i == 12'hc02;
+  assign _0668_[10] = csr_addr_i == 12'hc0b;
+  assign _0668_[11] = csr_addr_i == 12'hc0c;
+  assign _0668_[12] = csr_addr_i == 12'hc0d;
+  assign _0668_[13] = csr_addr_i == 12'hc0e;
+  assign _0668_[14] = csr_addr_i == 12'hc0f;
+  assign _0668_[15] = csr_addr_i == 12'hc10;
+  assign _0668_[16] = csr_addr_i == 12'hc11;
+  assign _0668_[17] = csr_addr_i == 12'hc12;
+  assign _0668_[18] = csr_addr_i == 12'hc13;
+  assign _0668_[19] = csr_addr_i == 12'hc14;
+  assign _0668_[2] = csr_addr_i == 12'hc03;
+  assign _0668_[20] = csr_addr_i == 12'hc15;
+  assign _0668_[21] = csr_addr_i == 12'hc16;
+  assign _0668_[22] = csr_addr_i == 12'hc17;
+  assign _0668_[23] = csr_addr_i == 12'hc18;
+  assign _0668_[24] = csr_addr_i == 12'hc19;
+  assign _0668_[25] = csr_addr_i == 12'hc1a;
+  assign _0668_[26] = csr_addr_i == 12'hc1b;
+  assign _0668_[27] = csr_addr_i == 12'hc1c;
+  assign _0668_[28] = csr_addr_i == 12'hc1d;
+  assign _0668_[29] = csr_addr_i == 12'hc1e;
+  assign _0668_[3] = csr_addr_i == 12'hc04;
+  assign _0668_[30] = csr_addr_i == 12'hc1f;
+  assign _0668_[4] = csr_addr_i == 12'hc05;
+  assign _0668_[5] = csr_addr_i == 12'hc06;
+  assign _0668_[6] = csr_addr_i == 12'hc07;
+  assign _0668_[7] = csr_addr_i == 12'hc08;
+  assign _0668_[8] = csr_addr_i == 12'hc09;
+  assign _0668_[9] = csr_addr_i == 12'hc0a;
+  assign _0671_ = | _0670_;
+  assign _0670_[0] = csr_addr_i == 12'hb80;
+  assign _0670_[1] = csr_addr_i == 12'hb82;
+  assign _0670_[10] = csr_addr_i == 12'hb8b;
+  assign _0670_[11] = csr_addr_i == 12'hb8c;
+  assign _0670_[12] = csr_addr_i == 12'hb8d;
+  assign _0670_[13] = csr_addr_i == 12'hb8e;
+  assign _0670_[14] = csr_addr_i == 12'hb8f;
+  assign _0670_[15] = csr_addr_i == 12'hb90;
+  assign _0670_[16] = csr_addr_i == 12'hb91;
+  assign _0670_[17] = csr_addr_i == 12'hb92;
+  assign _0670_[18] = csr_addr_i == 12'hb93;
+  assign _0670_[19] = csr_addr_i == 12'hb94;
+  assign _0670_[2] = csr_addr_i == 12'hb83;
+  assign _0670_[20] = csr_addr_i == 12'hb95;
+  assign _0670_[21] = csr_addr_i == 12'hb96;
+  assign _0670_[22] = csr_addr_i == 12'hb97;
+  assign _0670_[23] = csr_addr_i == 12'hb98;
+  assign _0670_[24] = csr_addr_i == 12'hb99;
+  assign _0670_[25] = csr_addr_i == 12'hb9a;
+  assign _0670_[26] = csr_addr_i == 12'hb9b;
+  assign _0670_[27] = csr_addr_i == 12'hb9c;
+  assign _0670_[28] = csr_addr_i == 12'hb9d;
+  assign _0670_[29] = csr_addr_i == 12'hb9e;
+  assign _0670_[3] = csr_addr_i == 12'hb84;
+  assign _0670_[30] = csr_addr_i == 12'hb9f;
+  assign _0670_[4] = csr_addr_i == 12'hb85;
+  assign _0670_[5] = csr_addr_i == 12'hb86;
+  assign _0670_[6] = csr_addr_i == 12'hb87;
+  assign _0670_[7] = csr_addr_i == 12'hb88;
+  assign _0670_[8] = csr_addr_i == 12'hb89;
+  assign _0670_[9] = csr_addr_i == 12'hb8a;
+  assign _0673_ = | _0672_;
+  assign _0672_[0] = csr_addr_i == 12'hb00;
+  assign _0672_[1] = csr_addr_i == 12'hb02;
+  assign _0672_[10] = csr_addr_i == 12'hb0b;
+  assign _0672_[11] = csr_addr_i == 12'hb0c;
+  assign _0672_[12] = csr_addr_i == 12'hb0d;
+  assign _0672_[13] = csr_addr_i == 12'hb0e;
+  assign _0672_[14] = csr_addr_i == 12'hb0f;
+  assign _0672_[15] = csr_addr_i == 12'hb10;
+  assign _0672_[16] = csr_addr_i == 12'hb11;
+  assign _0672_[17] = csr_addr_i == 12'hb12;
+  assign _0672_[18] = csr_addr_i == 12'hb13;
+  assign _0672_[19] = csr_addr_i == 12'hb14;
+  assign _0672_[2] = csr_addr_i == 12'hb03;
+  assign _0672_[20] = csr_addr_i == 12'hb15;
+  assign _0672_[21] = csr_addr_i == 12'hb16;
+  assign _0672_[22] = csr_addr_i == 12'hb17;
+  assign _0672_[23] = csr_addr_i == 12'hb18;
+  assign _0672_[24] = csr_addr_i == 12'hb19;
+  assign _0672_[25] = csr_addr_i == 12'hb1a;
+  assign _0672_[26] = csr_addr_i == 12'hb1b;
+  assign _0672_[27] = csr_addr_i == 12'hb1c;
+  assign _0672_[28] = csr_addr_i == 12'hb1d;
+  assign _0672_[29] = csr_addr_i == 12'hb1e;
+  assign _0672_[3] = csr_addr_i == 12'hb04;
+  assign _0672_[30] = csr_addr_i == 12'hb1f;
+  assign _0672_[4] = csr_addr_i == 12'hb05;
+  assign _0672_[5] = csr_addr_i == 12'hb06;
+  assign _0672_[6] = csr_addr_i == 12'hb07;
+  assign _0672_[7] = csr_addr_i == 12'hb08;
+  assign _0672_[8] = csr_addr_i == 12'hb09;
+  assign _0672_[9] = csr_addr_i == 12'hb0a;
+  assign _0675_ = | _0674_;
+  assign _0674_[0] = csr_addr_i == 12'h323;
+  assign _0674_[1] = csr_addr_i == 12'h324;
+  assign _0674_[10] = csr_addr_i == 12'h32d;
+  assign _0674_[11] = csr_addr_i == 12'h32e;
+  assign _0674_[12] = csr_addr_i == 12'h32f;
+  assign _0674_[13] = csr_addr_i == 12'h330;
+  assign _0674_[14] = csr_addr_i == 12'h331;
+  assign _0674_[15] = csr_addr_i == 12'h332;
+  assign _0674_[16] = csr_addr_i == 12'h333;
+  assign _0674_[17] = csr_addr_i == 12'h334;
+  assign _0674_[18] = csr_addr_i == 12'h335;
+  assign _0674_[19] = csr_addr_i == 12'h336;
+  assign _0674_[2] = csr_addr_i == 12'h325;
+  assign _0674_[20] = csr_addr_i == 12'h337;
+  assign _0674_[21] = csr_addr_i == 12'h338;
+  assign _0674_[22] = csr_addr_i == 12'h339;
+  assign _0674_[23] = csr_addr_i == 12'h33a;
+  assign _0674_[24] = csr_addr_i == 12'h33b;
+  assign _0674_[25] = csr_addr_i == 12'h33c;
+  assign _0674_[26] = csr_addr_i == 12'h33d;
+  assign _0674_[27] = csr_addr_i == 12'h33e;
+  assign _0674_[28] = csr_addr_i == 12'h33f;
+  assign _0674_[3] = csr_addr_i == 12'h326;
+  assign _0674_[4] = csr_addr_i == 12'h327;
+  assign _0674_[5] = csr_addr_i == 12'h328;
+  assign _0674_[6] = csr_addr_i == 12'h329;
+  assign _0674_[7] = csr_addr_i == 12'h32a;
+  assign _0674_[8] = csr_addr_i == 12'h32b;
+  assign _0674_[9] = csr_addr_i == 12'h32c;
+  assign _0676_ = csr_addr_i == 12'h320;
+  assign _0677_ = csr_addr_i == 12'h7b3;
+  assign _0678_ = csr_addr_i == 12'h7b2;
+  assign _0679_ = csr_addr_i == 12'h7b1;
+  assign _0680_ = csr_addr_i == 12'h7b0;
+  assign _0681_ = csr_addr_i == 12'h3bf;
+  assign _0682_ = csr_addr_i == 12'h3be;
+  assign _0683_ = csr_addr_i == 12'h3bd;
+  assign _0684_ = csr_addr_i == 12'h3bc;
+  assign _0685_ = csr_addr_i == 12'h3bb;
+  assign _0686_ = csr_addr_i == 12'h3ba;
+  assign _0687_ = csr_addr_i == 12'h3b9;
+  assign _0688_ = csr_addr_i == 12'h3b8;
+  assign _0689_ = csr_addr_i == 12'h3b7;
+  assign _0690_ = csr_addr_i == 12'h3b6;
+  assign _0691_ = csr_addr_i == 12'h3b5;
+  assign _0692_ = csr_addr_i == 12'h3b4;
+  assign _0693_ = csr_addr_i == 12'h3b3;
+  assign _0694_ = csr_addr_i == 12'h3b2;
+  assign _0695_ = csr_addr_i == 12'h3b1;
+  assign _0696_ = csr_addr_i == 12'h3b0;
+  assign _0697_ = csr_addr_i == 12'h3a3;
+  assign _0698_ = csr_addr_i == 12'h3a2;
+  assign _0699_ = csr_addr_i == 12'h3a1;
+  assign _0700_ = csr_addr_i == 12'h3a0;
+  assign _0701_ = csr_addr_i == 12'h343;
+  assign _0702_ = csr_addr_i == 12'h342;
+  assign _0703_ = csr_addr_i == 12'h341;
+  assign _0704_ = csr_addr_i == 12'h305;
+  assign _0705_ = csr_addr_i == 12'h340;
+  assign _0706_ = csr_addr_i == 12'h306;
+  assign _0707_ = csr_addr_i == 12'h301;
+  assign _0708_ = csr_addr_i == 12'hf14;
+  assign _0709_ = csr_addr_i == 12'hf12;
+  assign _0710_ = _0091_ ? 32'd0 : 32'd0;
+  assign _0163_ = _0711_ ? _0710_ : 32'hxxxxxxxx;
+  assign _0711_ = csr_addr_i == 12'hbc4;
+  function [8:0] _3245_;
     input [8:0] a;
     input [422:0] b;
     input [46:0] s;
     casez (s) // synopsys parallel_case
       47'b??????????????????????????????????????????????1:
-        _3942_ = b[8:0];
+        _3245_ = b[8:0];
       47'b?????????????????????????????????????????????1?:
-        _3942_ = b[17:9];
+        _3245_ = b[17:9];
       47'b????????????????????????????????????????????1??:
-        _3942_ = b[26:18];
+        _3245_ = b[26:18];
       47'b???????????????????????????????????????????1???:
-        _3942_ = b[35:27];
+        _3245_ = b[35:27];
       47'b??????????????????????????????????????????1????:
-        _3942_ = b[44:36];
+        _3245_ = b[44:36];
       47'b?????????????????????????????????????????1?????:
-        _3942_ = b[53:45];
+        _3245_ = b[53:45];
       47'b????????????????????????????????????????1??????:
-        _3942_ = b[62:54];
+        _3245_ = b[62:54];
       47'b???????????????????????????????????????1???????:
-        _3942_ = b[71:63];
+        _3245_ = b[71:63];
       47'b??????????????????????????????????????1????????:
-        _3942_ = b[80:72];
+        _3245_ = b[80:72];
       47'b?????????????????????????????????????1?????????:
-        _3942_ = b[89:81];
+        _3245_ = b[89:81];
       47'b????????????????????????????????????1??????????:
-        _3942_ = b[98:90];
+        _3245_ = b[98:90];
       47'b???????????????????????????????????1???????????:
-        _3942_ = b[107:99];
+        _3245_ = b[107:99];
       47'b??????????????????????????????????1????????????:
-        _3942_ = b[116:108];
+        _3245_ = b[116:108];
       47'b?????????????????????????????????1?????????????:
-        _3942_ = b[125:117];
+        _3245_ = b[125:117];
       47'b????????????????????????????????1??????????????:
-        _3942_ = b[134:126];
+        _3245_ = b[134:126];
       47'b???????????????????????????????1???????????????:
-        _3942_ = b[143:135];
+        _3245_ = b[143:135];
       47'b??????????????????????????????1????????????????:
-        _3942_ = b[152:144];
+        _3245_ = b[152:144];
       47'b?????????????????????????????1?????????????????:
-        _3942_ = b[161:153];
+        _3245_ = b[161:153];
       47'b????????????????????????????1??????????????????:
-        _3942_ = b[170:162];
+        _3245_ = b[170:162];
       47'b???????????????????????????1???????????????????:
-        _3942_ = b[179:171];
+        _3245_ = b[179:171];
       47'b??????????????????????????1????????????????????:
-        _3942_ = b[188:180];
+        _3245_ = b[188:180];
       47'b?????????????????????????1?????????????????????:
-        _3942_ = b[197:189];
+        _3245_ = b[197:189];
       47'b????????????????????????1??????????????????????:
-        _3942_ = b[206:198];
+        _3245_ = b[206:198];
       47'b???????????????????????1???????????????????????:
-        _3942_ = b[215:207];
+        _3245_ = b[215:207];
       47'b??????????????????????1????????????????????????:
-        _3942_ = b[224:216];
+        _3245_ = b[224:216];
       47'b?????????????????????1?????????????????????????:
-        _3942_ = b[233:225];
+        _3245_ = b[233:225];
       47'b????????????????????1??????????????????????????:
-        _3942_ = b[242:234];
+        _3245_ = b[242:234];
       47'b???????????????????1???????????????????????????:
-        _3942_ = b[251:243];
+        _3245_ = b[251:243];
       47'b??????????????????1????????????????????????????:
-        _3942_ = b[260:252];
+        _3245_ = b[260:252];
       47'b?????????????????1?????????????????????????????:
-        _3942_ = b[269:261];
+        _3245_ = b[269:261];
       47'b????????????????1??????????????????????????????:
-        _3942_ = b[278:270];
+        _3245_ = b[278:270];
       47'b???????????????1???????????????????????????????:
-        _3942_ = b[287:279];
+        _3245_ = b[287:279];
       47'b??????????????1????????????????????????????????:
-        _3942_ = b[296:288];
+        _3245_ = b[296:288];
       47'b?????????????1?????????????????????????????????:
-        _3942_ = b[305:297];
+        _3245_ = b[305:297];
       47'b????????????1??????????????????????????????????:
-        _3942_ = b[314:306];
+        _3245_ = b[314:306];
       47'b???????????1???????????????????????????????????:
-        _3942_ = b[323:315];
+        _3245_ = b[323:315];
       47'b??????????1????????????????????????????????????:
-        _3942_ = b[332:324];
+        _3245_ = b[332:324];
       47'b?????????1?????????????????????????????????????:
-        _3942_ = b[341:333];
+        _3245_ = b[341:333];
       47'b????????1??????????????????????????????????????:
-        _3942_ = b[350:342];
+        _3245_ = b[350:342];
       47'b???????1???????????????????????????????????????:
-        _3942_ = b[359:351];
+        _3245_ = b[359:351];
       47'b??????1????????????????????????????????????????:
-        _3942_ = b[368:360];
+        _3245_ = b[368:360];
       47'b?????1?????????????????????????????????????????:
-        _3942_ = b[377:369];
+        _3245_ = b[377:369];
       47'b????1??????????????????????????????????????????:
-        _3942_ = b[386:378];
+        _3245_ = b[386:378];
       47'b???1???????????????????????????????????????????:
-        _3942_ = b[395:387];
+        _3245_ = b[395:387];
       47'b??1????????????????????????????????????????????:
-        _3942_ = b[404:396];
+        _3245_ = b[404:396];
       47'b?1?????????????????????????????????????????????:
-        _3942_ = b[413:405];
+        _3245_ = b[413:405];
       47'b1??????????????????????????????????????????????:
-        _3942_ = b[422:414];
+        _3245_ = b[422:414];
       default:
-        _3942_ = a;
+        _3245_ = a;
     endcase
   endfunction
-  assign csr_rdata_o[30:22] = _3942_(9'h000, { 9'h000, hart_id_i[30:22], 9'h100, mie_q[14:6], 9'h000, mscratch_q[30:22], mtvec_q[30:22], mepc_q[30:22], _0024_[25:17], mtval_q[30:22], irq_fast_i[14:6], 180'h000000000000000000000000000000000000000000000, dcsr_q[30:22], depc_q[30:22], dscratch0_q[30:22], dscratch1_q[30:22], 9'h000, _0048_[30:22], _0053_[30:22], _0064_[62:54], _0074_[30:22], _0083_[62:54], 27'h0000000, _0161_[30:22], _0162_[30:22], _0163_[30:22] }, { _0952_, _0951_, _0950_, _0949_, _0948_, _0947_, _0946_, _0945_, _0944_, _0943_, _0942_, _0941_, _0940_, _0939_, _0938_, _0937_, _0936_, _0935_, _0934_, _0933_, _0932_, _0931_, _0930_, _0929_, _0928_, _0927_, _0926_, _0925_, _0924_, _0923_, _0922_, _0921_, _0920_, _0919_, _0918_, _0917_, _0916_, _0914_, _0912_, _0910_, _0908_, _0906_, _0905_, _0904_, _0903_, _0902_, _0901_ });
-  assign _0901_ = csr_addr_i == 12'hbc4;
-  assign _0902_ = csr_addr_i == 12'hbc2;
-  assign _0903_ = csr_addr_i == 12'hbc1;
-  assign _0904_ = csr_addr_i == 12'h7a2;
-  assign _0905_ = csr_addr_i == 12'h7a1;
-  assign _0906_ = csr_addr_i == 12'h7a0;
-  assign _0908_ = | _0907_;
-  assign _0907_[0] = csr_addr_i == 12'hc80;
-  assign _0907_[1] = csr_addr_i == 12'hc82;
-  assign _0907_[10] = csr_addr_i == 12'hc8b;
-  assign _0907_[11] = csr_addr_i == 12'hc8c;
-  assign _0907_[12] = csr_addr_i == 12'hc8d;
-  assign _0907_[13] = csr_addr_i == 12'hc8e;
-  assign _0907_[14] = csr_addr_i == 12'hc8f;
-  assign _0907_[15] = csr_addr_i == 12'hc90;
-  assign _0907_[16] = csr_addr_i == 12'hc91;
-  assign _0907_[17] = csr_addr_i == 12'hc92;
-  assign _0907_[18] = csr_addr_i == 12'hc93;
-  assign _0907_[19] = csr_addr_i == 12'hc94;
-  assign _0907_[2] = csr_addr_i == 12'hc83;
-  assign _0907_[20] = csr_addr_i == 12'hc95;
-  assign _0907_[21] = csr_addr_i == 12'hc96;
-  assign _0907_[22] = csr_addr_i == 12'hc97;
-  assign _0907_[23] = csr_addr_i == 12'hc98;
-  assign _0907_[24] = csr_addr_i == 12'hc99;
-  assign _0907_[25] = csr_addr_i == 12'hc9a;
-  assign _0907_[26] = csr_addr_i == 12'hc9b;
-  assign _0907_[27] = csr_addr_i == 12'hc9c;
-  assign _0907_[28] = csr_addr_i == 12'hc9d;
-  assign _0907_[29] = csr_addr_i == 12'hc9e;
-  assign _0907_[3] = csr_addr_i == 12'hc84;
-  assign _0907_[30] = csr_addr_i == 12'hc9f;
-  assign _0907_[4] = csr_addr_i == 12'hc85;
-  assign _0907_[5] = csr_addr_i == 12'hc86;
-  assign _0907_[6] = csr_addr_i == 12'hc87;
-  assign _0907_[7] = csr_addr_i == 12'hc88;
-  assign _0907_[8] = csr_addr_i == 12'hc89;
-  assign _0907_[9] = csr_addr_i == 12'hc8a;
-  assign _0910_ = | _0909_;
-  assign _0909_[0] = csr_addr_i == 12'hc00;
-  assign _0909_[1] = csr_addr_i == 12'hc02;
-  assign _0909_[10] = csr_addr_i == 12'hc0b;
-  assign _0909_[11] = csr_addr_i == 12'hc0c;
-  assign _0909_[12] = csr_addr_i == 12'hc0d;
-  assign _0909_[13] = csr_addr_i == 12'hc0e;
-  assign _0909_[14] = csr_addr_i == 12'hc0f;
-  assign _0909_[15] = csr_addr_i == 12'hc10;
-  assign _0909_[16] = csr_addr_i == 12'hc11;
-  assign _0909_[17] = csr_addr_i == 12'hc12;
-  assign _0909_[18] = csr_addr_i == 12'hc13;
-  assign _0909_[19] = csr_addr_i == 12'hc14;
-  assign _0909_[2] = csr_addr_i == 12'hc03;
-  assign _0909_[20] = csr_addr_i == 12'hc15;
-  assign _0909_[21] = csr_addr_i == 12'hc16;
-  assign _0909_[22] = csr_addr_i == 12'hc17;
-  assign _0909_[23] = csr_addr_i == 12'hc18;
-  assign _0909_[24] = csr_addr_i == 12'hc19;
-  assign _0909_[25] = csr_addr_i == 12'hc1a;
-  assign _0909_[26] = csr_addr_i == 12'hc1b;
-  assign _0909_[27] = csr_addr_i == 12'hc1c;
-  assign _0909_[28] = csr_addr_i == 12'hc1d;
-  assign _0909_[29] = csr_addr_i == 12'hc1e;
-  assign _0909_[3] = csr_addr_i == 12'hc04;
-  assign _0909_[30] = csr_addr_i == 12'hc1f;
-  assign _0909_[4] = csr_addr_i == 12'hc05;
-  assign _0909_[5] = csr_addr_i == 12'hc06;
-  assign _0909_[6] = csr_addr_i == 12'hc07;
-  assign _0909_[7] = csr_addr_i == 12'hc08;
-  assign _0909_[8] = csr_addr_i == 12'hc09;
-  assign _0909_[9] = csr_addr_i == 12'hc0a;
-  assign _0912_ = | _0911_;
-  assign _0911_[0] = csr_addr_i == 12'hb80;
-  assign _0911_[1] = csr_addr_i == 12'hb82;
-  assign _0911_[10] = csr_addr_i == 12'hb8b;
-  assign _0911_[11] = csr_addr_i == 12'hb8c;
-  assign _0911_[12] = csr_addr_i == 12'hb8d;
-  assign _0911_[13] = csr_addr_i == 12'hb8e;
-  assign _0911_[14] = csr_addr_i == 12'hb8f;
-  assign _0911_[15] = csr_addr_i == 12'hb90;
-  assign _0911_[16] = csr_addr_i == 12'hb91;
-  assign _0911_[17] = csr_addr_i == 12'hb92;
-  assign _0911_[18] = csr_addr_i == 12'hb93;
-  assign _0911_[19] = csr_addr_i == 12'hb94;
-  assign _0911_[2] = csr_addr_i == 12'hb83;
-  assign _0911_[20] = csr_addr_i == 12'hb95;
-  assign _0911_[21] = csr_addr_i == 12'hb96;
-  assign _0911_[22] = csr_addr_i == 12'hb97;
-  assign _0911_[23] = csr_addr_i == 12'hb98;
-  assign _0911_[24] = csr_addr_i == 12'hb99;
-  assign _0911_[25] = csr_addr_i == 12'hb9a;
-  assign _0911_[26] = csr_addr_i == 12'hb9b;
-  assign _0911_[27] = csr_addr_i == 12'hb9c;
-  assign _0911_[28] = csr_addr_i == 12'hb9d;
-  assign _0911_[29] = csr_addr_i == 12'hb9e;
-  assign _0911_[3] = csr_addr_i == 12'hb84;
-  assign _0911_[30] = csr_addr_i == 12'hb9f;
-  assign _0911_[4] = csr_addr_i == 12'hb85;
-  assign _0911_[5] = csr_addr_i == 12'hb86;
-  assign _0911_[6] = csr_addr_i == 12'hb87;
-  assign _0911_[7] = csr_addr_i == 12'hb88;
-  assign _0911_[8] = csr_addr_i == 12'hb89;
-  assign _0911_[9] = csr_addr_i == 12'hb8a;
-  assign _0914_ = | _0913_;
-  assign _0913_[0] = csr_addr_i == 12'hb00;
-  assign _0913_[1] = csr_addr_i == 12'hb02;
-  assign _0913_[10] = csr_addr_i == 12'hb0b;
-  assign _0913_[11] = csr_addr_i == 12'hb0c;
-  assign _0913_[12] = csr_addr_i == 12'hb0d;
-  assign _0913_[13] = csr_addr_i == 12'hb0e;
-  assign _0913_[14] = csr_addr_i == 12'hb0f;
-  assign _0913_[15] = csr_addr_i == 12'hb10;
-  assign _0913_[16] = csr_addr_i == 12'hb11;
-  assign _0913_[17] = csr_addr_i == 12'hb12;
-  assign _0913_[18] = csr_addr_i == 12'hb13;
-  assign _0913_[19] = csr_addr_i == 12'hb14;
-  assign _0913_[2] = csr_addr_i == 12'hb03;
-  assign _0913_[20] = csr_addr_i == 12'hb15;
-  assign _0913_[21] = csr_addr_i == 12'hb16;
-  assign _0913_[22] = csr_addr_i == 12'hb17;
-  assign _0913_[23] = csr_addr_i == 12'hb18;
-  assign _0913_[24] = csr_addr_i == 12'hb19;
-  assign _0913_[25] = csr_addr_i == 12'hb1a;
-  assign _0913_[26] = csr_addr_i == 12'hb1b;
-  assign _0913_[27] = csr_addr_i == 12'hb1c;
-  assign _0913_[28] = csr_addr_i == 12'hb1d;
-  assign _0913_[29] = csr_addr_i == 12'hb1e;
-  assign _0913_[3] = csr_addr_i == 12'hb04;
-  assign _0913_[30] = csr_addr_i == 12'hb1f;
-  assign _0913_[4] = csr_addr_i == 12'hb05;
-  assign _0913_[5] = csr_addr_i == 12'hb06;
-  assign _0913_[6] = csr_addr_i == 12'hb07;
-  assign _0913_[7] = csr_addr_i == 12'hb08;
-  assign _0913_[8] = csr_addr_i == 12'hb09;
-  assign _0913_[9] = csr_addr_i == 12'hb0a;
-  assign _0916_ = | _0915_;
-  assign _0915_[0] = csr_addr_i == 12'h323;
-  assign _0915_[1] = csr_addr_i == 12'h324;
-  assign _0915_[10] = csr_addr_i == 12'h32d;
-  assign _0915_[11] = csr_addr_i == 12'h32e;
-  assign _0915_[12] = csr_addr_i == 12'h32f;
-  assign _0915_[13] = csr_addr_i == 12'h330;
-  assign _0915_[14] = csr_addr_i == 12'h331;
-  assign _0915_[15] = csr_addr_i == 12'h332;
-  assign _0915_[16] = csr_addr_i == 12'h333;
-  assign _0915_[17] = csr_addr_i == 12'h334;
-  assign _0915_[18] = csr_addr_i == 12'h335;
-  assign _0915_[19] = csr_addr_i == 12'h336;
-  assign _0915_[2] = csr_addr_i == 12'h325;
-  assign _0915_[20] = csr_addr_i == 12'h337;
-  assign _0915_[21] = csr_addr_i == 12'h338;
-  assign _0915_[22] = csr_addr_i == 12'h339;
-  assign _0915_[23] = csr_addr_i == 12'h33a;
-  assign _0915_[24] = csr_addr_i == 12'h33b;
-  assign _0915_[25] = csr_addr_i == 12'h33c;
-  assign _0915_[26] = csr_addr_i == 12'h33d;
-  assign _0915_[27] = csr_addr_i == 12'h33e;
-  assign _0915_[28] = csr_addr_i == 12'h33f;
-  assign _0915_[3] = csr_addr_i == 12'h326;
-  assign _0915_[4] = csr_addr_i == 12'h327;
-  assign _0915_[5] = csr_addr_i == 12'h328;
-  assign _0915_[6] = csr_addr_i == 12'h329;
-  assign _0915_[7] = csr_addr_i == 12'h32a;
-  assign _0915_[8] = csr_addr_i == 12'h32b;
-  assign _0915_[9] = csr_addr_i == 12'h32c;
-  assign _0917_ = csr_addr_i == 12'h320;
-  assign _0918_ = csr_addr_i == 12'h7b3;
-  assign _0919_ = csr_addr_i == 12'h7b2;
-  assign _0920_ = csr_addr_i == 12'h7b1;
-  assign _0921_ = csr_addr_i == 12'h7b0;
-  assign _0922_ = csr_addr_i == 12'h3bf;
-  assign _0923_ = csr_addr_i == 12'h3be;
-  assign _0924_ = csr_addr_i == 12'h3bd;
-  assign _0925_ = csr_addr_i == 12'h3bc;
-  assign _0926_ = csr_addr_i == 12'h3bb;
-  assign _0927_ = csr_addr_i == 12'h3ba;
-  assign _0928_ = csr_addr_i == 12'h3b9;
-  assign _0929_ = csr_addr_i == 12'h3b8;
-  assign _0930_ = csr_addr_i == 12'h3b7;
-  assign _0931_ = csr_addr_i == 12'h3b6;
-  assign _0932_ = csr_addr_i == 12'h3b5;
-  assign _0933_ = csr_addr_i == 12'h3b4;
-  assign _0934_ = csr_addr_i == 12'h3b3;
-  assign _0935_ = csr_addr_i == 12'h3b2;
-  assign _0936_ = csr_addr_i == 12'h3b1;
-  assign _0937_ = csr_addr_i == 12'h3b0;
-  assign _0938_ = csr_addr_i == 12'h3a3;
-  assign _0939_ = csr_addr_i == 12'h3a2;
-  assign _0940_ = csr_addr_i == 12'h3a1;
-  assign _0941_ = csr_addr_i == 12'h3a0;
-  assign _0942_ = csr_addr_i == 12'h344;
-  assign _0943_ = csr_addr_i == 12'h343;
-  assign _0944_ = csr_addr_i == 12'h342;
-  assign _0945_ = csr_addr_i == 12'h341;
-  assign _0946_ = csr_addr_i == 12'h305;
-  assign _0947_ = csr_addr_i == 12'h340;
-  assign _0948_ = csr_addr_i == 12'h306;
-  assign _0949_ = csr_addr_i == 12'h304;
-  assign _0950_ = csr_addr_i == 12'h301;
-  assign _0951_ = csr_addr_i == 12'hf14;
-  assign _0952_ = csr_addr_i == 12'hf12;
-  assign _0953_ = _0090_ ? 32'd0 : 32'd0;
-  assign _0162_ = _0954_ ? _0953_ : 32'hxxxxxxxx;
-  assign _0954_ = csr_addr_i == 12'hbc2;
-  function [0:0] _4146_;
+  assign csr_rdata_o[30:22] = _3245_(9'h000, { 9'h000, hart_id_i[30:22], 9'h100, mie_q[14:6], 9'h000, mscratch_q[30:22], mtvec_q[30:22], mepc_q[30:22], _0024_[25:17], mtval_q[30:22], irq_fast_i[14:6], 180'h000000000000000000000000000000000000000000000, dcsr_q[30:22], depc_q[30:22], dscratch0_q[30:22], dscratch1_q[30:22], 9'h000, _0048_[30:22], _0053_[30:22], _0064_[62:54], _0074_[30:22], _0083_[62:54], 27'h0000000, _0161_[30:22], _0162_[30:22], _0163_[30:22] }, { _0763_, _0762_, _0761_, _0760_, _0759_, _0758_, _0757_, _0756_, _0755_, _0754_, _0753_, _0752_, _0751_, _0750_, _0749_, _0748_, _0747_, _0746_, _0745_, _0744_, _0743_, _0742_, _0741_, _0740_, _0739_, _0738_, _0737_, _0736_, _0735_, _0734_, _0733_, _0732_, _0731_, _0730_, _0729_, _0728_, _0727_, _0725_, _0723_, _0721_, _0719_, _0717_, _0716_, _0715_, _0714_, _0713_, _0712_ });
+  assign _0712_ = csr_addr_i == 12'hbc4;
+  assign _0713_ = csr_addr_i == 12'hbc2;
+  assign _0714_ = csr_addr_i == 12'hbc1;
+  assign _0715_ = csr_addr_i == 12'h7a2;
+  assign _0716_ = csr_addr_i == 12'h7a1;
+  assign _0717_ = csr_addr_i == 12'h7a0;
+  assign _0719_ = | _0718_;
+  assign _0718_[0] = csr_addr_i == 12'hc80;
+  assign _0718_[1] = csr_addr_i == 12'hc82;
+  assign _0718_[10] = csr_addr_i == 12'hc8b;
+  assign _0718_[11] = csr_addr_i == 12'hc8c;
+  assign _0718_[12] = csr_addr_i == 12'hc8d;
+  assign _0718_[13] = csr_addr_i == 12'hc8e;
+  assign _0718_[14] = csr_addr_i == 12'hc8f;
+  assign _0718_[15] = csr_addr_i == 12'hc90;
+  assign _0718_[16] = csr_addr_i == 12'hc91;
+  assign _0718_[17] = csr_addr_i == 12'hc92;
+  assign _0718_[18] = csr_addr_i == 12'hc93;
+  assign _0718_[19] = csr_addr_i == 12'hc94;
+  assign _0718_[2] = csr_addr_i == 12'hc83;
+  assign _0718_[20] = csr_addr_i == 12'hc95;
+  assign _0718_[21] = csr_addr_i == 12'hc96;
+  assign _0718_[22] = csr_addr_i == 12'hc97;
+  assign _0718_[23] = csr_addr_i == 12'hc98;
+  assign _0718_[24] = csr_addr_i == 12'hc99;
+  assign _0718_[25] = csr_addr_i == 12'hc9a;
+  assign _0718_[26] = csr_addr_i == 12'hc9b;
+  assign _0718_[27] = csr_addr_i == 12'hc9c;
+  assign _0718_[28] = csr_addr_i == 12'hc9d;
+  assign _0718_[29] = csr_addr_i == 12'hc9e;
+  assign _0718_[3] = csr_addr_i == 12'hc84;
+  assign _0718_[30] = csr_addr_i == 12'hc9f;
+  assign _0718_[4] = csr_addr_i == 12'hc85;
+  assign _0718_[5] = csr_addr_i == 12'hc86;
+  assign _0718_[6] = csr_addr_i == 12'hc87;
+  assign _0718_[7] = csr_addr_i == 12'hc88;
+  assign _0718_[8] = csr_addr_i == 12'hc89;
+  assign _0718_[9] = csr_addr_i == 12'hc8a;
+  assign _0721_ = | _0720_;
+  assign _0720_[0] = csr_addr_i == 12'hc00;
+  assign _0720_[1] = csr_addr_i == 12'hc02;
+  assign _0720_[10] = csr_addr_i == 12'hc0b;
+  assign _0720_[11] = csr_addr_i == 12'hc0c;
+  assign _0720_[12] = csr_addr_i == 12'hc0d;
+  assign _0720_[13] = csr_addr_i == 12'hc0e;
+  assign _0720_[14] = csr_addr_i == 12'hc0f;
+  assign _0720_[15] = csr_addr_i == 12'hc10;
+  assign _0720_[16] = csr_addr_i == 12'hc11;
+  assign _0720_[17] = csr_addr_i == 12'hc12;
+  assign _0720_[18] = csr_addr_i == 12'hc13;
+  assign _0720_[19] = csr_addr_i == 12'hc14;
+  assign _0720_[2] = csr_addr_i == 12'hc03;
+  assign _0720_[20] = csr_addr_i == 12'hc15;
+  assign _0720_[21] = csr_addr_i == 12'hc16;
+  assign _0720_[22] = csr_addr_i == 12'hc17;
+  assign _0720_[23] = csr_addr_i == 12'hc18;
+  assign _0720_[24] = csr_addr_i == 12'hc19;
+  assign _0720_[25] = csr_addr_i == 12'hc1a;
+  assign _0720_[26] = csr_addr_i == 12'hc1b;
+  assign _0720_[27] = csr_addr_i == 12'hc1c;
+  assign _0720_[28] = csr_addr_i == 12'hc1d;
+  assign _0720_[29] = csr_addr_i == 12'hc1e;
+  assign _0720_[3] = csr_addr_i == 12'hc04;
+  assign _0720_[30] = csr_addr_i == 12'hc1f;
+  assign _0720_[4] = csr_addr_i == 12'hc05;
+  assign _0720_[5] = csr_addr_i == 12'hc06;
+  assign _0720_[6] = csr_addr_i == 12'hc07;
+  assign _0720_[7] = csr_addr_i == 12'hc08;
+  assign _0720_[8] = csr_addr_i == 12'hc09;
+  assign _0720_[9] = csr_addr_i == 12'hc0a;
+  assign _0723_ = | _0722_;
+  assign _0722_[0] = csr_addr_i == 12'hb80;
+  assign _0722_[1] = csr_addr_i == 12'hb82;
+  assign _0722_[10] = csr_addr_i == 12'hb8b;
+  assign _0722_[11] = csr_addr_i == 12'hb8c;
+  assign _0722_[12] = csr_addr_i == 12'hb8d;
+  assign _0722_[13] = csr_addr_i == 12'hb8e;
+  assign _0722_[14] = csr_addr_i == 12'hb8f;
+  assign _0722_[15] = csr_addr_i == 12'hb90;
+  assign _0722_[16] = csr_addr_i == 12'hb91;
+  assign _0722_[17] = csr_addr_i == 12'hb92;
+  assign _0722_[18] = csr_addr_i == 12'hb93;
+  assign _0722_[19] = csr_addr_i == 12'hb94;
+  assign _0722_[2] = csr_addr_i == 12'hb83;
+  assign _0722_[20] = csr_addr_i == 12'hb95;
+  assign _0722_[21] = csr_addr_i == 12'hb96;
+  assign _0722_[22] = csr_addr_i == 12'hb97;
+  assign _0722_[23] = csr_addr_i == 12'hb98;
+  assign _0722_[24] = csr_addr_i == 12'hb99;
+  assign _0722_[25] = csr_addr_i == 12'hb9a;
+  assign _0722_[26] = csr_addr_i == 12'hb9b;
+  assign _0722_[27] = csr_addr_i == 12'hb9c;
+  assign _0722_[28] = csr_addr_i == 12'hb9d;
+  assign _0722_[29] = csr_addr_i == 12'hb9e;
+  assign _0722_[3] = csr_addr_i == 12'hb84;
+  assign _0722_[30] = csr_addr_i == 12'hb9f;
+  assign _0722_[4] = csr_addr_i == 12'hb85;
+  assign _0722_[5] = csr_addr_i == 12'hb86;
+  assign _0722_[6] = csr_addr_i == 12'hb87;
+  assign _0722_[7] = csr_addr_i == 12'hb88;
+  assign _0722_[8] = csr_addr_i == 12'hb89;
+  assign _0722_[9] = csr_addr_i == 12'hb8a;
+  assign _0725_ = | _0724_;
+  assign _0724_[0] = csr_addr_i == 12'hb00;
+  assign _0724_[1] = csr_addr_i == 12'hb02;
+  assign _0724_[10] = csr_addr_i == 12'hb0b;
+  assign _0724_[11] = csr_addr_i == 12'hb0c;
+  assign _0724_[12] = csr_addr_i == 12'hb0d;
+  assign _0724_[13] = csr_addr_i == 12'hb0e;
+  assign _0724_[14] = csr_addr_i == 12'hb0f;
+  assign _0724_[15] = csr_addr_i == 12'hb10;
+  assign _0724_[16] = csr_addr_i == 12'hb11;
+  assign _0724_[17] = csr_addr_i == 12'hb12;
+  assign _0724_[18] = csr_addr_i == 12'hb13;
+  assign _0724_[19] = csr_addr_i == 12'hb14;
+  assign _0724_[2] = csr_addr_i == 12'hb03;
+  assign _0724_[20] = csr_addr_i == 12'hb15;
+  assign _0724_[21] = csr_addr_i == 12'hb16;
+  assign _0724_[22] = csr_addr_i == 12'hb17;
+  assign _0724_[23] = csr_addr_i == 12'hb18;
+  assign _0724_[24] = csr_addr_i == 12'hb19;
+  assign _0724_[25] = csr_addr_i == 12'hb1a;
+  assign _0724_[26] = csr_addr_i == 12'hb1b;
+  assign _0724_[27] = csr_addr_i == 12'hb1c;
+  assign _0724_[28] = csr_addr_i == 12'hb1d;
+  assign _0724_[29] = csr_addr_i == 12'hb1e;
+  assign _0724_[3] = csr_addr_i == 12'hb04;
+  assign _0724_[30] = csr_addr_i == 12'hb1f;
+  assign _0724_[4] = csr_addr_i == 12'hb05;
+  assign _0724_[5] = csr_addr_i == 12'hb06;
+  assign _0724_[6] = csr_addr_i == 12'hb07;
+  assign _0724_[7] = csr_addr_i == 12'hb08;
+  assign _0724_[8] = csr_addr_i == 12'hb09;
+  assign _0724_[9] = csr_addr_i == 12'hb0a;
+  assign _0727_ = | _0726_;
+  assign _0726_[0] = csr_addr_i == 12'h323;
+  assign _0726_[1] = csr_addr_i == 12'h324;
+  assign _0726_[10] = csr_addr_i == 12'h32d;
+  assign _0726_[11] = csr_addr_i == 12'h32e;
+  assign _0726_[12] = csr_addr_i == 12'h32f;
+  assign _0726_[13] = csr_addr_i == 12'h330;
+  assign _0726_[14] = csr_addr_i == 12'h331;
+  assign _0726_[15] = csr_addr_i == 12'h332;
+  assign _0726_[16] = csr_addr_i == 12'h333;
+  assign _0726_[17] = csr_addr_i == 12'h334;
+  assign _0726_[18] = csr_addr_i == 12'h335;
+  assign _0726_[19] = csr_addr_i == 12'h336;
+  assign _0726_[2] = csr_addr_i == 12'h325;
+  assign _0726_[20] = csr_addr_i == 12'h337;
+  assign _0726_[21] = csr_addr_i == 12'h338;
+  assign _0726_[22] = csr_addr_i == 12'h339;
+  assign _0726_[23] = csr_addr_i == 12'h33a;
+  assign _0726_[24] = csr_addr_i == 12'h33b;
+  assign _0726_[25] = csr_addr_i == 12'h33c;
+  assign _0726_[26] = csr_addr_i == 12'h33d;
+  assign _0726_[27] = csr_addr_i == 12'h33e;
+  assign _0726_[28] = csr_addr_i == 12'h33f;
+  assign _0726_[3] = csr_addr_i == 12'h326;
+  assign _0726_[4] = csr_addr_i == 12'h327;
+  assign _0726_[5] = csr_addr_i == 12'h328;
+  assign _0726_[6] = csr_addr_i == 12'h329;
+  assign _0726_[7] = csr_addr_i == 12'h32a;
+  assign _0726_[8] = csr_addr_i == 12'h32b;
+  assign _0726_[9] = csr_addr_i == 12'h32c;
+  assign _0728_ = csr_addr_i == 12'h320;
+  assign _0729_ = csr_addr_i == 12'h7b3;
+  assign _0730_ = csr_addr_i == 12'h7b2;
+  assign _0731_ = csr_addr_i == 12'h7b1;
+  assign _0732_ = csr_addr_i == 12'h7b0;
+  assign _0733_ = csr_addr_i == 12'h3bf;
+  assign _0734_ = csr_addr_i == 12'h3be;
+  assign _0735_ = csr_addr_i == 12'h3bd;
+  assign _0736_ = csr_addr_i == 12'h3bc;
+  assign _0737_ = csr_addr_i == 12'h3bb;
+  assign _0738_ = csr_addr_i == 12'h3ba;
+  assign _0739_ = csr_addr_i == 12'h3b9;
+  assign _0740_ = csr_addr_i == 12'h3b8;
+  assign _0741_ = csr_addr_i == 12'h3b7;
+  assign _0742_ = csr_addr_i == 12'h3b6;
+  assign _0743_ = csr_addr_i == 12'h3b5;
+  assign _0744_ = csr_addr_i == 12'h3b4;
+  assign _0745_ = csr_addr_i == 12'h3b3;
+  assign _0746_ = csr_addr_i == 12'h3b2;
+  assign _0747_ = csr_addr_i == 12'h3b1;
+  assign _0748_ = csr_addr_i == 12'h3b0;
+  assign _0749_ = csr_addr_i == 12'h3a3;
+  assign _0750_ = csr_addr_i == 12'h3a2;
+  assign _0751_ = csr_addr_i == 12'h3a1;
+  assign _0752_ = csr_addr_i == 12'h3a0;
+  assign _0753_ = csr_addr_i == 12'h344;
+  assign _0754_ = csr_addr_i == 12'h343;
+  assign _0755_ = csr_addr_i == 12'h342;
+  assign _0756_ = csr_addr_i == 12'h341;
+  assign _0757_ = csr_addr_i == 12'h305;
+  assign _0758_ = csr_addr_i == 12'h340;
+  assign _0759_ = csr_addr_i == 12'h306;
+  assign _0760_ = csr_addr_i == 12'h304;
+  assign _0761_ = csr_addr_i == 12'h301;
+  assign _0762_ = csr_addr_i == 12'hf14;
+  assign _0763_ = csr_addr_i == 12'hf12;
+  assign _0764_ = _0090_ ? 32'd0 : 32'd0;
+  assign _0162_ = _0765_ ? _0764_ : 32'hxxxxxxxx;
+  assign _0765_ = csr_addr_i == 12'hbc2;
+  function [0:0] _3449_;
     input [0:0] a;
     input [47:0] b;
     input [47:0] s;
     casez (s) // synopsys parallel_case
       48'b???????????????????????????????????????????????1:
-        _4146_ = b[0:0];
+        _3449_ = b[0:0];
       48'b??????????????????????????????????????????????1?:
-        _4146_ = b[1:1];
+        _3449_ = b[1:1];
       48'b?????????????????????????????????????????????1??:
-        _4146_ = b[2:2];
+        _3449_ = b[2:2];
       48'b????????????????????????????????????????????1???:
-        _4146_ = b[3:3];
+        _3449_ = b[3:3];
       48'b???????????????????????????????????????????1????:
-        _4146_ = b[4:4];
+        _3449_ = b[4:4];
       48'b??????????????????????????????????????????1?????:
-        _4146_ = b[5:5];
+        _3449_ = b[5:5];
       48'b?????????????????????????????????????????1??????:
-        _4146_ = b[6:6];
+        _3449_ = b[6:6];
       48'b????????????????????????????????????????1???????:
-        _4146_ = b[7:7];
+        _3449_ = b[7:7];
       48'b???????????????????????????????????????1????????:
-        _4146_ = b[8:8];
+        _3449_ = b[8:8];
       48'b??????????????????????????????????????1?????????:
-        _4146_ = b[9:9];
+        _3449_ = b[9:9];
       48'b?????????????????????????????????????1??????????:
-        _4146_ = b[10:10];
+        _3449_ = b[10:10];
       48'b????????????????????????????????????1???????????:
-        _4146_ = b[11:11];
+        _3449_ = b[11:11];
       48'b???????????????????????????????????1????????????:
-        _4146_ = b[12:12];
+        _3449_ = b[12:12];
       48'b??????????????????????????????????1?????????????:
-        _4146_ = b[13:13];
+        _3449_ = b[13:13];
       48'b?????????????????????????????????1??????????????:
-        _4146_ = b[14:14];
+        _3449_ = b[14:14];
       48'b????????????????????????????????1???????????????:
-        _4146_ = b[15:15];
+        _3449_ = b[15:15];
       48'b???????????????????????????????1????????????????:
-        _4146_ = b[16:16];
+        _3449_ = b[16:16];
       48'b??????????????????????????????1?????????????????:
-        _4146_ = b[17:17];
+        _3449_ = b[17:17];
       48'b?????????????????????????????1??????????????????:
-        _4146_ = b[18:18];
+        _3449_ = b[18:18];
       48'b????????????????????????????1???????????????????:
-        _4146_ = b[19:19];
+        _3449_ = b[19:19];
       48'b???????????????????????????1????????????????????:
-        _4146_ = b[20:20];
+        _3449_ = b[20:20];
       48'b??????????????????????????1?????????????????????:
-        _4146_ = b[21:21];
+        _3449_ = b[21:21];
       48'b?????????????????????????1??????????????????????:
-        _4146_ = b[22:22];
+        _3449_ = b[22:22];
       48'b????????????????????????1???????????????????????:
-        _4146_ = b[23:23];
+        _3449_ = b[23:23];
       48'b???????????????????????1????????????????????????:
-        _4146_ = b[24:24];
+        _3449_ = b[24:24];
       48'b??????????????????????1?????????????????????????:
-        _4146_ = b[25:25];
+        _3449_ = b[25:25];
       48'b?????????????????????1??????????????????????????:
-        _4146_ = b[26:26];
+        _3449_ = b[26:26];
       48'b????????????????????1???????????????????????????:
-        _4146_ = b[27:27];
+        _3449_ = b[27:27];
       48'b???????????????????1????????????????????????????:
-        _4146_ = b[28:28];
+        _3449_ = b[28:28];
       48'b??????????????????1?????????????????????????????:
-        _4146_ = b[29:29];
+        _3449_ = b[29:29];
       48'b?????????????????1??????????????????????????????:
-        _4146_ = b[30:30];
+        _3449_ = b[30:30];
       48'b????????????????1???????????????????????????????:
-        _4146_ = b[31:31];
+        _3449_ = b[31:31];
       48'b???????????????1????????????????????????????????:
-        _4146_ = b[32:32];
+        _3449_ = b[32:32];
       48'b??????????????1?????????????????????????????????:
-        _4146_ = b[33:33];
+        _3449_ = b[33:33];
       48'b?????????????1??????????????????????????????????:
-        _4146_ = b[34:34];
+        _3449_ = b[34:34];
       48'b????????????1???????????????????????????????????:
-        _4146_ = b[35:35];
+        _3449_ = b[35:35];
       48'b???????????1????????????????????????????????????:
-        _4146_ = b[36:36];
+        _3449_ = b[36:36];
       48'b??????????1?????????????????????????????????????:
-        _4146_ = b[37:37];
+        _3449_ = b[37:37];
       48'b?????????1??????????????????????????????????????:
-        _4146_ = b[38:38];
+        _3449_ = b[38:38];
       48'b????????1???????????????????????????????????????:
-        _4146_ = b[39:39];
+        _3449_ = b[39:39];
       48'b???????1????????????????????????????????????????:
-        _4146_ = b[40:40];
+        _3449_ = b[40:40];
       48'b??????1?????????????????????????????????????????:
-        _4146_ = b[41:41];
+        _3449_ = b[41:41];
       48'b?????1??????????????????????????????????????????:
-        _4146_ = b[42:42];
+        _3449_ = b[42:42];
       48'b????1???????????????????????????????????????????:
-        _4146_ = b[43:43];
+        _3449_ = b[43:43];
       48'b???1????????????????????????????????????????????:
-        _4146_ = b[44:44];
+        _3449_ = b[44:44];
       48'b??1?????????????????????????????????????????????:
-        _4146_ = b[45:45];
+        _3449_ = b[45:45];
       48'b?1??????????????????????????????????????????????:
-        _4146_ = b[46:46];
+        _3449_ = b[46:46];
       48'b1???????????????????????????????????????????????:
-        _4146_ = b[47:47];
+        _3449_ = b[47:47];
       default:
-        _4146_ = a;
+        _3449_ = a;
     endcase
   endfunction
-  assign csr_rdata_o[21] = _4146_(1'h0, { 1'h0, hart_id_i[21], mstatus_q[0], 1'h0, mie_q[5], 1'h0, mscratch_q[21], mtvec_q[21], mepc_q[21], _0024_[16], mtval_q[21], irq_fast_i[5], 20'h00000, dcsr_q[21], depc_q[21], dscratch0_q[21], dscratch1_q[21], 1'h0, _0048_[21], _0053_[21], _0064_[53], _0074_[21], _0083_[53], 3'h0, _0161_[21], _0162_[21], _0163_[21] }, { _1007_, _1006_, _1005_, _1004_, _1003_, _1002_, _1001_, _1000_, _0999_, _0998_, _0997_, _0996_, _0995_, _0994_, _0993_, _0992_, _0991_, _0990_, _0989_, _0988_, _0987_, _0986_, _0985_, _0984_, _0983_, _0982_, _0981_, _0980_, _0979_, _0978_, _0977_, _0976_, _0975_, _0974_, _0973_, _0972_, _0971_, _0970_, _0968_, _0966_, _0964_, _0962_, _0960_, _0959_, _0958_, _0957_, _0956_, _0955_ });
-  assign _0955_ = csr_addr_i == 12'hbc4;
-  assign _0956_ = csr_addr_i == 12'hbc2;
-  assign _0957_ = csr_addr_i == 12'hbc1;
-  assign _0958_ = csr_addr_i == 12'h7a2;
-  assign _0959_ = csr_addr_i == 12'h7a1;
-  assign _0960_ = csr_addr_i == 12'h7a0;
-  assign _0962_ = | _0961_;
-  assign _0961_[0] = csr_addr_i == 12'hc80;
-  assign _0961_[1] = csr_addr_i == 12'hc82;
-  assign _0961_[10] = csr_addr_i == 12'hc8b;
-  assign _0961_[11] = csr_addr_i == 12'hc8c;
-  assign _0961_[12] = csr_addr_i == 12'hc8d;
-  assign _0961_[13] = csr_addr_i == 12'hc8e;
-  assign _0961_[14] = csr_addr_i == 12'hc8f;
-  assign _0961_[15] = csr_addr_i == 12'hc90;
-  assign _0961_[16] = csr_addr_i == 12'hc91;
-  assign _0961_[17] = csr_addr_i == 12'hc92;
-  assign _0961_[18] = csr_addr_i == 12'hc93;
-  assign _0961_[19] = csr_addr_i == 12'hc94;
-  assign _0961_[2] = csr_addr_i == 12'hc83;
-  assign _0961_[20] = csr_addr_i == 12'hc95;
-  assign _0961_[21] = csr_addr_i == 12'hc96;
-  assign _0961_[22] = csr_addr_i == 12'hc97;
-  assign _0961_[23] = csr_addr_i == 12'hc98;
-  assign _0961_[24] = csr_addr_i == 12'hc99;
-  assign _0961_[25] = csr_addr_i == 12'hc9a;
-  assign _0961_[26] = csr_addr_i == 12'hc9b;
-  assign _0961_[27] = csr_addr_i == 12'hc9c;
-  assign _0961_[28] = csr_addr_i == 12'hc9d;
-  assign _0961_[29] = csr_addr_i == 12'hc9e;
-  assign _0961_[3] = csr_addr_i == 12'hc84;
-  assign _0961_[30] = csr_addr_i == 12'hc9f;
-  assign _0961_[4] = csr_addr_i == 12'hc85;
-  assign _0961_[5] = csr_addr_i == 12'hc86;
-  assign _0961_[6] = csr_addr_i == 12'hc87;
-  assign _0961_[7] = csr_addr_i == 12'hc88;
-  assign _0961_[8] = csr_addr_i == 12'hc89;
-  assign _0961_[9] = csr_addr_i == 12'hc8a;
-  assign _0964_ = | _0963_;
-  assign _0963_[0] = csr_addr_i == 12'hc00;
-  assign _0963_[1] = csr_addr_i == 12'hc02;
-  assign _0963_[10] = csr_addr_i == 12'hc0b;
-  assign _0963_[11] = csr_addr_i == 12'hc0c;
-  assign _0963_[12] = csr_addr_i == 12'hc0d;
-  assign _0963_[13] = csr_addr_i == 12'hc0e;
-  assign _0963_[14] = csr_addr_i == 12'hc0f;
-  assign _0963_[15] = csr_addr_i == 12'hc10;
-  assign _0963_[16] = csr_addr_i == 12'hc11;
-  assign _0963_[17] = csr_addr_i == 12'hc12;
-  assign _0963_[18] = csr_addr_i == 12'hc13;
-  assign _0963_[19] = csr_addr_i == 12'hc14;
-  assign _0963_[2] = csr_addr_i == 12'hc03;
-  assign _0963_[20] = csr_addr_i == 12'hc15;
-  assign _0963_[21] = csr_addr_i == 12'hc16;
-  assign _0963_[22] = csr_addr_i == 12'hc17;
-  assign _0963_[23] = csr_addr_i == 12'hc18;
-  assign _0963_[24] = csr_addr_i == 12'hc19;
-  assign _0963_[25] = csr_addr_i == 12'hc1a;
-  assign _0963_[26] = csr_addr_i == 12'hc1b;
-  assign _0963_[27] = csr_addr_i == 12'hc1c;
-  assign _0963_[28] = csr_addr_i == 12'hc1d;
-  assign _0963_[29] = csr_addr_i == 12'hc1e;
-  assign _0963_[3] = csr_addr_i == 12'hc04;
-  assign _0963_[30] = csr_addr_i == 12'hc1f;
-  assign _0963_[4] = csr_addr_i == 12'hc05;
-  assign _0963_[5] = csr_addr_i == 12'hc06;
-  assign _0963_[6] = csr_addr_i == 12'hc07;
-  assign _0963_[7] = csr_addr_i == 12'hc08;
-  assign _0963_[8] = csr_addr_i == 12'hc09;
-  assign _0963_[9] = csr_addr_i == 12'hc0a;
-  assign _0966_ = | _0965_;
-  assign _0965_[0] = csr_addr_i == 12'hb80;
-  assign _0965_[1] = csr_addr_i == 12'hb82;
-  assign _0965_[10] = csr_addr_i == 12'hb8b;
-  assign _0965_[11] = csr_addr_i == 12'hb8c;
-  assign _0965_[12] = csr_addr_i == 12'hb8d;
-  assign _0965_[13] = csr_addr_i == 12'hb8e;
-  assign _0965_[14] = csr_addr_i == 12'hb8f;
-  assign _0965_[15] = csr_addr_i == 12'hb90;
-  assign _0965_[16] = csr_addr_i == 12'hb91;
-  assign _0965_[17] = csr_addr_i == 12'hb92;
-  assign _0965_[18] = csr_addr_i == 12'hb93;
-  assign _0965_[19] = csr_addr_i == 12'hb94;
-  assign _0965_[2] = csr_addr_i == 12'hb83;
-  assign _0965_[20] = csr_addr_i == 12'hb95;
-  assign _0965_[21] = csr_addr_i == 12'hb96;
-  assign _0965_[22] = csr_addr_i == 12'hb97;
-  assign _0965_[23] = csr_addr_i == 12'hb98;
-  assign _0965_[24] = csr_addr_i == 12'hb99;
-  assign _0965_[25] = csr_addr_i == 12'hb9a;
-  assign _0965_[26] = csr_addr_i == 12'hb9b;
-  assign _0965_[27] = csr_addr_i == 12'hb9c;
-  assign _0965_[28] = csr_addr_i == 12'hb9d;
-  assign _0965_[29] = csr_addr_i == 12'hb9e;
-  assign _0965_[3] = csr_addr_i == 12'hb84;
-  assign _0965_[30] = csr_addr_i == 12'hb9f;
-  assign _0965_[4] = csr_addr_i == 12'hb85;
-  assign _0965_[5] = csr_addr_i == 12'hb86;
-  assign _0965_[6] = csr_addr_i == 12'hb87;
-  assign _0965_[7] = csr_addr_i == 12'hb88;
-  assign _0965_[8] = csr_addr_i == 12'hb89;
-  assign _0965_[9] = csr_addr_i == 12'hb8a;
-  assign _0968_ = | _0967_;
-  assign _0967_[0] = csr_addr_i == 12'hb00;
-  assign _0967_[1] = csr_addr_i == 12'hb02;
-  assign _0967_[10] = csr_addr_i == 12'hb0b;
-  assign _0967_[11] = csr_addr_i == 12'hb0c;
-  assign _0967_[12] = csr_addr_i == 12'hb0d;
-  assign _0967_[13] = csr_addr_i == 12'hb0e;
-  assign _0967_[14] = csr_addr_i == 12'hb0f;
-  assign _0967_[15] = csr_addr_i == 12'hb10;
-  assign _0967_[16] = csr_addr_i == 12'hb11;
-  assign _0967_[17] = csr_addr_i == 12'hb12;
-  assign _0967_[18] = csr_addr_i == 12'hb13;
-  assign _0967_[19] = csr_addr_i == 12'hb14;
-  assign _0967_[2] = csr_addr_i == 12'hb03;
-  assign _0967_[20] = csr_addr_i == 12'hb15;
-  assign _0967_[21] = csr_addr_i == 12'hb16;
-  assign _0967_[22] = csr_addr_i == 12'hb17;
-  assign _0967_[23] = csr_addr_i == 12'hb18;
-  assign _0967_[24] = csr_addr_i == 12'hb19;
-  assign _0967_[25] = csr_addr_i == 12'hb1a;
-  assign _0967_[26] = csr_addr_i == 12'hb1b;
-  assign _0967_[27] = csr_addr_i == 12'hb1c;
-  assign _0967_[28] = csr_addr_i == 12'hb1d;
-  assign _0967_[29] = csr_addr_i == 12'hb1e;
-  assign _0967_[3] = csr_addr_i == 12'hb04;
-  assign _0967_[30] = csr_addr_i == 12'hb1f;
-  assign _0967_[4] = csr_addr_i == 12'hb05;
-  assign _0967_[5] = csr_addr_i == 12'hb06;
-  assign _0967_[6] = csr_addr_i == 12'hb07;
-  assign _0967_[7] = csr_addr_i == 12'hb08;
-  assign _0967_[8] = csr_addr_i == 12'hb09;
-  assign _0967_[9] = csr_addr_i == 12'hb0a;
-  assign _0970_ = | _0969_;
-  assign _0969_[0] = csr_addr_i == 12'h323;
-  assign _0969_[1] = csr_addr_i == 12'h324;
-  assign _0969_[10] = csr_addr_i == 12'h32d;
-  assign _0969_[11] = csr_addr_i == 12'h32e;
-  assign _0969_[12] = csr_addr_i == 12'h32f;
-  assign _0969_[13] = csr_addr_i == 12'h330;
-  assign _0969_[14] = csr_addr_i == 12'h331;
-  assign _0969_[15] = csr_addr_i == 12'h332;
-  assign _0969_[16] = csr_addr_i == 12'h333;
-  assign _0969_[17] = csr_addr_i == 12'h334;
-  assign _0969_[18] = csr_addr_i == 12'h335;
-  assign _0969_[19] = csr_addr_i == 12'h336;
-  assign _0969_[2] = csr_addr_i == 12'h325;
-  assign _0969_[20] = csr_addr_i == 12'h337;
-  assign _0969_[21] = csr_addr_i == 12'h338;
-  assign _0969_[22] = csr_addr_i == 12'h339;
-  assign _0969_[23] = csr_addr_i == 12'h33a;
-  assign _0969_[24] = csr_addr_i == 12'h33b;
-  assign _0969_[25] = csr_addr_i == 12'h33c;
-  assign _0969_[26] = csr_addr_i == 12'h33d;
-  assign _0969_[27] = csr_addr_i == 12'h33e;
-  assign _0969_[28] = csr_addr_i == 12'h33f;
-  assign _0969_[3] = csr_addr_i == 12'h326;
-  assign _0969_[4] = csr_addr_i == 12'h327;
-  assign _0969_[5] = csr_addr_i == 12'h328;
-  assign _0969_[6] = csr_addr_i == 12'h329;
-  assign _0969_[7] = csr_addr_i == 12'h32a;
-  assign _0969_[8] = csr_addr_i == 12'h32b;
-  assign _0969_[9] = csr_addr_i == 12'h32c;
-  assign _0971_ = csr_addr_i == 12'h320;
-  assign _0972_ = csr_addr_i == 12'h7b3;
-  assign _0973_ = csr_addr_i == 12'h7b2;
-  assign _0974_ = csr_addr_i == 12'h7b1;
-  assign _0975_ = csr_addr_i == 12'h7b0;
-  assign _0976_ = csr_addr_i == 12'h3bf;
-  assign _0977_ = csr_addr_i == 12'h3be;
-  assign _0978_ = csr_addr_i == 12'h3bd;
-  assign _0979_ = csr_addr_i == 12'h3bc;
-  assign _0980_ = csr_addr_i == 12'h3bb;
-  assign _0981_ = csr_addr_i == 12'h3ba;
-  assign _0982_ = csr_addr_i == 12'h3b9;
-  assign _0983_ = csr_addr_i == 12'h3b8;
-  assign _0984_ = csr_addr_i == 12'h3b7;
-  assign _0985_ = csr_addr_i == 12'h3b6;
-  assign _0986_ = csr_addr_i == 12'h3b5;
-  assign _0987_ = csr_addr_i == 12'h3b4;
-  assign _0988_ = csr_addr_i == 12'h3b3;
-  assign _0989_ = csr_addr_i == 12'h3b2;
-  assign _0990_ = csr_addr_i == 12'h3b1;
-  assign _0991_ = csr_addr_i == 12'h3b0;
-  assign _0992_ = csr_addr_i == 12'h3a3;
-  assign _0993_ = csr_addr_i == 12'h3a2;
-  assign _0994_ = csr_addr_i == 12'h3a1;
-  assign _0995_ = csr_addr_i == 12'h3a0;
-  assign _0996_ = csr_addr_i == 12'h344;
-  assign _0997_ = csr_addr_i == 12'h343;
-  assign _0998_ = csr_addr_i == 12'h342;
-  assign _0999_ = csr_addr_i == 12'h341;
-  assign _1000_ = csr_addr_i == 12'h305;
-  assign _1001_ = csr_addr_i == 12'h340;
-  assign _1002_ = csr_addr_i == 12'h306;
-  assign _1003_ = csr_addr_i == 12'h304;
-  assign _1004_ = csr_addr_i == 12'h301;
-  assign _1005_ = csr_addr_i == 12'h300;
-  assign _1006_ = csr_addr_i == 12'hf14;
-  assign _1007_ = csr_addr_i == 12'hf12;
-  assign _1008_ = _0089_ ? 32'd0 : 32'd0;
-  assign _0161_ = _1009_ ? _1008_ : 32'hxxxxxxxx;
-  assign _1009_ = csr_addr_i == 12'hbc1;
-  function [2:0] _4351_;
+  assign csr_rdata_o[21] = _3449_(1'h0, { 1'h0, hart_id_i[21], mstatus_q[0], 1'h0, mie_q[5], 1'h0, mscratch_q[21], mtvec_q[21], mepc_q[21], _0024_[16], mtval_q[21], irq_fast_i[5], 20'h00000, dcsr_q[21], depc_q[21], dscratch0_q[21], dscratch1_q[21], 1'h0, _0048_[21], _0053_[21], _0064_[53], _0074_[21], _0083_[53], 3'h0, _0161_[21], _0162_[21], _0163_[21] }, { _0818_, _0817_, _0816_, _0815_, _0814_, _0813_, _0812_, _0811_, _0810_, _0809_, _0808_, _0807_, _0806_, _0805_, _0804_, _0803_, _0802_, _0801_, _0800_, _0799_, _0798_, _0797_, _0796_, _0795_, _0794_, _0793_, _0792_, _0791_, _0790_, _0789_, _0788_, _0787_, _0786_, _0785_, _0784_, _0783_, _0782_, _0781_, _0779_, _0777_, _0775_, _0773_, _0771_, _0770_, _0769_, _0768_, _0767_, _0766_ });
+  assign _0766_ = csr_addr_i == 12'hbc4;
+  assign _0767_ = csr_addr_i == 12'hbc2;
+  assign _0768_ = csr_addr_i == 12'hbc1;
+  assign _0769_ = csr_addr_i == 12'h7a2;
+  assign _0770_ = csr_addr_i == 12'h7a1;
+  assign _0771_ = csr_addr_i == 12'h7a0;
+  assign _0773_ = | _0772_;
+  assign _0772_[0] = csr_addr_i == 12'hc80;
+  assign _0772_[1] = csr_addr_i == 12'hc82;
+  assign _0772_[10] = csr_addr_i == 12'hc8b;
+  assign _0772_[11] = csr_addr_i == 12'hc8c;
+  assign _0772_[12] = csr_addr_i == 12'hc8d;
+  assign _0772_[13] = csr_addr_i == 12'hc8e;
+  assign _0772_[14] = csr_addr_i == 12'hc8f;
+  assign _0772_[15] = csr_addr_i == 12'hc90;
+  assign _0772_[16] = csr_addr_i == 12'hc91;
+  assign _0772_[17] = csr_addr_i == 12'hc92;
+  assign _0772_[18] = csr_addr_i == 12'hc93;
+  assign _0772_[19] = csr_addr_i == 12'hc94;
+  assign _0772_[2] = csr_addr_i == 12'hc83;
+  assign _0772_[20] = csr_addr_i == 12'hc95;
+  assign _0772_[21] = csr_addr_i == 12'hc96;
+  assign _0772_[22] = csr_addr_i == 12'hc97;
+  assign _0772_[23] = csr_addr_i == 12'hc98;
+  assign _0772_[24] = csr_addr_i == 12'hc99;
+  assign _0772_[25] = csr_addr_i == 12'hc9a;
+  assign _0772_[26] = csr_addr_i == 12'hc9b;
+  assign _0772_[27] = csr_addr_i == 12'hc9c;
+  assign _0772_[28] = csr_addr_i == 12'hc9d;
+  assign _0772_[29] = csr_addr_i == 12'hc9e;
+  assign _0772_[3] = csr_addr_i == 12'hc84;
+  assign _0772_[30] = csr_addr_i == 12'hc9f;
+  assign _0772_[4] = csr_addr_i == 12'hc85;
+  assign _0772_[5] = csr_addr_i == 12'hc86;
+  assign _0772_[6] = csr_addr_i == 12'hc87;
+  assign _0772_[7] = csr_addr_i == 12'hc88;
+  assign _0772_[8] = csr_addr_i == 12'hc89;
+  assign _0772_[9] = csr_addr_i == 12'hc8a;
+  assign _0775_ = | _0774_;
+  assign _0774_[0] = csr_addr_i == 12'hc00;
+  assign _0774_[1] = csr_addr_i == 12'hc02;
+  assign _0774_[10] = csr_addr_i == 12'hc0b;
+  assign _0774_[11] = csr_addr_i == 12'hc0c;
+  assign _0774_[12] = csr_addr_i == 12'hc0d;
+  assign _0774_[13] = csr_addr_i == 12'hc0e;
+  assign _0774_[14] = csr_addr_i == 12'hc0f;
+  assign _0774_[15] = csr_addr_i == 12'hc10;
+  assign _0774_[16] = csr_addr_i == 12'hc11;
+  assign _0774_[17] = csr_addr_i == 12'hc12;
+  assign _0774_[18] = csr_addr_i == 12'hc13;
+  assign _0774_[19] = csr_addr_i == 12'hc14;
+  assign _0774_[2] = csr_addr_i == 12'hc03;
+  assign _0774_[20] = csr_addr_i == 12'hc15;
+  assign _0774_[21] = csr_addr_i == 12'hc16;
+  assign _0774_[22] = csr_addr_i == 12'hc17;
+  assign _0774_[23] = csr_addr_i == 12'hc18;
+  assign _0774_[24] = csr_addr_i == 12'hc19;
+  assign _0774_[25] = csr_addr_i == 12'hc1a;
+  assign _0774_[26] = csr_addr_i == 12'hc1b;
+  assign _0774_[27] = csr_addr_i == 12'hc1c;
+  assign _0774_[28] = csr_addr_i == 12'hc1d;
+  assign _0774_[29] = csr_addr_i == 12'hc1e;
+  assign _0774_[3] = csr_addr_i == 12'hc04;
+  assign _0774_[30] = csr_addr_i == 12'hc1f;
+  assign _0774_[4] = csr_addr_i == 12'hc05;
+  assign _0774_[5] = csr_addr_i == 12'hc06;
+  assign _0774_[6] = csr_addr_i == 12'hc07;
+  assign _0774_[7] = csr_addr_i == 12'hc08;
+  assign _0774_[8] = csr_addr_i == 12'hc09;
+  assign _0774_[9] = csr_addr_i == 12'hc0a;
+  assign _0777_ = | _0776_;
+  assign _0776_[0] = csr_addr_i == 12'hb80;
+  assign _0776_[1] = csr_addr_i == 12'hb82;
+  assign _0776_[10] = csr_addr_i == 12'hb8b;
+  assign _0776_[11] = csr_addr_i == 12'hb8c;
+  assign _0776_[12] = csr_addr_i == 12'hb8d;
+  assign _0776_[13] = csr_addr_i == 12'hb8e;
+  assign _0776_[14] = csr_addr_i == 12'hb8f;
+  assign _0776_[15] = csr_addr_i == 12'hb90;
+  assign _0776_[16] = csr_addr_i == 12'hb91;
+  assign _0776_[17] = csr_addr_i == 12'hb92;
+  assign _0776_[18] = csr_addr_i == 12'hb93;
+  assign _0776_[19] = csr_addr_i == 12'hb94;
+  assign _0776_[2] = csr_addr_i == 12'hb83;
+  assign _0776_[20] = csr_addr_i == 12'hb95;
+  assign _0776_[21] = csr_addr_i == 12'hb96;
+  assign _0776_[22] = csr_addr_i == 12'hb97;
+  assign _0776_[23] = csr_addr_i == 12'hb98;
+  assign _0776_[24] = csr_addr_i == 12'hb99;
+  assign _0776_[25] = csr_addr_i == 12'hb9a;
+  assign _0776_[26] = csr_addr_i == 12'hb9b;
+  assign _0776_[27] = csr_addr_i == 12'hb9c;
+  assign _0776_[28] = csr_addr_i == 12'hb9d;
+  assign _0776_[29] = csr_addr_i == 12'hb9e;
+  assign _0776_[3] = csr_addr_i == 12'hb84;
+  assign _0776_[30] = csr_addr_i == 12'hb9f;
+  assign _0776_[4] = csr_addr_i == 12'hb85;
+  assign _0776_[5] = csr_addr_i == 12'hb86;
+  assign _0776_[6] = csr_addr_i == 12'hb87;
+  assign _0776_[7] = csr_addr_i == 12'hb88;
+  assign _0776_[8] = csr_addr_i == 12'hb89;
+  assign _0776_[9] = csr_addr_i == 12'hb8a;
+  assign _0779_ = | _0778_;
+  assign _0778_[0] = csr_addr_i == 12'hb00;
+  assign _0778_[1] = csr_addr_i == 12'hb02;
+  assign _0778_[10] = csr_addr_i == 12'hb0b;
+  assign _0778_[11] = csr_addr_i == 12'hb0c;
+  assign _0778_[12] = csr_addr_i == 12'hb0d;
+  assign _0778_[13] = csr_addr_i == 12'hb0e;
+  assign _0778_[14] = csr_addr_i == 12'hb0f;
+  assign _0778_[15] = csr_addr_i == 12'hb10;
+  assign _0778_[16] = csr_addr_i == 12'hb11;
+  assign _0778_[17] = csr_addr_i == 12'hb12;
+  assign _0778_[18] = csr_addr_i == 12'hb13;
+  assign _0778_[19] = csr_addr_i == 12'hb14;
+  assign _0778_[2] = csr_addr_i == 12'hb03;
+  assign _0778_[20] = csr_addr_i == 12'hb15;
+  assign _0778_[21] = csr_addr_i == 12'hb16;
+  assign _0778_[22] = csr_addr_i == 12'hb17;
+  assign _0778_[23] = csr_addr_i == 12'hb18;
+  assign _0778_[24] = csr_addr_i == 12'hb19;
+  assign _0778_[25] = csr_addr_i == 12'hb1a;
+  assign _0778_[26] = csr_addr_i == 12'hb1b;
+  assign _0778_[27] = csr_addr_i == 12'hb1c;
+  assign _0778_[28] = csr_addr_i == 12'hb1d;
+  assign _0778_[29] = csr_addr_i == 12'hb1e;
+  assign _0778_[3] = csr_addr_i == 12'hb04;
+  assign _0778_[30] = csr_addr_i == 12'hb1f;
+  assign _0778_[4] = csr_addr_i == 12'hb05;
+  assign _0778_[5] = csr_addr_i == 12'hb06;
+  assign _0778_[6] = csr_addr_i == 12'hb07;
+  assign _0778_[7] = csr_addr_i == 12'hb08;
+  assign _0778_[8] = csr_addr_i == 12'hb09;
+  assign _0778_[9] = csr_addr_i == 12'hb0a;
+  assign _0781_ = | _0780_;
+  assign _0780_[0] = csr_addr_i == 12'h323;
+  assign _0780_[1] = csr_addr_i == 12'h324;
+  assign _0780_[10] = csr_addr_i == 12'h32d;
+  assign _0780_[11] = csr_addr_i == 12'h32e;
+  assign _0780_[12] = csr_addr_i == 12'h32f;
+  assign _0780_[13] = csr_addr_i == 12'h330;
+  assign _0780_[14] = csr_addr_i == 12'h331;
+  assign _0780_[15] = csr_addr_i == 12'h332;
+  assign _0780_[16] = csr_addr_i == 12'h333;
+  assign _0780_[17] = csr_addr_i == 12'h334;
+  assign _0780_[18] = csr_addr_i == 12'h335;
+  assign _0780_[19] = csr_addr_i == 12'h336;
+  assign _0780_[2] = csr_addr_i == 12'h325;
+  assign _0780_[20] = csr_addr_i == 12'h337;
+  assign _0780_[21] = csr_addr_i == 12'h338;
+  assign _0780_[22] = csr_addr_i == 12'h339;
+  assign _0780_[23] = csr_addr_i == 12'h33a;
+  assign _0780_[24] = csr_addr_i == 12'h33b;
+  assign _0780_[25] = csr_addr_i == 12'h33c;
+  assign _0780_[26] = csr_addr_i == 12'h33d;
+  assign _0780_[27] = csr_addr_i == 12'h33e;
+  assign _0780_[28] = csr_addr_i == 12'h33f;
+  assign _0780_[3] = csr_addr_i == 12'h326;
+  assign _0780_[4] = csr_addr_i == 12'h327;
+  assign _0780_[5] = csr_addr_i == 12'h328;
+  assign _0780_[6] = csr_addr_i == 12'h329;
+  assign _0780_[7] = csr_addr_i == 12'h32a;
+  assign _0780_[8] = csr_addr_i == 12'h32b;
+  assign _0780_[9] = csr_addr_i == 12'h32c;
+  assign _0782_ = csr_addr_i == 12'h320;
+  assign _0783_ = csr_addr_i == 12'h7b3;
+  assign _0784_ = csr_addr_i == 12'h7b2;
+  assign _0785_ = csr_addr_i == 12'h7b1;
+  assign _0786_ = csr_addr_i == 12'h7b0;
+  assign _0787_ = csr_addr_i == 12'h3bf;
+  assign _0788_ = csr_addr_i == 12'h3be;
+  assign _0789_ = csr_addr_i == 12'h3bd;
+  assign _0790_ = csr_addr_i == 12'h3bc;
+  assign _0791_ = csr_addr_i == 12'h3bb;
+  assign _0792_ = csr_addr_i == 12'h3ba;
+  assign _0793_ = csr_addr_i == 12'h3b9;
+  assign _0794_ = csr_addr_i == 12'h3b8;
+  assign _0795_ = csr_addr_i == 12'h3b7;
+  assign _0796_ = csr_addr_i == 12'h3b6;
+  assign _0797_ = csr_addr_i == 12'h3b5;
+  assign _0798_ = csr_addr_i == 12'h3b4;
+  assign _0799_ = csr_addr_i == 12'h3b3;
+  assign _0800_ = csr_addr_i == 12'h3b2;
+  assign _0801_ = csr_addr_i == 12'h3b1;
+  assign _0802_ = csr_addr_i == 12'h3b0;
+  assign _0803_ = csr_addr_i == 12'h3a3;
+  assign _0804_ = csr_addr_i == 12'h3a2;
+  assign _0805_ = csr_addr_i == 12'h3a1;
+  assign _0806_ = csr_addr_i == 12'h3a0;
+  assign _0807_ = csr_addr_i == 12'h344;
+  assign _0808_ = csr_addr_i == 12'h343;
+  assign _0809_ = csr_addr_i == 12'h342;
+  assign _0810_ = csr_addr_i == 12'h341;
+  assign _0811_ = csr_addr_i == 12'h305;
+  assign _0812_ = csr_addr_i == 12'h340;
+  assign _0813_ = csr_addr_i == 12'h306;
+  assign _0814_ = csr_addr_i == 12'h304;
+  assign _0815_ = csr_addr_i == 12'h301;
+  assign _0816_ = csr_addr_i == 12'h300;
+  assign _0817_ = csr_addr_i == 12'hf14;
+  assign _0818_ = csr_addr_i == 12'hf12;
+  assign _0819_ = _0089_ ? 32'd0 : 32'd0;
+  assign _0161_ = _0820_ ? _0819_ : 32'hxxxxxxxx;
+  assign _0820_ = csr_addr_i == 12'hbc1;
+  function [2:0] _3654_;
     input [2:0] a;
     input [137:0] b;
     input [45:0] s;
     casez (s) // synopsys parallel_case
       46'b?????????????????????????????????????????????1:
-        _4351_ = b[2:0];
+        _3654_ = b[2:0];
       46'b????????????????????????????????????????????1?:
-        _4351_ = b[5:3];
+        _3654_ = b[5:3];
       46'b???????????????????????????????????????????1??:
-        _4351_ = b[8:6];
+        _3654_ = b[8:6];
       46'b??????????????????????????????????????????1???:
-        _4351_ = b[11:9];
+        _3654_ = b[11:9];
       46'b?????????????????????????????????????????1????:
-        _4351_ = b[14:12];
+        _3654_ = b[14:12];
       46'b????????????????????????????????????????1?????:
-        _4351_ = b[17:15];
+        _3654_ = b[17:15];
       46'b???????????????????????????????????????1??????:
-        _4351_ = b[20:18];
+        _3654_ = b[20:18];
       46'b??????????????????????????????????????1???????:
-        _4351_ = b[23:21];
+        _3654_ = b[23:21];
       46'b?????????????????????????????????????1????????:
-        _4351_ = b[26:24];
+        _3654_ = b[26:24];
       46'b????????????????????????????????????1?????????:
-        _4351_ = b[29:27];
+        _3654_ = b[29:27];
       46'b???????????????????????????????????1??????????:
-        _4351_ = b[32:30];
+        _3654_ = b[32:30];
       46'b??????????????????????????????????1???????????:
-        _4351_ = b[35:33];
+        _3654_ = b[35:33];
       46'b?????????????????????????????????1????????????:
-        _4351_ = b[38:36];
+        _3654_ = b[38:36];
       46'b????????????????????????????????1?????????????:
-        _4351_ = b[41:39];
+        _3654_ = b[41:39];
       46'b???????????????????????????????1??????????????:
-        _4351_ = b[44:42];
+        _3654_ = b[44:42];
       46'b??????????????????????????????1???????????????:
-        _4351_ = b[47:45];
+        _3654_ = b[47:45];
       46'b?????????????????????????????1????????????????:
-        _4351_ = b[50:48];
+        _3654_ = b[50:48];
       46'b????????????????????????????1?????????????????:
-        _4351_ = b[53:51];
+        _3654_ = b[53:51];
       46'b???????????????????????????1??????????????????:
-        _4351_ = b[56:54];
+        _3654_ = b[56:54];
       46'b??????????????????????????1???????????????????:
-        _4351_ = b[59:57];
+        _3654_ = b[59:57];
       46'b?????????????????????????1????????????????????:
-        _4351_ = b[62:60];
+        _3654_ = b[62:60];
       46'b????????????????????????1?????????????????????:
-        _4351_ = b[65:63];
+        _3654_ = b[65:63];
       46'b???????????????????????1??????????????????????:
-        _4351_ = b[68:66];
+        _3654_ = b[68:66];
       46'b??????????????????????1???????????????????????:
-        _4351_ = b[71:69];
+        _3654_ = b[71:69];
       46'b?????????????????????1????????????????????????:
-        _4351_ = b[74:72];
+        _3654_ = b[74:72];
       46'b????????????????????1?????????????????????????:
-        _4351_ = b[77:75];
+        _3654_ = b[77:75];
       46'b???????????????????1??????????????????????????:
-        _4351_ = b[80:78];
+        _3654_ = b[80:78];
       46'b??????????????????1???????????????????????????:
-        _4351_ = b[83:81];
+        _3654_ = b[83:81];
       46'b?????????????????1????????????????????????????:
-        _4351_ = b[86:84];
+        _3654_ = b[86:84];
       46'b????????????????1?????????????????????????????:
-        _4351_ = b[89:87];
+        _3654_ = b[89:87];
       46'b???????????????1??????????????????????????????:
-        _4351_ = b[92:90];
+        _3654_ = b[92:90];
       46'b??????????????1???????????????????????????????:
-        _4351_ = b[95:93];
+        _3654_ = b[95:93];
       46'b?????????????1????????????????????????????????:
-        _4351_ = b[98:96];
+        _3654_ = b[98:96];
       46'b????????????1?????????????????????????????????:
-        _4351_ = b[101:99];
+        _3654_ = b[101:99];
       46'b???????????1??????????????????????????????????:
-        _4351_ = b[104:102];
+        _3654_ = b[104:102];
       46'b??????????1???????????????????????????????????:
-        _4351_ = b[107:105];
+        _3654_ = b[107:105];
       46'b?????????1????????????????????????????????????:
-        _4351_ = b[110:108];
+        _3654_ = b[110:108];
       46'b????????1?????????????????????????????????????:
-        _4351_ = b[113:111];
+        _3654_ = b[113:111];
       46'b???????1??????????????????????????????????????:
-        _4351_ = b[116:114];
+        _3654_ = b[116:114];
       46'b??????1???????????????????????????????????????:
-        _4351_ = b[119:117];
+        _3654_ = b[119:117];
       46'b?????1????????????????????????????????????????:
-        _4351_ = b[122:120];
+        _3654_ = b[122:120];
       46'b????1?????????????????????????????????????????:
-        _4351_ = b[125:123];
+        _3654_ = b[125:123];
       46'b???1??????????????????????????????????????????:
-        _4351_ = b[128:126];
+        _3654_ = b[128:126];
       46'b??1???????????????????????????????????????????:
-        _4351_ = b[131:129];
+        _3654_ = b[131:129];
       46'b?1????????????????????????????????????????????:
-        _4351_ = b[134:132];
+        _3654_ = b[134:132];
       46'b1?????????????????????????????????????????????:
-        _4351_ = b[137:135];
+        _3654_ = b[137:135];
       default:
-        _4351_ = a;
+        _3654_ = a;
     endcase
   endfunction
-  assign csr_rdata_o[6:4] = _4351_(3'h0, { 3'h1, hart_id_i[6:4], 6'h00, mscratch_q[6:4], mtvec_q[6:4], mepc_q[6:4], _0024_[1:0], mcause_q[4], mtval_q[6:4], 60'h000000000000000, dcsr_q[6:4], depc_q[6:4], dscratch0_q[6:4], dscratch1_q[6:4], 3'h0, _0048_[6:4], _0053_[6:4], _0064_[38:36], _0074_[6:4], _0083_[38:36], 9'h000, cpuctrlsts_part_q[6:4], _0161_[6:4], _0162_[6:4], _0163_[6:4] }, { _1060_, _1059_, _1058_, _1057_, _1056_, _1055_, _1054_, _1053_, _1052_, _1051_, _1050_, _1049_, _1048_, _1047_, _1046_, _1045_, _1044_, _1043_, _1042_, _1041_, _1040_, _1039_, _1038_, _1037_, _1036_, _1035_, _1034_, _1033_, _1032_, _1031_, _1030_, _1029_, _1028_, _1027_, _1026_, _1024_, _1022_, _1020_, _1018_, _1016_, _1015_, _1014_, _1013_, _1012_, _1011_, _1010_ });
-  assign _1010_ = csr_addr_i == 12'hbc4;
-  assign _1011_ = csr_addr_i == 12'hbc2;
-  assign _1012_ = csr_addr_i == 12'hbc1;
-  assign _1013_ = csr_addr_i == 12'h7c0;
-  assign _1014_ = csr_addr_i == 12'h7a2;
-  assign _1015_ = csr_addr_i == 12'h7a1;
-  assign _1016_ = csr_addr_i == 12'h7a0;
-  assign _1018_ = | _1017_;
-  assign _1017_[0] = csr_addr_i == 12'hc80;
-  assign _1017_[1] = csr_addr_i == 12'hc82;
-  assign _1017_[10] = csr_addr_i == 12'hc8b;
-  assign _1017_[11] = csr_addr_i == 12'hc8c;
-  assign _1017_[12] = csr_addr_i == 12'hc8d;
-  assign _1017_[13] = csr_addr_i == 12'hc8e;
-  assign _1017_[14] = csr_addr_i == 12'hc8f;
-  assign _1017_[15] = csr_addr_i == 12'hc90;
-  assign _1017_[16] = csr_addr_i == 12'hc91;
-  assign _1017_[17] = csr_addr_i == 12'hc92;
-  assign _1017_[18] = csr_addr_i == 12'hc93;
-  assign _1017_[19] = csr_addr_i == 12'hc94;
-  assign _1017_[2] = csr_addr_i == 12'hc83;
-  assign _1017_[20] = csr_addr_i == 12'hc95;
-  assign _1017_[21] = csr_addr_i == 12'hc96;
-  assign _1017_[22] = csr_addr_i == 12'hc97;
-  assign _1017_[23] = csr_addr_i == 12'hc98;
-  assign _1017_[24] = csr_addr_i == 12'hc99;
-  assign _1017_[25] = csr_addr_i == 12'hc9a;
-  assign _1017_[26] = csr_addr_i == 12'hc9b;
-  assign _1017_[27] = csr_addr_i == 12'hc9c;
-  assign _1017_[28] = csr_addr_i == 12'hc9d;
-  assign _1017_[29] = csr_addr_i == 12'hc9e;
-  assign _1017_[3] = csr_addr_i == 12'hc84;
-  assign _1017_[30] = csr_addr_i == 12'hc9f;
-  assign _1017_[4] = csr_addr_i == 12'hc85;
-  assign _1017_[5] = csr_addr_i == 12'hc86;
-  assign _1017_[6] = csr_addr_i == 12'hc87;
-  assign _1017_[7] = csr_addr_i == 12'hc88;
-  assign _1017_[8] = csr_addr_i == 12'hc89;
-  assign _1017_[9] = csr_addr_i == 12'hc8a;
-  assign _1020_ = | _1019_;
-  assign _1019_[0] = csr_addr_i == 12'hc00;
-  assign _1019_[1] = csr_addr_i == 12'hc02;
-  assign _1019_[10] = csr_addr_i == 12'hc0b;
-  assign _1019_[11] = csr_addr_i == 12'hc0c;
-  assign _1019_[12] = csr_addr_i == 12'hc0d;
-  assign _1019_[13] = csr_addr_i == 12'hc0e;
-  assign _1019_[14] = csr_addr_i == 12'hc0f;
-  assign _1019_[15] = csr_addr_i == 12'hc10;
-  assign _1019_[16] = csr_addr_i == 12'hc11;
-  assign _1019_[17] = csr_addr_i == 12'hc12;
-  assign _1019_[18] = csr_addr_i == 12'hc13;
-  assign _1019_[19] = csr_addr_i == 12'hc14;
-  assign _1019_[2] = csr_addr_i == 12'hc03;
-  assign _1019_[20] = csr_addr_i == 12'hc15;
-  assign _1019_[21] = csr_addr_i == 12'hc16;
-  assign _1019_[22] = csr_addr_i == 12'hc17;
-  assign _1019_[23] = csr_addr_i == 12'hc18;
-  assign _1019_[24] = csr_addr_i == 12'hc19;
-  assign _1019_[25] = csr_addr_i == 12'hc1a;
-  assign _1019_[26] = csr_addr_i == 12'hc1b;
-  assign _1019_[27] = csr_addr_i == 12'hc1c;
-  assign _1019_[28] = csr_addr_i == 12'hc1d;
-  assign _1019_[29] = csr_addr_i == 12'hc1e;
-  assign _1019_[3] = csr_addr_i == 12'hc04;
-  assign _1019_[30] = csr_addr_i == 12'hc1f;
-  assign _1019_[4] = csr_addr_i == 12'hc05;
-  assign _1019_[5] = csr_addr_i == 12'hc06;
-  assign _1019_[6] = csr_addr_i == 12'hc07;
-  assign _1019_[7] = csr_addr_i == 12'hc08;
-  assign _1019_[8] = csr_addr_i == 12'hc09;
-  assign _1019_[9] = csr_addr_i == 12'hc0a;
-  assign _1022_ = | _1021_;
-  assign _1021_[0] = csr_addr_i == 12'hb80;
-  assign _1021_[1] = csr_addr_i == 12'hb82;
-  assign _1021_[10] = csr_addr_i == 12'hb8b;
-  assign _1021_[11] = csr_addr_i == 12'hb8c;
-  assign _1021_[12] = csr_addr_i == 12'hb8d;
-  assign _1021_[13] = csr_addr_i == 12'hb8e;
-  assign _1021_[14] = csr_addr_i == 12'hb8f;
-  assign _1021_[15] = csr_addr_i == 12'hb90;
-  assign _1021_[16] = csr_addr_i == 12'hb91;
-  assign _1021_[17] = csr_addr_i == 12'hb92;
-  assign _1021_[18] = csr_addr_i == 12'hb93;
-  assign _1021_[19] = csr_addr_i == 12'hb94;
-  assign _1021_[2] = csr_addr_i == 12'hb83;
-  assign _1021_[20] = csr_addr_i == 12'hb95;
-  assign _1021_[21] = csr_addr_i == 12'hb96;
-  assign _1021_[22] = csr_addr_i == 12'hb97;
-  assign _1021_[23] = csr_addr_i == 12'hb98;
-  assign _1021_[24] = csr_addr_i == 12'hb99;
-  assign _1021_[25] = csr_addr_i == 12'hb9a;
-  assign _1021_[26] = csr_addr_i == 12'hb9b;
-  assign _1021_[27] = csr_addr_i == 12'hb9c;
-  assign _1021_[28] = csr_addr_i == 12'hb9d;
-  assign _1021_[29] = csr_addr_i == 12'hb9e;
-  assign _1021_[3] = csr_addr_i == 12'hb84;
-  assign _1021_[30] = csr_addr_i == 12'hb9f;
-  assign _1021_[4] = csr_addr_i == 12'hb85;
-  assign _1021_[5] = csr_addr_i == 12'hb86;
-  assign _1021_[6] = csr_addr_i == 12'hb87;
-  assign _1021_[7] = csr_addr_i == 12'hb88;
-  assign _1021_[8] = csr_addr_i == 12'hb89;
-  assign _1021_[9] = csr_addr_i == 12'hb8a;
-  assign _1024_ = | _1023_;
-  assign _1023_[0] = csr_addr_i == 12'hb00;
-  assign _1023_[1] = csr_addr_i == 12'hb02;
-  assign _1023_[10] = csr_addr_i == 12'hb0b;
-  assign _1023_[11] = csr_addr_i == 12'hb0c;
-  assign _1023_[12] = csr_addr_i == 12'hb0d;
-  assign _1023_[13] = csr_addr_i == 12'hb0e;
-  assign _1023_[14] = csr_addr_i == 12'hb0f;
-  assign _1023_[15] = csr_addr_i == 12'hb10;
-  assign _1023_[16] = csr_addr_i == 12'hb11;
-  assign _1023_[17] = csr_addr_i == 12'hb12;
-  assign _1023_[18] = csr_addr_i == 12'hb13;
-  assign _1023_[19] = csr_addr_i == 12'hb14;
-  assign _1023_[2] = csr_addr_i == 12'hb03;
-  assign _1023_[20] = csr_addr_i == 12'hb15;
-  assign _1023_[21] = csr_addr_i == 12'hb16;
-  assign _1023_[22] = csr_addr_i == 12'hb17;
-  assign _1023_[23] = csr_addr_i == 12'hb18;
-  assign _1023_[24] = csr_addr_i == 12'hb19;
-  assign _1023_[25] = csr_addr_i == 12'hb1a;
-  assign _1023_[26] = csr_addr_i == 12'hb1b;
-  assign _1023_[27] = csr_addr_i == 12'hb1c;
-  assign _1023_[28] = csr_addr_i == 12'hb1d;
-  assign _1023_[29] = csr_addr_i == 12'hb1e;
-  assign _1023_[3] = csr_addr_i == 12'hb04;
-  assign _1023_[30] = csr_addr_i == 12'hb1f;
-  assign _1023_[4] = csr_addr_i == 12'hb05;
-  assign _1023_[5] = csr_addr_i == 12'hb06;
-  assign _1023_[6] = csr_addr_i == 12'hb07;
-  assign _1023_[7] = csr_addr_i == 12'hb08;
-  assign _1023_[8] = csr_addr_i == 12'hb09;
-  assign _1023_[9] = csr_addr_i == 12'hb0a;
-  assign _1026_ = | _1025_;
-  assign _1025_[0] = csr_addr_i == 12'h323;
-  assign _1025_[1] = csr_addr_i == 12'h324;
-  assign _1025_[10] = csr_addr_i == 12'h32d;
-  assign _1025_[11] = csr_addr_i == 12'h32e;
-  assign _1025_[12] = csr_addr_i == 12'h32f;
-  assign _1025_[13] = csr_addr_i == 12'h330;
-  assign _1025_[14] = csr_addr_i == 12'h331;
-  assign _1025_[15] = csr_addr_i == 12'h332;
-  assign _1025_[16] = csr_addr_i == 12'h333;
-  assign _1025_[17] = csr_addr_i == 12'h334;
-  assign _1025_[18] = csr_addr_i == 12'h335;
-  assign _1025_[19] = csr_addr_i == 12'h336;
-  assign _1025_[2] = csr_addr_i == 12'h325;
-  assign _1025_[20] = csr_addr_i == 12'h337;
-  assign _1025_[21] = csr_addr_i == 12'h338;
-  assign _1025_[22] = csr_addr_i == 12'h339;
-  assign _1025_[23] = csr_addr_i == 12'h33a;
-  assign _1025_[24] = csr_addr_i == 12'h33b;
-  assign _1025_[25] = csr_addr_i == 12'h33c;
-  assign _1025_[26] = csr_addr_i == 12'h33d;
-  assign _1025_[27] = csr_addr_i == 12'h33e;
-  assign _1025_[28] = csr_addr_i == 12'h33f;
-  assign _1025_[3] = csr_addr_i == 12'h326;
-  assign _1025_[4] = csr_addr_i == 12'h327;
-  assign _1025_[5] = csr_addr_i == 12'h328;
-  assign _1025_[6] = csr_addr_i == 12'h329;
-  assign _1025_[7] = csr_addr_i == 12'h32a;
-  assign _1025_[8] = csr_addr_i == 12'h32b;
-  assign _1025_[9] = csr_addr_i == 12'h32c;
-  assign _1027_ = csr_addr_i == 12'h320;
-  assign _1028_ = csr_addr_i == 12'h7b3;
-  assign _1029_ = csr_addr_i == 12'h7b2;
-  assign _1030_ = csr_addr_i == 12'h7b1;
-  assign _1031_ = csr_addr_i == 12'h7b0;
-  assign _1032_ = csr_addr_i == 12'h3bf;
-  assign _1033_ = csr_addr_i == 12'h3be;
-  assign _1034_ = csr_addr_i == 12'h3bd;
-  assign _1035_ = csr_addr_i == 12'h3bc;
-  assign _1036_ = csr_addr_i == 12'h3bb;
-  assign _1037_ = csr_addr_i == 12'h3ba;
-  assign _1038_ = csr_addr_i == 12'h3b9;
-  assign _1039_ = csr_addr_i == 12'h3b8;
-  assign _1040_ = csr_addr_i == 12'h3b7;
-  assign _1041_ = csr_addr_i == 12'h3b6;
-  assign _1042_ = csr_addr_i == 12'h3b5;
-  assign _1043_ = csr_addr_i == 12'h3b4;
-  assign _1044_ = csr_addr_i == 12'h3b3;
-  assign _1045_ = csr_addr_i == 12'h3b2;
-  assign _1046_ = csr_addr_i == 12'h3b1;
-  assign _1047_ = csr_addr_i == 12'h3b0;
-  assign _1048_ = csr_addr_i == 12'h3a3;
-  assign _1049_ = csr_addr_i == 12'h3a2;
-  assign _1050_ = csr_addr_i == 12'h3a1;
-  assign _1051_ = csr_addr_i == 12'h3a0;
-  assign _1052_ = csr_addr_i == 12'h343;
-  assign _1053_ = csr_addr_i == 12'h342;
-  assign _1054_ = csr_addr_i == 12'h341;
-  assign _1055_ = csr_addr_i == 12'h305;
-  assign _1056_ = csr_addr_i == 12'h340;
-  assign _1057_ = csr_addr_i == 12'h306;
-  assign _1058_ = csr_addr_i == 12'h301;
-  assign _1059_ = csr_addr_i == 12'hf14;
-  assign _1060_ = csr_addr_i == 12'hf12;
-  function [0:0] _4551_;
+  assign csr_rdata_o[6:4] = _3654_(3'h0, { 3'h1, hart_id_i[6:4], 6'h00, mscratch_q[6:4], mtvec_q[6:4], mepc_q[6:4], _0024_[1:0], mcause_q[4], mtval_q[6:4], 60'h000000000000000, dcsr_q[6:4], depc_q[6:4], dscratch0_q[6:4], dscratch1_q[6:4], 3'h0, _0048_[6:4], _0053_[6:4], _0064_[38:36], _0074_[6:4], _0083_[38:36], 9'h000, cpuctrlsts_part_q[6:4], _0161_[6:4], _0162_[6:4], _0163_[6:4] }, { _0871_, _0870_, _0869_, _0868_, _0867_, _0866_, _0865_, _0864_, _0863_, _0862_, _0861_, _0860_, _0859_, _0858_, _0857_, _0856_, _0855_, _0854_, _0853_, _0852_, _0851_, _0850_, _0849_, _0848_, _0847_, _0846_, _0845_, _0844_, _0843_, _0842_, _0841_, _0840_, _0839_, _0838_, _0837_, _0835_, _0833_, _0831_, _0829_, _0827_, _0826_, _0825_, _0824_, _0823_, _0822_, _0821_ });
+  assign _0821_ = csr_addr_i == 12'hbc4;
+  assign _0822_ = csr_addr_i == 12'hbc2;
+  assign _0823_ = csr_addr_i == 12'hbc1;
+  assign _0824_ = csr_addr_i == 12'h7c0;
+  assign _0825_ = csr_addr_i == 12'h7a2;
+  assign _0826_ = csr_addr_i == 12'h7a1;
+  assign _0827_ = csr_addr_i == 12'h7a0;
+  assign _0829_ = | _0828_;
+  assign _0828_[0] = csr_addr_i == 12'hc80;
+  assign _0828_[1] = csr_addr_i == 12'hc82;
+  assign _0828_[10] = csr_addr_i == 12'hc8b;
+  assign _0828_[11] = csr_addr_i == 12'hc8c;
+  assign _0828_[12] = csr_addr_i == 12'hc8d;
+  assign _0828_[13] = csr_addr_i == 12'hc8e;
+  assign _0828_[14] = csr_addr_i == 12'hc8f;
+  assign _0828_[15] = csr_addr_i == 12'hc90;
+  assign _0828_[16] = csr_addr_i == 12'hc91;
+  assign _0828_[17] = csr_addr_i == 12'hc92;
+  assign _0828_[18] = csr_addr_i == 12'hc93;
+  assign _0828_[19] = csr_addr_i == 12'hc94;
+  assign _0828_[2] = csr_addr_i == 12'hc83;
+  assign _0828_[20] = csr_addr_i == 12'hc95;
+  assign _0828_[21] = csr_addr_i == 12'hc96;
+  assign _0828_[22] = csr_addr_i == 12'hc97;
+  assign _0828_[23] = csr_addr_i == 12'hc98;
+  assign _0828_[24] = csr_addr_i == 12'hc99;
+  assign _0828_[25] = csr_addr_i == 12'hc9a;
+  assign _0828_[26] = csr_addr_i == 12'hc9b;
+  assign _0828_[27] = csr_addr_i == 12'hc9c;
+  assign _0828_[28] = csr_addr_i == 12'hc9d;
+  assign _0828_[29] = csr_addr_i == 12'hc9e;
+  assign _0828_[3] = csr_addr_i == 12'hc84;
+  assign _0828_[30] = csr_addr_i == 12'hc9f;
+  assign _0828_[4] = csr_addr_i == 12'hc85;
+  assign _0828_[5] = csr_addr_i == 12'hc86;
+  assign _0828_[6] = csr_addr_i == 12'hc87;
+  assign _0828_[7] = csr_addr_i == 12'hc88;
+  assign _0828_[8] = csr_addr_i == 12'hc89;
+  assign _0828_[9] = csr_addr_i == 12'hc8a;
+  assign _0831_ = | _0830_;
+  assign _0830_[0] = csr_addr_i == 12'hc00;
+  assign _0830_[1] = csr_addr_i == 12'hc02;
+  assign _0830_[10] = csr_addr_i == 12'hc0b;
+  assign _0830_[11] = csr_addr_i == 12'hc0c;
+  assign _0830_[12] = csr_addr_i == 12'hc0d;
+  assign _0830_[13] = csr_addr_i == 12'hc0e;
+  assign _0830_[14] = csr_addr_i == 12'hc0f;
+  assign _0830_[15] = csr_addr_i == 12'hc10;
+  assign _0830_[16] = csr_addr_i == 12'hc11;
+  assign _0830_[17] = csr_addr_i == 12'hc12;
+  assign _0830_[18] = csr_addr_i == 12'hc13;
+  assign _0830_[19] = csr_addr_i == 12'hc14;
+  assign _0830_[2] = csr_addr_i == 12'hc03;
+  assign _0830_[20] = csr_addr_i == 12'hc15;
+  assign _0830_[21] = csr_addr_i == 12'hc16;
+  assign _0830_[22] = csr_addr_i == 12'hc17;
+  assign _0830_[23] = csr_addr_i == 12'hc18;
+  assign _0830_[24] = csr_addr_i == 12'hc19;
+  assign _0830_[25] = csr_addr_i == 12'hc1a;
+  assign _0830_[26] = csr_addr_i == 12'hc1b;
+  assign _0830_[27] = csr_addr_i == 12'hc1c;
+  assign _0830_[28] = csr_addr_i == 12'hc1d;
+  assign _0830_[29] = csr_addr_i == 12'hc1e;
+  assign _0830_[3] = csr_addr_i == 12'hc04;
+  assign _0830_[30] = csr_addr_i == 12'hc1f;
+  assign _0830_[4] = csr_addr_i == 12'hc05;
+  assign _0830_[5] = csr_addr_i == 12'hc06;
+  assign _0830_[6] = csr_addr_i == 12'hc07;
+  assign _0830_[7] = csr_addr_i == 12'hc08;
+  assign _0830_[8] = csr_addr_i == 12'hc09;
+  assign _0830_[9] = csr_addr_i == 12'hc0a;
+  assign _0833_ = | _0832_;
+  assign _0832_[0] = csr_addr_i == 12'hb80;
+  assign _0832_[1] = csr_addr_i == 12'hb82;
+  assign _0832_[10] = csr_addr_i == 12'hb8b;
+  assign _0832_[11] = csr_addr_i == 12'hb8c;
+  assign _0832_[12] = csr_addr_i == 12'hb8d;
+  assign _0832_[13] = csr_addr_i == 12'hb8e;
+  assign _0832_[14] = csr_addr_i == 12'hb8f;
+  assign _0832_[15] = csr_addr_i == 12'hb90;
+  assign _0832_[16] = csr_addr_i == 12'hb91;
+  assign _0832_[17] = csr_addr_i == 12'hb92;
+  assign _0832_[18] = csr_addr_i == 12'hb93;
+  assign _0832_[19] = csr_addr_i == 12'hb94;
+  assign _0832_[2] = csr_addr_i == 12'hb83;
+  assign _0832_[20] = csr_addr_i == 12'hb95;
+  assign _0832_[21] = csr_addr_i == 12'hb96;
+  assign _0832_[22] = csr_addr_i == 12'hb97;
+  assign _0832_[23] = csr_addr_i == 12'hb98;
+  assign _0832_[24] = csr_addr_i == 12'hb99;
+  assign _0832_[25] = csr_addr_i == 12'hb9a;
+  assign _0832_[26] = csr_addr_i == 12'hb9b;
+  assign _0832_[27] = csr_addr_i == 12'hb9c;
+  assign _0832_[28] = csr_addr_i == 12'hb9d;
+  assign _0832_[29] = csr_addr_i == 12'hb9e;
+  assign _0832_[3] = csr_addr_i == 12'hb84;
+  assign _0832_[30] = csr_addr_i == 12'hb9f;
+  assign _0832_[4] = csr_addr_i == 12'hb85;
+  assign _0832_[5] = csr_addr_i == 12'hb86;
+  assign _0832_[6] = csr_addr_i == 12'hb87;
+  assign _0832_[7] = csr_addr_i == 12'hb88;
+  assign _0832_[8] = csr_addr_i == 12'hb89;
+  assign _0832_[9] = csr_addr_i == 12'hb8a;
+  assign _0835_ = | _0834_;
+  assign _0834_[0] = csr_addr_i == 12'hb00;
+  assign _0834_[1] = csr_addr_i == 12'hb02;
+  assign _0834_[10] = csr_addr_i == 12'hb0b;
+  assign _0834_[11] = csr_addr_i == 12'hb0c;
+  assign _0834_[12] = csr_addr_i == 12'hb0d;
+  assign _0834_[13] = csr_addr_i == 12'hb0e;
+  assign _0834_[14] = csr_addr_i == 12'hb0f;
+  assign _0834_[15] = csr_addr_i == 12'hb10;
+  assign _0834_[16] = csr_addr_i == 12'hb11;
+  assign _0834_[17] = csr_addr_i == 12'hb12;
+  assign _0834_[18] = csr_addr_i == 12'hb13;
+  assign _0834_[19] = csr_addr_i == 12'hb14;
+  assign _0834_[2] = csr_addr_i == 12'hb03;
+  assign _0834_[20] = csr_addr_i == 12'hb15;
+  assign _0834_[21] = csr_addr_i == 12'hb16;
+  assign _0834_[22] = csr_addr_i == 12'hb17;
+  assign _0834_[23] = csr_addr_i == 12'hb18;
+  assign _0834_[24] = csr_addr_i == 12'hb19;
+  assign _0834_[25] = csr_addr_i == 12'hb1a;
+  assign _0834_[26] = csr_addr_i == 12'hb1b;
+  assign _0834_[27] = csr_addr_i == 12'hb1c;
+  assign _0834_[28] = csr_addr_i == 12'hb1d;
+  assign _0834_[29] = csr_addr_i == 12'hb1e;
+  assign _0834_[3] = csr_addr_i == 12'hb04;
+  assign _0834_[30] = csr_addr_i == 12'hb1f;
+  assign _0834_[4] = csr_addr_i == 12'hb05;
+  assign _0834_[5] = csr_addr_i == 12'hb06;
+  assign _0834_[6] = csr_addr_i == 12'hb07;
+  assign _0834_[7] = csr_addr_i == 12'hb08;
+  assign _0834_[8] = csr_addr_i == 12'hb09;
+  assign _0834_[9] = csr_addr_i == 12'hb0a;
+  assign _0837_ = | _0836_;
+  assign _0836_[0] = csr_addr_i == 12'h323;
+  assign _0836_[1] = csr_addr_i == 12'h324;
+  assign _0836_[10] = csr_addr_i == 12'h32d;
+  assign _0836_[11] = csr_addr_i == 12'h32e;
+  assign _0836_[12] = csr_addr_i == 12'h32f;
+  assign _0836_[13] = csr_addr_i == 12'h330;
+  assign _0836_[14] = csr_addr_i == 12'h331;
+  assign _0836_[15] = csr_addr_i == 12'h332;
+  assign _0836_[16] = csr_addr_i == 12'h333;
+  assign _0836_[17] = csr_addr_i == 12'h334;
+  assign _0836_[18] = csr_addr_i == 12'h335;
+  assign _0836_[19] = csr_addr_i == 12'h336;
+  assign _0836_[2] = csr_addr_i == 12'h325;
+  assign _0836_[20] = csr_addr_i == 12'h337;
+  assign _0836_[21] = csr_addr_i == 12'h338;
+  assign _0836_[22] = csr_addr_i == 12'h339;
+  assign _0836_[23] = csr_addr_i == 12'h33a;
+  assign _0836_[24] = csr_addr_i == 12'h33b;
+  assign _0836_[25] = csr_addr_i == 12'h33c;
+  assign _0836_[26] = csr_addr_i == 12'h33d;
+  assign _0836_[27] = csr_addr_i == 12'h33e;
+  assign _0836_[28] = csr_addr_i == 12'h33f;
+  assign _0836_[3] = csr_addr_i == 12'h326;
+  assign _0836_[4] = csr_addr_i == 12'h327;
+  assign _0836_[5] = csr_addr_i == 12'h328;
+  assign _0836_[6] = csr_addr_i == 12'h329;
+  assign _0836_[7] = csr_addr_i == 12'h32a;
+  assign _0836_[8] = csr_addr_i == 12'h32b;
+  assign _0836_[9] = csr_addr_i == 12'h32c;
+  assign _0838_ = csr_addr_i == 12'h320;
+  assign _0839_ = csr_addr_i == 12'h7b3;
+  assign _0840_ = csr_addr_i == 12'h7b2;
+  assign _0841_ = csr_addr_i == 12'h7b1;
+  assign _0842_ = csr_addr_i == 12'h7b0;
+  assign _0843_ = csr_addr_i == 12'h3bf;
+  assign _0844_ = csr_addr_i == 12'h3be;
+  assign _0845_ = csr_addr_i == 12'h3bd;
+  assign _0846_ = csr_addr_i == 12'h3bc;
+  assign _0847_ = csr_addr_i == 12'h3bb;
+  assign _0848_ = csr_addr_i == 12'h3ba;
+  assign _0849_ = csr_addr_i == 12'h3b9;
+  assign _0850_ = csr_addr_i == 12'h3b8;
+  assign _0851_ = csr_addr_i == 12'h3b7;
+  assign _0852_ = csr_addr_i == 12'h3b6;
+  assign _0853_ = csr_addr_i == 12'h3b5;
+  assign _0854_ = csr_addr_i == 12'h3b4;
+  assign _0855_ = csr_addr_i == 12'h3b3;
+  assign _0856_ = csr_addr_i == 12'h3b2;
+  assign _0857_ = csr_addr_i == 12'h3b1;
+  assign _0858_ = csr_addr_i == 12'h3b0;
+  assign _0859_ = csr_addr_i == 12'h3a3;
+  assign _0860_ = csr_addr_i == 12'h3a2;
+  assign _0861_ = csr_addr_i == 12'h3a1;
+  assign _0862_ = csr_addr_i == 12'h3a0;
+  assign _0863_ = csr_addr_i == 12'h343;
+  assign _0864_ = csr_addr_i == 12'h342;
+  assign _0865_ = csr_addr_i == 12'h341;
+  assign _0866_ = csr_addr_i == 12'h305;
+  assign _0867_ = csr_addr_i == 12'h340;
+  assign _0868_ = csr_addr_i == 12'h306;
+  assign _0869_ = csr_addr_i == 12'h301;
+  assign _0870_ = csr_addr_i == 12'hf14;
+  assign _0871_ = csr_addr_i == 12'hf12;
+  function [0:0] _3854_;
     input [0:0] a;
     input [48:0] b;
     input [48:0] s;
     casez (s) // synopsys parallel_case
       49'b????????????????????????????????????????????????1:
-        _4551_ = b[0:0];
+        _3854_ = b[0:0];
       49'b???????????????????????????????????????????????1?:
-        _4551_ = b[1:1];
+        _3854_ = b[1:1];
       49'b??????????????????????????????????????????????1??:
-        _4551_ = b[2:2];
+        _3854_ = b[2:2];
       49'b?????????????????????????????????????????????1???:
-        _4551_ = b[3:3];
+        _3854_ = b[3:3];
       49'b????????????????????????????????????????????1????:
-        _4551_ = b[4:4];
+        _3854_ = b[4:4];
       49'b???????????????????????????????????????????1?????:
-        _4551_ = b[5:5];
+        _3854_ = b[5:5];
       49'b??????????????????????????????????????????1??????:
-        _4551_ = b[6:6];
+        _3854_ = b[6:6];
       49'b?????????????????????????????????????????1???????:
-        _4551_ = b[7:7];
+        _3854_ = b[7:7];
       49'b????????????????????????????????????????1????????:
-        _4551_ = b[8:8];
+        _3854_ = b[8:8];
       49'b???????????????????????????????????????1?????????:
-        _4551_ = b[9:9];
+        _3854_ = b[9:9];
       49'b??????????????????????????????????????1??????????:
-        _4551_ = b[10:10];
+        _3854_ = b[10:10];
       49'b?????????????????????????????????????1???????????:
-        _4551_ = b[11:11];
+        _3854_ = b[11:11];
       49'b????????????????????????????????????1????????????:
-        _4551_ = b[12:12];
+        _3854_ = b[12:12];
       49'b???????????????????????????????????1?????????????:
-        _4551_ = b[13:13];
+        _3854_ = b[13:13];
       49'b??????????????????????????????????1??????????????:
-        _4551_ = b[14:14];
+        _3854_ = b[14:14];
       49'b?????????????????????????????????1???????????????:
-        _4551_ = b[15:15];
+        _3854_ = b[15:15];
       49'b????????????????????????????????1????????????????:
-        _4551_ = b[16:16];
+        _3854_ = b[16:16];
       49'b???????????????????????????????1?????????????????:
-        _4551_ = b[17:17];
+        _3854_ = b[17:17];
       49'b??????????????????????????????1??????????????????:
-        _4551_ = b[18:18];
+        _3854_ = b[18:18];
       49'b?????????????????????????????1???????????????????:
-        _4551_ = b[19:19];
+        _3854_ = b[19:19];
       49'b????????????????????????????1????????????????????:
-        _4551_ = b[20:20];
+        _3854_ = b[20:20];
       49'b???????????????????????????1?????????????????????:
-        _4551_ = b[21:21];
+        _3854_ = b[21:21];
       49'b??????????????????????????1??????????????????????:
-        _4551_ = b[22:22];
+        _3854_ = b[22:22];
       49'b?????????????????????????1???????????????????????:
-        _4551_ = b[23:23];
+        _3854_ = b[23:23];
       49'b????????????????????????1????????????????????????:
-        _4551_ = b[24:24];
+        _3854_ = b[24:24];
       49'b???????????????????????1?????????????????????????:
-        _4551_ = b[25:25];
+        _3854_ = b[25:25];
       49'b??????????????????????1??????????????????????????:
-        _4551_ = b[26:26];
+        _3854_ = b[26:26];
       49'b?????????????????????1???????????????????????????:
-        _4551_ = b[27:27];
+        _3854_ = b[27:27];
       49'b????????????????????1????????????????????????????:
-        _4551_ = b[28:28];
+        _3854_ = b[28:28];
       49'b???????????????????1?????????????????????????????:
-        _4551_ = b[29:29];
+        _3854_ = b[29:29];
       49'b??????????????????1??????????????????????????????:
-        _4551_ = b[30:30];
+        _3854_ = b[30:30];
       49'b?????????????????1???????????????????????????????:
-        _4551_ = b[31:31];
+        _3854_ = b[31:31];
       49'b????????????????1????????????????????????????????:
-        _4551_ = b[32:32];
+        _3854_ = b[32:32];
       49'b???????????????1?????????????????????????????????:
-        _4551_ = b[33:33];
+        _3854_ = b[33:33];
       49'b??????????????1??????????????????????????????????:
-        _4551_ = b[34:34];
+        _3854_ = b[34:34];
       49'b?????????????1???????????????????????????????????:
-        _4551_ = b[35:35];
+        _3854_ = b[35:35];
       49'b????????????1????????????????????????????????????:
-        _4551_ = b[36:36];
+        _3854_ = b[36:36];
       49'b???????????1?????????????????????????????????????:
-        _4551_ = b[37:37];
+        _3854_ = b[37:37];
       49'b??????????1??????????????????????????????????????:
-        _4551_ = b[38:38];
+        _3854_ = b[38:38];
       49'b?????????1???????????????????????????????????????:
-        _4551_ = b[39:39];
+        _3854_ = b[39:39];
       49'b????????1????????????????????????????????????????:
-        _4551_ = b[40:40];
+        _3854_ = b[40:40];
       49'b???????1?????????????????????????????????????????:
-        _4551_ = b[41:41];
+        _3854_ = b[41:41];
       49'b??????1??????????????????????????????????????????:
-        _4551_ = b[42:42];
+        _3854_ = b[42:42];
       49'b?????1???????????????????????????????????????????:
-        _4551_ = b[43:43];
+        _3854_ = b[43:43];
       49'b????1????????????????????????????????????????????:
-        _4551_ = b[44:44];
+        _3854_ = b[44:44];
       49'b???1?????????????????????????????????????????????:
-        _4551_ = b[45:45];
+        _3854_ = b[45:45];
       49'b??1??????????????????????????????????????????????:
-        _4551_ = b[46:46];
+        _3854_ = b[46:46];
       49'b?1???????????????????????????????????????????????:
-        _4551_ = b[47:47];
+        _3854_ = b[47:47];
       49'b1????????????????????????????????????????????????:
-        _4551_ = b[48:48];
+        _3854_ = b[48:48];
       default:
-        _4551_ = a;
+        _3854_ = a;
     endcase
   endfunction
-  assign csr_rdata_o[3] = _4551_(1'h0, { 1'h0, hart_id_i[3], mstatus_q[5], 1'h0, mie_q[17], 1'h0, mscratch_q[3], mtvec_q[3], mepc_q[3], mcause_q[3], mtval_q[3], irq_software_i, 20'h00000, dcsr_q[3], depc_q[3], dscratch0_q[3], dscratch1_q[3], 1'h0, _0048_[3], _0053_[3], _0064_[35], _0074_[3], _0083_[35], 3'h0, cpuctrlsts_part_q[3], _0161_[3], _0162_[3], _0163_[3] }, { _1114_, _1113_, _1112_, _1111_, _1110_, _1109_, _1108_, _1107_, _1106_, _1105_, _1104_, _1103_, _1102_, _1101_, _1100_, _1099_, _1098_, _1097_, _1096_, _1095_, _1094_, _1093_, _1092_, _1091_, _1090_, _1089_, _1088_, _1087_, _1086_, _1085_, _1084_, _1083_, _1082_, _1081_, _1080_, _1079_, _1078_, _1077_, _1075_, _1073_, _1071_, _1069_, _1067_, _1066_, _1065_, _1064_, _1063_, _1062_, _1061_ });
-  assign _1061_ = csr_addr_i == 12'hbc4;
-  assign _1062_ = csr_addr_i == 12'hbc2;
-  assign _1063_ = csr_addr_i == 12'hbc1;
-  assign _1064_ = csr_addr_i == 12'h7c0;
-  assign _1065_ = csr_addr_i == 12'h7a2;
-  assign _1066_ = csr_addr_i == 12'h7a1;
-  assign _1067_ = csr_addr_i == 12'h7a0;
-  assign _1069_ = | _1068_;
-  assign _1068_[0] = csr_addr_i == 12'hc80;
-  assign _1068_[1] = csr_addr_i == 12'hc82;
-  assign _1068_[10] = csr_addr_i == 12'hc8b;
-  assign _1068_[11] = csr_addr_i == 12'hc8c;
-  assign _1068_[12] = csr_addr_i == 12'hc8d;
-  assign _1068_[13] = csr_addr_i == 12'hc8e;
-  assign _1068_[14] = csr_addr_i == 12'hc8f;
-  assign _1068_[15] = csr_addr_i == 12'hc90;
-  assign _1068_[16] = csr_addr_i == 12'hc91;
-  assign _1068_[17] = csr_addr_i == 12'hc92;
-  assign _1068_[18] = csr_addr_i == 12'hc93;
-  assign _1068_[19] = csr_addr_i == 12'hc94;
-  assign _1068_[2] = csr_addr_i == 12'hc83;
-  assign _1068_[20] = csr_addr_i == 12'hc95;
-  assign _1068_[21] = csr_addr_i == 12'hc96;
-  assign _1068_[22] = csr_addr_i == 12'hc97;
-  assign _1068_[23] = csr_addr_i == 12'hc98;
-  assign _1068_[24] = csr_addr_i == 12'hc99;
-  assign _1068_[25] = csr_addr_i == 12'hc9a;
-  assign _1068_[26] = csr_addr_i == 12'hc9b;
-  assign _1068_[27] = csr_addr_i == 12'hc9c;
-  assign _1068_[28] = csr_addr_i == 12'hc9d;
-  assign _1068_[29] = csr_addr_i == 12'hc9e;
-  assign _1068_[3] = csr_addr_i == 12'hc84;
-  assign _1068_[30] = csr_addr_i == 12'hc9f;
-  assign _1068_[4] = csr_addr_i == 12'hc85;
-  assign _1068_[5] = csr_addr_i == 12'hc86;
-  assign _1068_[6] = csr_addr_i == 12'hc87;
-  assign _1068_[7] = csr_addr_i == 12'hc88;
-  assign _1068_[8] = csr_addr_i == 12'hc89;
-  assign _1068_[9] = csr_addr_i == 12'hc8a;
-  assign _1071_ = | _1070_;
-  assign _1070_[0] = csr_addr_i == 12'hc00;
-  assign _1070_[1] = csr_addr_i == 12'hc02;
-  assign _1070_[10] = csr_addr_i == 12'hc0b;
-  assign _1070_[11] = csr_addr_i == 12'hc0c;
-  assign _1070_[12] = csr_addr_i == 12'hc0d;
-  assign _1070_[13] = csr_addr_i == 12'hc0e;
-  assign _1070_[14] = csr_addr_i == 12'hc0f;
-  assign _1070_[15] = csr_addr_i == 12'hc10;
-  assign _1070_[16] = csr_addr_i == 12'hc11;
-  assign _1070_[17] = csr_addr_i == 12'hc12;
-  assign _1070_[18] = csr_addr_i == 12'hc13;
-  assign _1070_[19] = csr_addr_i == 12'hc14;
-  assign _1070_[2] = csr_addr_i == 12'hc03;
-  assign _1070_[20] = csr_addr_i == 12'hc15;
-  assign _1070_[21] = csr_addr_i == 12'hc16;
-  assign _1070_[22] = csr_addr_i == 12'hc17;
-  assign _1070_[23] = csr_addr_i == 12'hc18;
-  assign _1070_[24] = csr_addr_i == 12'hc19;
-  assign _1070_[25] = csr_addr_i == 12'hc1a;
-  assign _1070_[26] = csr_addr_i == 12'hc1b;
-  assign _1070_[27] = csr_addr_i == 12'hc1c;
-  assign _1070_[28] = csr_addr_i == 12'hc1d;
-  assign _1070_[29] = csr_addr_i == 12'hc1e;
-  assign _1070_[3] = csr_addr_i == 12'hc04;
-  assign _1070_[30] = csr_addr_i == 12'hc1f;
-  assign _1070_[4] = csr_addr_i == 12'hc05;
-  assign _1070_[5] = csr_addr_i == 12'hc06;
-  assign _1070_[6] = csr_addr_i == 12'hc07;
-  assign _1070_[7] = csr_addr_i == 12'hc08;
-  assign _1070_[8] = csr_addr_i == 12'hc09;
-  assign _1070_[9] = csr_addr_i == 12'hc0a;
-  assign _1073_ = | _1072_;
-  assign _1072_[0] = csr_addr_i == 12'hb80;
-  assign _1072_[1] = csr_addr_i == 12'hb82;
-  assign _1072_[10] = csr_addr_i == 12'hb8b;
-  assign _1072_[11] = csr_addr_i == 12'hb8c;
-  assign _1072_[12] = csr_addr_i == 12'hb8d;
-  assign _1072_[13] = csr_addr_i == 12'hb8e;
-  assign _1072_[14] = csr_addr_i == 12'hb8f;
-  assign _1072_[15] = csr_addr_i == 12'hb90;
-  assign _1072_[16] = csr_addr_i == 12'hb91;
-  assign _1072_[17] = csr_addr_i == 12'hb92;
-  assign _1072_[18] = csr_addr_i == 12'hb93;
-  assign _1072_[19] = csr_addr_i == 12'hb94;
-  assign _1072_[2] = csr_addr_i == 12'hb83;
-  assign _1072_[20] = csr_addr_i == 12'hb95;
-  assign _1072_[21] = csr_addr_i == 12'hb96;
-  assign _1072_[22] = csr_addr_i == 12'hb97;
-  assign _1072_[23] = csr_addr_i == 12'hb98;
-  assign _1072_[24] = csr_addr_i == 12'hb99;
-  assign _1072_[25] = csr_addr_i == 12'hb9a;
-  assign _1072_[26] = csr_addr_i == 12'hb9b;
-  assign _1072_[27] = csr_addr_i == 12'hb9c;
-  assign _1072_[28] = csr_addr_i == 12'hb9d;
-  assign _1072_[29] = csr_addr_i == 12'hb9e;
-  assign _1072_[3] = csr_addr_i == 12'hb84;
-  assign _1072_[30] = csr_addr_i == 12'hb9f;
-  assign _1072_[4] = csr_addr_i == 12'hb85;
-  assign _1072_[5] = csr_addr_i == 12'hb86;
-  assign _1072_[6] = csr_addr_i == 12'hb87;
-  assign _1072_[7] = csr_addr_i == 12'hb88;
-  assign _1072_[8] = csr_addr_i == 12'hb89;
-  assign _1072_[9] = csr_addr_i == 12'hb8a;
-  assign _1075_ = | _1074_;
-  assign _1074_[0] = csr_addr_i == 12'hb00;
-  assign _1074_[1] = csr_addr_i == 12'hb02;
-  assign _1074_[10] = csr_addr_i == 12'hb0b;
-  assign _1074_[11] = csr_addr_i == 12'hb0c;
-  assign _1074_[12] = csr_addr_i == 12'hb0d;
-  assign _1074_[13] = csr_addr_i == 12'hb0e;
-  assign _1074_[14] = csr_addr_i == 12'hb0f;
-  assign _1074_[15] = csr_addr_i == 12'hb10;
-  assign _1074_[16] = csr_addr_i == 12'hb11;
-  assign _1074_[17] = csr_addr_i == 12'hb12;
-  assign _1074_[18] = csr_addr_i == 12'hb13;
-  assign _1074_[19] = csr_addr_i == 12'hb14;
-  assign _1074_[2] = csr_addr_i == 12'hb03;
-  assign _1074_[20] = csr_addr_i == 12'hb15;
-  assign _1074_[21] = csr_addr_i == 12'hb16;
-  assign _1074_[22] = csr_addr_i == 12'hb17;
-  assign _1074_[23] = csr_addr_i == 12'hb18;
-  assign _1074_[24] = csr_addr_i == 12'hb19;
-  assign _1074_[25] = csr_addr_i == 12'hb1a;
-  assign _1074_[26] = csr_addr_i == 12'hb1b;
-  assign _1074_[27] = csr_addr_i == 12'hb1c;
-  assign _1074_[28] = csr_addr_i == 12'hb1d;
-  assign _1074_[29] = csr_addr_i == 12'hb1e;
-  assign _1074_[3] = csr_addr_i == 12'hb04;
-  assign _1074_[30] = csr_addr_i == 12'hb1f;
-  assign _1074_[4] = csr_addr_i == 12'hb05;
-  assign _1074_[5] = csr_addr_i == 12'hb06;
-  assign _1074_[6] = csr_addr_i == 12'hb07;
-  assign _1074_[7] = csr_addr_i == 12'hb08;
-  assign _1074_[8] = csr_addr_i == 12'hb09;
-  assign _1074_[9] = csr_addr_i == 12'hb0a;
-  assign _1077_ = | _1076_;
-  assign _1076_[0] = csr_addr_i == 12'h323;
-  assign _1076_[1] = csr_addr_i == 12'h324;
-  assign _1076_[10] = csr_addr_i == 12'h32d;
-  assign _1076_[11] = csr_addr_i == 12'h32e;
-  assign _1076_[12] = csr_addr_i == 12'h32f;
-  assign _1076_[13] = csr_addr_i == 12'h330;
-  assign _1076_[14] = csr_addr_i == 12'h331;
-  assign _1076_[15] = csr_addr_i == 12'h332;
-  assign _1076_[16] = csr_addr_i == 12'h333;
-  assign _1076_[17] = csr_addr_i == 12'h334;
-  assign _1076_[18] = csr_addr_i == 12'h335;
-  assign _1076_[19] = csr_addr_i == 12'h336;
-  assign _1076_[2] = csr_addr_i == 12'h325;
-  assign _1076_[20] = csr_addr_i == 12'h337;
-  assign _1076_[21] = csr_addr_i == 12'h338;
-  assign _1076_[22] = csr_addr_i == 12'h339;
-  assign _1076_[23] = csr_addr_i == 12'h33a;
-  assign _1076_[24] = csr_addr_i == 12'h33b;
-  assign _1076_[25] = csr_addr_i == 12'h33c;
-  assign _1076_[26] = csr_addr_i == 12'h33d;
-  assign _1076_[27] = csr_addr_i == 12'h33e;
-  assign _1076_[28] = csr_addr_i == 12'h33f;
-  assign _1076_[3] = csr_addr_i == 12'h326;
-  assign _1076_[4] = csr_addr_i == 12'h327;
-  assign _1076_[5] = csr_addr_i == 12'h328;
-  assign _1076_[6] = csr_addr_i == 12'h329;
-  assign _1076_[7] = csr_addr_i == 12'h32a;
-  assign _1076_[8] = csr_addr_i == 12'h32b;
-  assign _1076_[9] = csr_addr_i == 12'h32c;
-  assign _1078_ = csr_addr_i == 12'h320;
-  assign _1079_ = csr_addr_i == 12'h7b3;
-  assign _1080_ = csr_addr_i == 12'h7b2;
-  assign _1081_ = csr_addr_i == 12'h7b1;
-  assign _1082_ = csr_addr_i == 12'h7b0;
-  assign _1083_ = csr_addr_i == 12'h3bf;
-  assign _1084_ = csr_addr_i == 12'h3be;
-  assign _1085_ = csr_addr_i == 12'h3bd;
-  assign _1086_ = csr_addr_i == 12'h3bc;
-  assign _1087_ = csr_addr_i == 12'h3bb;
-  assign _1088_ = csr_addr_i == 12'h3ba;
-  assign _1089_ = csr_addr_i == 12'h3b9;
-  assign _1090_ = csr_addr_i == 12'h3b8;
-  assign _1091_ = csr_addr_i == 12'h3b7;
-  assign _1092_ = csr_addr_i == 12'h3b6;
-  assign _1093_ = csr_addr_i == 12'h3b5;
-  assign _1094_ = csr_addr_i == 12'h3b4;
-  assign _1095_ = csr_addr_i == 12'h3b3;
-  assign _1096_ = csr_addr_i == 12'h3b2;
-  assign _1097_ = csr_addr_i == 12'h3b1;
-  assign _1098_ = csr_addr_i == 12'h3b0;
-  assign _1099_ = csr_addr_i == 12'h3a3;
-  assign _1100_ = csr_addr_i == 12'h3a2;
-  assign _1101_ = csr_addr_i == 12'h3a1;
-  assign _1102_ = csr_addr_i == 12'h3a0;
-  assign _1103_ = csr_addr_i == 12'h344;
-  assign _1104_ = csr_addr_i == 12'h343;
-  assign _1105_ = csr_addr_i == 12'h342;
-  assign _1106_ = csr_addr_i == 12'h341;
-  assign _1107_ = csr_addr_i == 12'h305;
-  assign _1108_ = csr_addr_i == 12'h340;
-  assign _1109_ = csr_addr_i == 12'h306;
-  assign _1110_ = csr_addr_i == 12'h304;
-  assign _1111_ = csr_addr_i == 12'h301;
-  assign _1112_ = csr_addr_i == 12'h300;
-  assign _1113_ = csr_addr_i == 12'hf14;
-  assign _1114_ = csr_addr_i == 12'hf12;
-  function [0:0] _4754_;
+  assign csr_rdata_o[3] = _3854_(1'h0, { 1'h0, hart_id_i[3], mstatus_q[5], 1'h0, mie_q[17], 1'h0, mscratch_q[3], mtvec_q[3], mepc_q[3], mcause_q[3], mtval_q[3], irq_software_i, 20'h00000, dcsr_q[3], depc_q[3], dscratch0_q[3], dscratch1_q[3], 1'h0, _0048_[3], _0053_[3], _0064_[35], _0074_[3], _0083_[35], 3'h0, cpuctrlsts_part_q[3], _0161_[3], _0162_[3], _0163_[3] }, { _0925_, _0924_, _0923_, _0922_, _0921_, _0920_, _0919_, _0918_, _0917_, _0916_, _0915_, _0914_, _0913_, _0912_, _0911_, _0910_, _0909_, _0908_, _0907_, _0906_, _0905_, _0904_, _0903_, _0902_, _0901_, _0900_, _0899_, _0898_, _0897_, _0896_, _0895_, _0894_, _0893_, _0892_, _0891_, _0890_, _0889_, _0888_, _0886_, _0884_, _0882_, _0880_, _0878_, _0877_, _0876_, _0875_, _0874_, _0873_, _0872_ });
+  assign _0872_ = csr_addr_i == 12'hbc4;
+  assign _0873_ = csr_addr_i == 12'hbc2;
+  assign _0874_ = csr_addr_i == 12'hbc1;
+  assign _0875_ = csr_addr_i == 12'h7c0;
+  assign _0876_ = csr_addr_i == 12'h7a2;
+  assign _0877_ = csr_addr_i == 12'h7a1;
+  assign _0878_ = csr_addr_i == 12'h7a0;
+  assign _0880_ = | _0879_;
+  assign _0879_[0] = csr_addr_i == 12'hc80;
+  assign _0879_[1] = csr_addr_i == 12'hc82;
+  assign _0879_[10] = csr_addr_i == 12'hc8b;
+  assign _0879_[11] = csr_addr_i == 12'hc8c;
+  assign _0879_[12] = csr_addr_i == 12'hc8d;
+  assign _0879_[13] = csr_addr_i == 12'hc8e;
+  assign _0879_[14] = csr_addr_i == 12'hc8f;
+  assign _0879_[15] = csr_addr_i == 12'hc90;
+  assign _0879_[16] = csr_addr_i == 12'hc91;
+  assign _0879_[17] = csr_addr_i == 12'hc92;
+  assign _0879_[18] = csr_addr_i == 12'hc93;
+  assign _0879_[19] = csr_addr_i == 12'hc94;
+  assign _0879_[2] = csr_addr_i == 12'hc83;
+  assign _0879_[20] = csr_addr_i == 12'hc95;
+  assign _0879_[21] = csr_addr_i == 12'hc96;
+  assign _0879_[22] = csr_addr_i == 12'hc97;
+  assign _0879_[23] = csr_addr_i == 12'hc98;
+  assign _0879_[24] = csr_addr_i == 12'hc99;
+  assign _0879_[25] = csr_addr_i == 12'hc9a;
+  assign _0879_[26] = csr_addr_i == 12'hc9b;
+  assign _0879_[27] = csr_addr_i == 12'hc9c;
+  assign _0879_[28] = csr_addr_i == 12'hc9d;
+  assign _0879_[29] = csr_addr_i == 12'hc9e;
+  assign _0879_[3] = csr_addr_i == 12'hc84;
+  assign _0879_[30] = csr_addr_i == 12'hc9f;
+  assign _0879_[4] = csr_addr_i == 12'hc85;
+  assign _0879_[5] = csr_addr_i == 12'hc86;
+  assign _0879_[6] = csr_addr_i == 12'hc87;
+  assign _0879_[7] = csr_addr_i == 12'hc88;
+  assign _0879_[8] = csr_addr_i == 12'hc89;
+  assign _0879_[9] = csr_addr_i == 12'hc8a;
+  assign _0882_ = | _0881_;
+  assign _0881_[0] = csr_addr_i == 12'hc00;
+  assign _0881_[1] = csr_addr_i == 12'hc02;
+  assign _0881_[10] = csr_addr_i == 12'hc0b;
+  assign _0881_[11] = csr_addr_i == 12'hc0c;
+  assign _0881_[12] = csr_addr_i == 12'hc0d;
+  assign _0881_[13] = csr_addr_i == 12'hc0e;
+  assign _0881_[14] = csr_addr_i == 12'hc0f;
+  assign _0881_[15] = csr_addr_i == 12'hc10;
+  assign _0881_[16] = csr_addr_i == 12'hc11;
+  assign _0881_[17] = csr_addr_i == 12'hc12;
+  assign _0881_[18] = csr_addr_i == 12'hc13;
+  assign _0881_[19] = csr_addr_i == 12'hc14;
+  assign _0881_[2] = csr_addr_i == 12'hc03;
+  assign _0881_[20] = csr_addr_i == 12'hc15;
+  assign _0881_[21] = csr_addr_i == 12'hc16;
+  assign _0881_[22] = csr_addr_i == 12'hc17;
+  assign _0881_[23] = csr_addr_i == 12'hc18;
+  assign _0881_[24] = csr_addr_i == 12'hc19;
+  assign _0881_[25] = csr_addr_i == 12'hc1a;
+  assign _0881_[26] = csr_addr_i == 12'hc1b;
+  assign _0881_[27] = csr_addr_i == 12'hc1c;
+  assign _0881_[28] = csr_addr_i == 12'hc1d;
+  assign _0881_[29] = csr_addr_i == 12'hc1e;
+  assign _0881_[3] = csr_addr_i == 12'hc04;
+  assign _0881_[30] = csr_addr_i == 12'hc1f;
+  assign _0881_[4] = csr_addr_i == 12'hc05;
+  assign _0881_[5] = csr_addr_i == 12'hc06;
+  assign _0881_[6] = csr_addr_i == 12'hc07;
+  assign _0881_[7] = csr_addr_i == 12'hc08;
+  assign _0881_[8] = csr_addr_i == 12'hc09;
+  assign _0881_[9] = csr_addr_i == 12'hc0a;
+  assign _0884_ = | _0883_;
+  assign _0883_[0] = csr_addr_i == 12'hb80;
+  assign _0883_[1] = csr_addr_i == 12'hb82;
+  assign _0883_[10] = csr_addr_i == 12'hb8b;
+  assign _0883_[11] = csr_addr_i == 12'hb8c;
+  assign _0883_[12] = csr_addr_i == 12'hb8d;
+  assign _0883_[13] = csr_addr_i == 12'hb8e;
+  assign _0883_[14] = csr_addr_i == 12'hb8f;
+  assign _0883_[15] = csr_addr_i == 12'hb90;
+  assign _0883_[16] = csr_addr_i == 12'hb91;
+  assign _0883_[17] = csr_addr_i == 12'hb92;
+  assign _0883_[18] = csr_addr_i == 12'hb93;
+  assign _0883_[19] = csr_addr_i == 12'hb94;
+  assign _0883_[2] = csr_addr_i == 12'hb83;
+  assign _0883_[20] = csr_addr_i == 12'hb95;
+  assign _0883_[21] = csr_addr_i == 12'hb96;
+  assign _0883_[22] = csr_addr_i == 12'hb97;
+  assign _0883_[23] = csr_addr_i == 12'hb98;
+  assign _0883_[24] = csr_addr_i == 12'hb99;
+  assign _0883_[25] = csr_addr_i == 12'hb9a;
+  assign _0883_[26] = csr_addr_i == 12'hb9b;
+  assign _0883_[27] = csr_addr_i == 12'hb9c;
+  assign _0883_[28] = csr_addr_i == 12'hb9d;
+  assign _0883_[29] = csr_addr_i == 12'hb9e;
+  assign _0883_[3] = csr_addr_i == 12'hb84;
+  assign _0883_[30] = csr_addr_i == 12'hb9f;
+  assign _0883_[4] = csr_addr_i == 12'hb85;
+  assign _0883_[5] = csr_addr_i == 12'hb86;
+  assign _0883_[6] = csr_addr_i == 12'hb87;
+  assign _0883_[7] = csr_addr_i == 12'hb88;
+  assign _0883_[8] = csr_addr_i == 12'hb89;
+  assign _0883_[9] = csr_addr_i == 12'hb8a;
+  assign _0886_ = | _0885_;
+  assign _0885_[0] = csr_addr_i == 12'hb00;
+  assign _0885_[1] = csr_addr_i == 12'hb02;
+  assign _0885_[10] = csr_addr_i == 12'hb0b;
+  assign _0885_[11] = csr_addr_i == 12'hb0c;
+  assign _0885_[12] = csr_addr_i == 12'hb0d;
+  assign _0885_[13] = csr_addr_i == 12'hb0e;
+  assign _0885_[14] = csr_addr_i == 12'hb0f;
+  assign _0885_[15] = csr_addr_i == 12'hb10;
+  assign _0885_[16] = csr_addr_i == 12'hb11;
+  assign _0885_[17] = csr_addr_i == 12'hb12;
+  assign _0885_[18] = csr_addr_i == 12'hb13;
+  assign _0885_[19] = csr_addr_i == 12'hb14;
+  assign _0885_[2] = csr_addr_i == 12'hb03;
+  assign _0885_[20] = csr_addr_i == 12'hb15;
+  assign _0885_[21] = csr_addr_i == 12'hb16;
+  assign _0885_[22] = csr_addr_i == 12'hb17;
+  assign _0885_[23] = csr_addr_i == 12'hb18;
+  assign _0885_[24] = csr_addr_i == 12'hb19;
+  assign _0885_[25] = csr_addr_i == 12'hb1a;
+  assign _0885_[26] = csr_addr_i == 12'hb1b;
+  assign _0885_[27] = csr_addr_i == 12'hb1c;
+  assign _0885_[28] = csr_addr_i == 12'hb1d;
+  assign _0885_[29] = csr_addr_i == 12'hb1e;
+  assign _0885_[3] = csr_addr_i == 12'hb04;
+  assign _0885_[30] = csr_addr_i == 12'hb1f;
+  assign _0885_[4] = csr_addr_i == 12'hb05;
+  assign _0885_[5] = csr_addr_i == 12'hb06;
+  assign _0885_[6] = csr_addr_i == 12'hb07;
+  assign _0885_[7] = csr_addr_i == 12'hb08;
+  assign _0885_[8] = csr_addr_i == 12'hb09;
+  assign _0885_[9] = csr_addr_i == 12'hb0a;
+  assign _0888_ = | _0887_;
+  assign _0887_[0] = csr_addr_i == 12'h323;
+  assign _0887_[1] = csr_addr_i == 12'h324;
+  assign _0887_[10] = csr_addr_i == 12'h32d;
+  assign _0887_[11] = csr_addr_i == 12'h32e;
+  assign _0887_[12] = csr_addr_i == 12'h32f;
+  assign _0887_[13] = csr_addr_i == 12'h330;
+  assign _0887_[14] = csr_addr_i == 12'h331;
+  assign _0887_[15] = csr_addr_i == 12'h332;
+  assign _0887_[16] = csr_addr_i == 12'h333;
+  assign _0887_[17] = csr_addr_i == 12'h334;
+  assign _0887_[18] = csr_addr_i == 12'h335;
+  assign _0887_[19] = csr_addr_i == 12'h336;
+  assign _0887_[2] = csr_addr_i == 12'h325;
+  assign _0887_[20] = csr_addr_i == 12'h337;
+  assign _0887_[21] = csr_addr_i == 12'h338;
+  assign _0887_[22] = csr_addr_i == 12'h339;
+  assign _0887_[23] = csr_addr_i == 12'h33a;
+  assign _0887_[24] = csr_addr_i == 12'h33b;
+  assign _0887_[25] = csr_addr_i == 12'h33c;
+  assign _0887_[26] = csr_addr_i == 12'h33d;
+  assign _0887_[27] = csr_addr_i == 12'h33e;
+  assign _0887_[28] = csr_addr_i == 12'h33f;
+  assign _0887_[3] = csr_addr_i == 12'h326;
+  assign _0887_[4] = csr_addr_i == 12'h327;
+  assign _0887_[5] = csr_addr_i == 12'h328;
+  assign _0887_[6] = csr_addr_i == 12'h329;
+  assign _0887_[7] = csr_addr_i == 12'h32a;
+  assign _0887_[8] = csr_addr_i == 12'h32b;
+  assign _0887_[9] = csr_addr_i == 12'h32c;
+  assign _0889_ = csr_addr_i == 12'h320;
+  assign _0890_ = csr_addr_i == 12'h7b3;
+  assign _0891_ = csr_addr_i == 12'h7b2;
+  assign _0892_ = csr_addr_i == 12'h7b1;
+  assign _0893_ = csr_addr_i == 12'h7b0;
+  assign _0894_ = csr_addr_i == 12'h3bf;
+  assign _0895_ = csr_addr_i == 12'h3be;
+  assign _0896_ = csr_addr_i == 12'h3bd;
+  assign _0897_ = csr_addr_i == 12'h3bc;
+  assign _0898_ = csr_addr_i == 12'h3bb;
+  assign _0899_ = csr_addr_i == 12'h3ba;
+  assign _0900_ = csr_addr_i == 12'h3b9;
+  assign _0901_ = csr_addr_i == 12'h3b8;
+  assign _0902_ = csr_addr_i == 12'h3b7;
+  assign _0903_ = csr_addr_i == 12'h3b6;
+  assign _0904_ = csr_addr_i == 12'h3b5;
+  assign _0905_ = csr_addr_i == 12'h3b4;
+  assign _0906_ = csr_addr_i == 12'h3b3;
+  assign _0907_ = csr_addr_i == 12'h3b2;
+  assign _0908_ = csr_addr_i == 12'h3b1;
+  assign _0909_ = csr_addr_i == 12'h3b0;
+  assign _0910_ = csr_addr_i == 12'h3a3;
+  assign _0911_ = csr_addr_i == 12'h3a2;
+  assign _0912_ = csr_addr_i == 12'h3a1;
+  assign _0913_ = csr_addr_i == 12'h3a0;
+  assign _0914_ = csr_addr_i == 12'h344;
+  assign _0915_ = csr_addr_i == 12'h343;
+  assign _0916_ = csr_addr_i == 12'h342;
+  assign _0917_ = csr_addr_i == 12'h341;
+  assign _0918_ = csr_addr_i == 12'h305;
+  assign _0919_ = csr_addr_i == 12'h340;
+  assign _0920_ = csr_addr_i == 12'h306;
+  assign _0921_ = csr_addr_i == 12'h304;
+  assign _0922_ = csr_addr_i == 12'h301;
+  assign _0923_ = csr_addr_i == 12'h300;
+  assign _0924_ = csr_addr_i == 12'hf14;
+  assign _0925_ = csr_addr_i == 12'hf12;
+  function [0:0] _4057_;
     input [0:0] a;
     input [47:0] b;
     input [47:0] s;
     casez (s) // synopsys parallel_case
       48'b???????????????????????????????????????????????1:
-        _4754_ = b[0:0];
+        _4057_ = b[0:0];
       48'b??????????????????????????????????????????????1?:
-        _4754_ = b[1:1];
+        _4057_ = b[1:1];
       48'b?????????????????????????????????????????????1??:
-        _4754_ = b[2:2];
+        _4057_ = b[2:2];
       48'b????????????????????????????????????????????1???:
-        _4754_ = b[3:3];
+        _4057_ = b[3:3];
       48'b???????????????????????????????????????????1????:
-        _4754_ = b[4:4];
+        _4057_ = b[4:4];
       48'b??????????????????????????????????????????1?????:
-        _4754_ = b[5:5];
+        _4057_ = b[5:5];
       48'b?????????????????????????????????????????1??????:
-        _4754_ = b[6:6];
+        _4057_ = b[6:6];
       48'b????????????????????????????????????????1???????:
-        _4754_ = b[7:7];
+        _4057_ = b[7:7];
       48'b???????????????????????????????????????1????????:
-        _4754_ = b[8:8];
+        _4057_ = b[8:8];
       48'b??????????????????????????????????????1?????????:
-        _4754_ = b[9:9];
+        _4057_ = b[9:9];
       48'b?????????????????????????????????????1??????????:
-        _4754_ = b[10:10];
+        _4057_ = b[10:10];
       48'b????????????????????????????????????1???????????:
-        _4754_ = b[11:11];
+        _4057_ = b[11:11];
       48'b???????????????????????????????????1????????????:
-        _4754_ = b[12:12];
+        _4057_ = b[12:12];
       48'b??????????????????????????????????1?????????????:
-        _4754_ = b[13:13];
+        _4057_ = b[13:13];
       48'b?????????????????????????????????1??????????????:
-        _4754_ = b[14:14];
+        _4057_ = b[14:14];
       48'b????????????????????????????????1???????????????:
-        _4754_ = b[15:15];
+        _4057_ = b[15:15];
       48'b???????????????????????????????1????????????????:
-        _4754_ = b[16:16];
+        _4057_ = b[16:16];
       48'b??????????????????????????????1?????????????????:
-        _4754_ = b[17:17];
+        _4057_ = b[17:17];
       48'b?????????????????????????????1??????????????????:
-        _4754_ = b[18:18];
+        _4057_ = b[18:18];
       48'b????????????????????????????1???????????????????:
-        _4754_ = b[19:19];
+        _4057_ = b[19:19];
       48'b???????????????????????????1????????????????????:
-        _4754_ = b[20:20];
+        _4057_ = b[20:20];
       48'b??????????????????????????1?????????????????????:
-        _4754_ = b[21:21];
+        _4057_ = b[21:21];
       48'b?????????????????????????1??????????????????????:
-        _4754_ = b[22:22];
+        _4057_ = b[22:22];
       48'b????????????????????????1???????????????????????:
-        _4754_ = b[23:23];
+        _4057_ = b[23:23];
       48'b???????????????????????1????????????????????????:
-        _4754_ = b[24:24];
+        _4057_ = b[24:24];
       48'b??????????????????????1?????????????????????????:
-        _4754_ = b[25:25];
+        _4057_ = b[25:25];
       48'b?????????????????????1??????????????????????????:
-        _4754_ = b[26:26];
+        _4057_ = b[26:26];
       48'b????????????????????1???????????????????????????:
-        _4754_ = b[27:27];
+        _4057_ = b[27:27];
       48'b???????????????????1????????????????????????????:
-        _4754_ = b[28:28];
+        _4057_ = b[28:28];
       48'b??????????????????1?????????????????????????????:
-        _4754_ = b[29:29];
+        _4057_ = b[29:29];
       48'b?????????????????1??????????????????????????????:
-        _4754_ = b[30:30];
+        _4057_ = b[30:30];
       48'b????????????????1???????????????????????????????:
-        _4754_ = b[31:31];
+        _4057_ = b[31:31];
       48'b???????????????1????????????????????????????????:
-        _4754_ = b[32:32];
+        _4057_ = b[32:32];
       48'b??????????????1?????????????????????????????????:
-        _4754_ = b[33:33];
+        _4057_ = b[33:33];
       48'b?????????????1??????????????????????????????????:
-        _4754_ = b[34:34];
+        _4057_ = b[34:34];
       48'b????????????1???????????????????????????????????:
-        _4754_ = b[35:35];
+        _4057_ = b[35:35];
       48'b???????????1????????????????????????????????????:
-        _4754_ = b[36:36];
+        _4057_ = b[36:36];
       48'b??????????1?????????????????????????????????????:
-        _4754_ = b[37:37];
+        _4057_ = b[37:37];
       48'b?????????1??????????????????????????????????????:
-        _4754_ = b[38:38];
+        _4057_ = b[38:38];
       48'b????????1???????????????????????????????????????:
-        _4754_ = b[39:39];
+        _4057_ = b[39:39];
       48'b???????1????????????????????????????????????????:
-        _4754_ = b[40:40];
+        _4057_ = b[40:40];
       48'b??????1?????????????????????????????????????????:
-        _4754_ = b[41:41];
+        _4057_ = b[41:41];
       48'b?????1??????????????????????????????????????????:
-        _4754_ = b[42:42];
+        _4057_ = b[42:42];
       48'b????1???????????????????????????????????????????:
-        _4754_ = b[43:43];
+        _4057_ = b[43:43];
       48'b???1????????????????????????????????????????????:
-        _4754_ = b[44:44];
+        _4057_ = b[44:44];
       48'b??1?????????????????????????????????????????????:
-        _4754_ = b[45:45];
+        _4057_ = b[45:45];
       48'b?1??????????????????????????????????????????????:
-        _4754_ = b[46:46];
+        _4057_ = b[46:46];
       48'b1???????????????????????????????????????????????:
-        _4754_ = b[47:47];
+        _4057_ = b[47:47];
       default:
-        _4754_ = a;
+        _4057_ = a;
     endcase
   endfunction
-  assign csr_rdata_o[17] = _4754_(1'h0, { 1'h0, hart_id_i[17], mstatus_q[1], 1'h0, mie_q[1], 1'h0, mscratch_q[17], mtvec_q[17], mepc_q[17], _0024_[12], mtval_q[17], irq_fast_i[1], 20'h00000, dcsr_q[17], depc_q[17], dscratch0_q[17], dscratch1_q[17], 1'h0, _0048_[17], _0053_[17], _0064_[49], _0074_[17], _0083_[49], 3'h0, _0161_[17], _0162_[17], _0163_[17] }, { _1167_, _1166_, _1165_, _1164_, _1163_, _1162_, _1161_, _1160_, _1159_, _1158_, _1157_, _1156_, _1155_, _1154_, _1153_, _1152_, _1151_, _1150_, _1149_, _1148_, _1147_, _1146_, _1145_, _1144_, _1143_, _1142_, _1141_, _1140_, _1139_, _1138_, _1137_, _1136_, _1135_, _1134_, _1133_, _1132_, _1131_, _1130_, _1128_, _1126_, _1124_, _1122_, _1120_, _1119_, _1118_, _1117_, _1116_, _1115_ });
-  assign _1115_ = csr_addr_i == 12'hbc4;
-  assign _1116_ = csr_addr_i == 12'hbc2;
-  assign _1117_ = csr_addr_i == 12'hbc1;
-  assign _1118_ = csr_addr_i == 12'h7a2;
-  assign _1119_ = csr_addr_i == 12'h7a1;
-  assign _1120_ = csr_addr_i == 12'h7a0;
-  assign _1122_ = | _1121_;
-  assign _1121_[0] = csr_addr_i == 12'hc80;
-  assign _1121_[1] = csr_addr_i == 12'hc82;
-  assign _1121_[10] = csr_addr_i == 12'hc8b;
-  assign _1121_[11] = csr_addr_i == 12'hc8c;
-  assign _1121_[12] = csr_addr_i == 12'hc8d;
-  assign _1121_[13] = csr_addr_i == 12'hc8e;
-  assign _1121_[14] = csr_addr_i == 12'hc8f;
-  assign _1121_[15] = csr_addr_i == 12'hc90;
-  assign _1121_[16] = csr_addr_i == 12'hc91;
-  assign _1121_[17] = csr_addr_i == 12'hc92;
-  assign _1121_[18] = csr_addr_i == 12'hc93;
-  assign _1121_[19] = csr_addr_i == 12'hc94;
-  assign _1121_[2] = csr_addr_i == 12'hc83;
-  assign _1121_[20] = csr_addr_i == 12'hc95;
-  assign _1121_[21] = csr_addr_i == 12'hc96;
-  assign _1121_[22] = csr_addr_i == 12'hc97;
-  assign _1121_[23] = csr_addr_i == 12'hc98;
-  assign _1121_[24] = csr_addr_i == 12'hc99;
-  assign _1121_[25] = csr_addr_i == 12'hc9a;
-  assign _1121_[26] = csr_addr_i == 12'hc9b;
-  assign _1121_[27] = csr_addr_i == 12'hc9c;
-  assign _1121_[28] = csr_addr_i == 12'hc9d;
-  assign _1121_[29] = csr_addr_i == 12'hc9e;
-  assign _1121_[3] = csr_addr_i == 12'hc84;
-  assign _1121_[30] = csr_addr_i == 12'hc9f;
-  assign _1121_[4] = csr_addr_i == 12'hc85;
-  assign _1121_[5] = csr_addr_i == 12'hc86;
-  assign _1121_[6] = csr_addr_i == 12'hc87;
-  assign _1121_[7] = csr_addr_i == 12'hc88;
-  assign _1121_[8] = csr_addr_i == 12'hc89;
-  assign _1121_[9] = csr_addr_i == 12'hc8a;
-  assign _1124_ = | _1123_;
-  assign _1123_[0] = csr_addr_i == 12'hc00;
-  assign _1123_[1] = csr_addr_i == 12'hc02;
-  assign _1123_[10] = csr_addr_i == 12'hc0b;
-  assign _1123_[11] = csr_addr_i == 12'hc0c;
-  assign _1123_[12] = csr_addr_i == 12'hc0d;
-  assign _1123_[13] = csr_addr_i == 12'hc0e;
-  assign _1123_[14] = csr_addr_i == 12'hc0f;
-  assign _1123_[15] = csr_addr_i == 12'hc10;
-  assign _1123_[16] = csr_addr_i == 12'hc11;
-  assign _1123_[17] = csr_addr_i == 12'hc12;
-  assign _1123_[18] = csr_addr_i == 12'hc13;
-  assign _1123_[19] = csr_addr_i == 12'hc14;
-  assign _1123_[2] = csr_addr_i == 12'hc03;
-  assign _1123_[20] = csr_addr_i == 12'hc15;
-  assign _1123_[21] = csr_addr_i == 12'hc16;
-  assign _1123_[22] = csr_addr_i == 12'hc17;
-  assign _1123_[23] = csr_addr_i == 12'hc18;
-  assign _1123_[24] = csr_addr_i == 12'hc19;
-  assign _1123_[25] = csr_addr_i == 12'hc1a;
-  assign _1123_[26] = csr_addr_i == 12'hc1b;
-  assign _1123_[27] = csr_addr_i == 12'hc1c;
-  assign _1123_[28] = csr_addr_i == 12'hc1d;
-  assign _1123_[29] = csr_addr_i == 12'hc1e;
-  assign _1123_[3] = csr_addr_i == 12'hc04;
-  assign _1123_[30] = csr_addr_i == 12'hc1f;
-  assign _1123_[4] = csr_addr_i == 12'hc05;
-  assign _1123_[5] = csr_addr_i == 12'hc06;
-  assign _1123_[6] = csr_addr_i == 12'hc07;
-  assign _1123_[7] = csr_addr_i == 12'hc08;
-  assign _1123_[8] = csr_addr_i == 12'hc09;
-  assign _1123_[9] = csr_addr_i == 12'hc0a;
-  assign _1126_ = | _1125_;
-  assign _1125_[0] = csr_addr_i == 12'hb80;
-  assign _1125_[1] = csr_addr_i == 12'hb82;
-  assign _1125_[10] = csr_addr_i == 12'hb8b;
-  assign _1125_[11] = csr_addr_i == 12'hb8c;
-  assign _1125_[12] = csr_addr_i == 12'hb8d;
-  assign _1125_[13] = csr_addr_i == 12'hb8e;
-  assign _1125_[14] = csr_addr_i == 12'hb8f;
-  assign _1125_[15] = csr_addr_i == 12'hb90;
-  assign _1125_[16] = csr_addr_i == 12'hb91;
-  assign _1125_[17] = csr_addr_i == 12'hb92;
-  assign _1125_[18] = csr_addr_i == 12'hb93;
-  assign _1125_[19] = csr_addr_i == 12'hb94;
-  assign _1125_[2] = csr_addr_i == 12'hb83;
-  assign _1125_[20] = csr_addr_i == 12'hb95;
-  assign _1125_[21] = csr_addr_i == 12'hb96;
-  assign _1125_[22] = csr_addr_i == 12'hb97;
-  assign _1125_[23] = csr_addr_i == 12'hb98;
-  assign _1125_[24] = csr_addr_i == 12'hb99;
-  assign _1125_[25] = csr_addr_i == 12'hb9a;
-  assign _1125_[26] = csr_addr_i == 12'hb9b;
-  assign _1125_[27] = csr_addr_i == 12'hb9c;
-  assign _1125_[28] = csr_addr_i == 12'hb9d;
-  assign _1125_[29] = csr_addr_i == 12'hb9e;
-  assign _1125_[3] = csr_addr_i == 12'hb84;
-  assign _1125_[30] = csr_addr_i == 12'hb9f;
-  assign _1125_[4] = csr_addr_i == 12'hb85;
-  assign _1125_[5] = csr_addr_i == 12'hb86;
-  assign _1125_[6] = csr_addr_i == 12'hb87;
-  assign _1125_[7] = csr_addr_i == 12'hb88;
-  assign _1125_[8] = csr_addr_i == 12'hb89;
-  assign _1125_[9] = csr_addr_i == 12'hb8a;
-  assign _1128_ = | _1127_;
-  assign _1127_[0] = csr_addr_i == 12'hb00;
-  assign _1127_[1] = csr_addr_i == 12'hb02;
-  assign _1127_[10] = csr_addr_i == 12'hb0b;
-  assign _1127_[11] = csr_addr_i == 12'hb0c;
-  assign _1127_[12] = csr_addr_i == 12'hb0d;
-  assign _1127_[13] = csr_addr_i == 12'hb0e;
-  assign _1127_[14] = csr_addr_i == 12'hb0f;
-  assign _1127_[15] = csr_addr_i == 12'hb10;
-  assign _1127_[16] = csr_addr_i == 12'hb11;
-  assign _1127_[17] = csr_addr_i == 12'hb12;
-  assign _1127_[18] = csr_addr_i == 12'hb13;
-  assign _1127_[19] = csr_addr_i == 12'hb14;
-  assign _1127_[2] = csr_addr_i == 12'hb03;
-  assign _1127_[20] = csr_addr_i == 12'hb15;
-  assign _1127_[21] = csr_addr_i == 12'hb16;
-  assign _1127_[22] = csr_addr_i == 12'hb17;
-  assign _1127_[23] = csr_addr_i == 12'hb18;
-  assign _1127_[24] = csr_addr_i == 12'hb19;
-  assign _1127_[25] = csr_addr_i == 12'hb1a;
-  assign _1127_[26] = csr_addr_i == 12'hb1b;
-  assign _1127_[27] = csr_addr_i == 12'hb1c;
-  assign _1127_[28] = csr_addr_i == 12'hb1d;
-  assign _1127_[29] = csr_addr_i == 12'hb1e;
-  assign _1127_[3] = csr_addr_i == 12'hb04;
-  assign _1127_[30] = csr_addr_i == 12'hb1f;
-  assign _1127_[4] = csr_addr_i == 12'hb05;
-  assign _1127_[5] = csr_addr_i == 12'hb06;
-  assign _1127_[6] = csr_addr_i == 12'hb07;
-  assign _1127_[7] = csr_addr_i == 12'hb08;
-  assign _1127_[8] = csr_addr_i == 12'hb09;
-  assign _1127_[9] = csr_addr_i == 12'hb0a;
-  assign _1130_ = | _1129_;
-  assign _1129_[0] = csr_addr_i == 12'h323;
-  assign _1129_[1] = csr_addr_i == 12'h324;
-  assign _1129_[10] = csr_addr_i == 12'h32d;
-  assign _1129_[11] = csr_addr_i == 12'h32e;
-  assign _1129_[12] = csr_addr_i == 12'h32f;
-  assign _1129_[13] = csr_addr_i == 12'h330;
-  assign _1129_[14] = csr_addr_i == 12'h331;
-  assign _1129_[15] = csr_addr_i == 12'h332;
-  assign _1129_[16] = csr_addr_i == 12'h333;
-  assign _1129_[17] = csr_addr_i == 12'h334;
-  assign _1129_[18] = csr_addr_i == 12'h335;
-  assign _1129_[19] = csr_addr_i == 12'h336;
-  assign _1129_[2] = csr_addr_i == 12'h325;
-  assign _1129_[20] = csr_addr_i == 12'h337;
-  assign _1129_[21] = csr_addr_i == 12'h338;
-  assign _1129_[22] = csr_addr_i == 12'h339;
-  assign _1129_[23] = csr_addr_i == 12'h33a;
-  assign _1129_[24] = csr_addr_i == 12'h33b;
-  assign _1129_[25] = csr_addr_i == 12'h33c;
-  assign _1129_[26] = csr_addr_i == 12'h33d;
-  assign _1129_[27] = csr_addr_i == 12'h33e;
-  assign _1129_[28] = csr_addr_i == 12'h33f;
-  assign _1129_[3] = csr_addr_i == 12'h326;
-  assign _1129_[4] = csr_addr_i == 12'h327;
-  assign _1129_[5] = csr_addr_i == 12'h328;
-  assign _1129_[6] = csr_addr_i == 12'h329;
-  assign _1129_[7] = csr_addr_i == 12'h32a;
-  assign _1129_[8] = csr_addr_i == 12'h32b;
-  assign _1129_[9] = csr_addr_i == 12'h32c;
-  assign _1131_ = csr_addr_i == 12'h320;
-  assign _1132_ = csr_addr_i == 12'h7b3;
-  assign _1133_ = csr_addr_i == 12'h7b2;
-  assign _1134_ = csr_addr_i == 12'h7b1;
-  assign _1135_ = csr_addr_i == 12'h7b0;
-  assign _1136_ = csr_addr_i == 12'h3bf;
-  assign _1137_ = csr_addr_i == 12'h3be;
-  assign _1138_ = csr_addr_i == 12'h3bd;
-  assign _1139_ = csr_addr_i == 12'h3bc;
-  assign _1140_ = csr_addr_i == 12'h3bb;
-  assign _1141_ = csr_addr_i == 12'h3ba;
-  assign _1142_ = csr_addr_i == 12'h3b9;
-  assign _1143_ = csr_addr_i == 12'h3b8;
-  assign _1144_ = csr_addr_i == 12'h3b7;
-  assign _1145_ = csr_addr_i == 12'h3b6;
-  assign _1146_ = csr_addr_i == 12'h3b5;
-  assign _1147_ = csr_addr_i == 12'h3b4;
-  assign _1148_ = csr_addr_i == 12'h3b3;
-  assign _1149_ = csr_addr_i == 12'h3b2;
-  assign _1150_ = csr_addr_i == 12'h3b1;
-  assign _1151_ = csr_addr_i == 12'h3b0;
-  assign _1152_ = csr_addr_i == 12'h3a3;
-  assign _1153_ = csr_addr_i == 12'h3a2;
-  assign _1154_ = csr_addr_i == 12'h3a1;
-  assign _1155_ = csr_addr_i == 12'h3a0;
-  assign _1156_ = csr_addr_i == 12'h344;
-  assign _1157_ = csr_addr_i == 12'h343;
-  assign _1158_ = csr_addr_i == 12'h342;
-  assign _1159_ = csr_addr_i == 12'h341;
-  assign _1160_ = csr_addr_i == 12'h305;
-  assign _1161_ = csr_addr_i == 12'h340;
-  assign _1162_ = csr_addr_i == 12'h306;
-  assign _1163_ = csr_addr_i == 12'h304;
-  assign _1164_ = csr_addr_i == 12'h301;
-  assign _1165_ = csr_addr_i == 12'h300;
-  assign _1166_ = csr_addr_i == 12'hf14;
-  assign _1167_ = csr_addr_i == 12'hf12;
-  function [1:0] _4956_;
+  assign csr_rdata_o[17] = _4057_(1'h0, { 1'h0, hart_id_i[17], mstatus_q[1], 1'h0, mie_q[1], 1'h0, mscratch_q[17], mtvec_q[17], mepc_q[17], _0024_[12], mtval_q[17], irq_fast_i[1], 20'h00000, dcsr_q[17], depc_q[17], dscratch0_q[17], dscratch1_q[17], 1'h0, _0048_[17], _0053_[17], _0064_[49], _0074_[17], _0083_[49], 3'h0, _0161_[17], _0162_[17], _0163_[17] }, { _0978_, _0977_, _0976_, _0975_, _0974_, _0973_, _0972_, _0971_, _0970_, _0969_, _0968_, _0967_, _0966_, _0965_, _0964_, _0963_, _0962_, _0961_, _0960_, _0959_, _0958_, _0957_, _0956_, _0955_, _0954_, _0953_, _0952_, _0951_, _0950_, _0949_, _0948_, _0947_, _0946_, _0945_, _0944_, _0943_, _0942_, _0941_, _0939_, _0937_, _0935_, _0933_, _0931_, _0930_, _0929_, _0928_, _0927_, _0926_ });
+  assign _0926_ = csr_addr_i == 12'hbc4;
+  assign _0927_ = csr_addr_i == 12'hbc2;
+  assign _0928_ = csr_addr_i == 12'hbc1;
+  assign _0929_ = csr_addr_i == 12'h7a2;
+  assign _0930_ = csr_addr_i == 12'h7a1;
+  assign _0931_ = csr_addr_i == 12'h7a0;
+  assign _0933_ = | _0932_;
+  assign _0932_[0] = csr_addr_i == 12'hc80;
+  assign _0932_[1] = csr_addr_i == 12'hc82;
+  assign _0932_[10] = csr_addr_i == 12'hc8b;
+  assign _0932_[11] = csr_addr_i == 12'hc8c;
+  assign _0932_[12] = csr_addr_i == 12'hc8d;
+  assign _0932_[13] = csr_addr_i == 12'hc8e;
+  assign _0932_[14] = csr_addr_i == 12'hc8f;
+  assign _0932_[15] = csr_addr_i == 12'hc90;
+  assign _0932_[16] = csr_addr_i == 12'hc91;
+  assign _0932_[17] = csr_addr_i == 12'hc92;
+  assign _0932_[18] = csr_addr_i == 12'hc93;
+  assign _0932_[19] = csr_addr_i == 12'hc94;
+  assign _0932_[2] = csr_addr_i == 12'hc83;
+  assign _0932_[20] = csr_addr_i == 12'hc95;
+  assign _0932_[21] = csr_addr_i == 12'hc96;
+  assign _0932_[22] = csr_addr_i == 12'hc97;
+  assign _0932_[23] = csr_addr_i == 12'hc98;
+  assign _0932_[24] = csr_addr_i == 12'hc99;
+  assign _0932_[25] = csr_addr_i == 12'hc9a;
+  assign _0932_[26] = csr_addr_i == 12'hc9b;
+  assign _0932_[27] = csr_addr_i == 12'hc9c;
+  assign _0932_[28] = csr_addr_i == 12'hc9d;
+  assign _0932_[29] = csr_addr_i == 12'hc9e;
+  assign _0932_[3] = csr_addr_i == 12'hc84;
+  assign _0932_[30] = csr_addr_i == 12'hc9f;
+  assign _0932_[4] = csr_addr_i == 12'hc85;
+  assign _0932_[5] = csr_addr_i == 12'hc86;
+  assign _0932_[6] = csr_addr_i == 12'hc87;
+  assign _0932_[7] = csr_addr_i == 12'hc88;
+  assign _0932_[8] = csr_addr_i == 12'hc89;
+  assign _0932_[9] = csr_addr_i == 12'hc8a;
+  assign _0935_ = | _0934_;
+  assign _0934_[0] = csr_addr_i == 12'hc00;
+  assign _0934_[1] = csr_addr_i == 12'hc02;
+  assign _0934_[10] = csr_addr_i == 12'hc0b;
+  assign _0934_[11] = csr_addr_i == 12'hc0c;
+  assign _0934_[12] = csr_addr_i == 12'hc0d;
+  assign _0934_[13] = csr_addr_i == 12'hc0e;
+  assign _0934_[14] = csr_addr_i == 12'hc0f;
+  assign _0934_[15] = csr_addr_i == 12'hc10;
+  assign _0934_[16] = csr_addr_i == 12'hc11;
+  assign _0934_[17] = csr_addr_i == 12'hc12;
+  assign _0934_[18] = csr_addr_i == 12'hc13;
+  assign _0934_[19] = csr_addr_i == 12'hc14;
+  assign _0934_[2] = csr_addr_i == 12'hc03;
+  assign _0934_[20] = csr_addr_i == 12'hc15;
+  assign _0934_[21] = csr_addr_i == 12'hc16;
+  assign _0934_[22] = csr_addr_i == 12'hc17;
+  assign _0934_[23] = csr_addr_i == 12'hc18;
+  assign _0934_[24] = csr_addr_i == 12'hc19;
+  assign _0934_[25] = csr_addr_i == 12'hc1a;
+  assign _0934_[26] = csr_addr_i == 12'hc1b;
+  assign _0934_[27] = csr_addr_i == 12'hc1c;
+  assign _0934_[28] = csr_addr_i == 12'hc1d;
+  assign _0934_[29] = csr_addr_i == 12'hc1e;
+  assign _0934_[3] = csr_addr_i == 12'hc04;
+  assign _0934_[30] = csr_addr_i == 12'hc1f;
+  assign _0934_[4] = csr_addr_i == 12'hc05;
+  assign _0934_[5] = csr_addr_i == 12'hc06;
+  assign _0934_[6] = csr_addr_i == 12'hc07;
+  assign _0934_[7] = csr_addr_i == 12'hc08;
+  assign _0934_[8] = csr_addr_i == 12'hc09;
+  assign _0934_[9] = csr_addr_i == 12'hc0a;
+  assign _0937_ = | _0936_;
+  assign _0936_[0] = csr_addr_i == 12'hb80;
+  assign _0936_[1] = csr_addr_i == 12'hb82;
+  assign _0936_[10] = csr_addr_i == 12'hb8b;
+  assign _0936_[11] = csr_addr_i == 12'hb8c;
+  assign _0936_[12] = csr_addr_i == 12'hb8d;
+  assign _0936_[13] = csr_addr_i == 12'hb8e;
+  assign _0936_[14] = csr_addr_i == 12'hb8f;
+  assign _0936_[15] = csr_addr_i == 12'hb90;
+  assign _0936_[16] = csr_addr_i == 12'hb91;
+  assign _0936_[17] = csr_addr_i == 12'hb92;
+  assign _0936_[18] = csr_addr_i == 12'hb93;
+  assign _0936_[19] = csr_addr_i == 12'hb94;
+  assign _0936_[2] = csr_addr_i == 12'hb83;
+  assign _0936_[20] = csr_addr_i == 12'hb95;
+  assign _0936_[21] = csr_addr_i == 12'hb96;
+  assign _0936_[22] = csr_addr_i == 12'hb97;
+  assign _0936_[23] = csr_addr_i == 12'hb98;
+  assign _0936_[24] = csr_addr_i == 12'hb99;
+  assign _0936_[25] = csr_addr_i == 12'hb9a;
+  assign _0936_[26] = csr_addr_i == 12'hb9b;
+  assign _0936_[27] = csr_addr_i == 12'hb9c;
+  assign _0936_[28] = csr_addr_i == 12'hb9d;
+  assign _0936_[29] = csr_addr_i == 12'hb9e;
+  assign _0936_[3] = csr_addr_i == 12'hb84;
+  assign _0936_[30] = csr_addr_i == 12'hb9f;
+  assign _0936_[4] = csr_addr_i == 12'hb85;
+  assign _0936_[5] = csr_addr_i == 12'hb86;
+  assign _0936_[6] = csr_addr_i == 12'hb87;
+  assign _0936_[7] = csr_addr_i == 12'hb88;
+  assign _0936_[8] = csr_addr_i == 12'hb89;
+  assign _0936_[9] = csr_addr_i == 12'hb8a;
+  assign _0939_ = | _0938_;
+  assign _0938_[0] = csr_addr_i == 12'hb00;
+  assign _0938_[1] = csr_addr_i == 12'hb02;
+  assign _0938_[10] = csr_addr_i == 12'hb0b;
+  assign _0938_[11] = csr_addr_i == 12'hb0c;
+  assign _0938_[12] = csr_addr_i == 12'hb0d;
+  assign _0938_[13] = csr_addr_i == 12'hb0e;
+  assign _0938_[14] = csr_addr_i == 12'hb0f;
+  assign _0938_[15] = csr_addr_i == 12'hb10;
+  assign _0938_[16] = csr_addr_i == 12'hb11;
+  assign _0938_[17] = csr_addr_i == 12'hb12;
+  assign _0938_[18] = csr_addr_i == 12'hb13;
+  assign _0938_[19] = csr_addr_i == 12'hb14;
+  assign _0938_[2] = csr_addr_i == 12'hb03;
+  assign _0938_[20] = csr_addr_i == 12'hb15;
+  assign _0938_[21] = csr_addr_i == 12'hb16;
+  assign _0938_[22] = csr_addr_i == 12'hb17;
+  assign _0938_[23] = csr_addr_i == 12'hb18;
+  assign _0938_[24] = csr_addr_i == 12'hb19;
+  assign _0938_[25] = csr_addr_i == 12'hb1a;
+  assign _0938_[26] = csr_addr_i == 12'hb1b;
+  assign _0938_[27] = csr_addr_i == 12'hb1c;
+  assign _0938_[28] = csr_addr_i == 12'hb1d;
+  assign _0938_[29] = csr_addr_i == 12'hb1e;
+  assign _0938_[3] = csr_addr_i == 12'hb04;
+  assign _0938_[30] = csr_addr_i == 12'hb1f;
+  assign _0938_[4] = csr_addr_i == 12'hb05;
+  assign _0938_[5] = csr_addr_i == 12'hb06;
+  assign _0938_[6] = csr_addr_i == 12'hb07;
+  assign _0938_[7] = csr_addr_i == 12'hb08;
+  assign _0938_[8] = csr_addr_i == 12'hb09;
+  assign _0938_[9] = csr_addr_i == 12'hb0a;
+  assign _0941_ = | _0940_;
+  assign _0940_[0] = csr_addr_i == 12'h323;
+  assign _0940_[1] = csr_addr_i == 12'h324;
+  assign _0940_[10] = csr_addr_i == 12'h32d;
+  assign _0940_[11] = csr_addr_i == 12'h32e;
+  assign _0940_[12] = csr_addr_i == 12'h32f;
+  assign _0940_[13] = csr_addr_i == 12'h330;
+  assign _0940_[14] = csr_addr_i == 12'h331;
+  assign _0940_[15] = csr_addr_i == 12'h332;
+  assign _0940_[16] = csr_addr_i == 12'h333;
+  assign _0940_[17] = csr_addr_i == 12'h334;
+  assign _0940_[18] = csr_addr_i == 12'h335;
+  assign _0940_[19] = csr_addr_i == 12'h336;
+  assign _0940_[2] = csr_addr_i == 12'h325;
+  assign _0940_[20] = csr_addr_i == 12'h337;
+  assign _0940_[21] = csr_addr_i == 12'h338;
+  assign _0940_[22] = csr_addr_i == 12'h339;
+  assign _0940_[23] = csr_addr_i == 12'h33a;
+  assign _0940_[24] = csr_addr_i == 12'h33b;
+  assign _0940_[25] = csr_addr_i == 12'h33c;
+  assign _0940_[26] = csr_addr_i == 12'h33d;
+  assign _0940_[27] = csr_addr_i == 12'h33e;
+  assign _0940_[28] = csr_addr_i == 12'h33f;
+  assign _0940_[3] = csr_addr_i == 12'h326;
+  assign _0940_[4] = csr_addr_i == 12'h327;
+  assign _0940_[5] = csr_addr_i == 12'h328;
+  assign _0940_[6] = csr_addr_i == 12'h329;
+  assign _0940_[7] = csr_addr_i == 12'h32a;
+  assign _0940_[8] = csr_addr_i == 12'h32b;
+  assign _0940_[9] = csr_addr_i == 12'h32c;
+  assign _0942_ = csr_addr_i == 12'h320;
+  assign _0943_ = csr_addr_i == 12'h7b3;
+  assign _0944_ = csr_addr_i == 12'h7b2;
+  assign _0945_ = csr_addr_i == 12'h7b1;
+  assign _0946_ = csr_addr_i == 12'h7b0;
+  assign _0947_ = csr_addr_i == 12'h3bf;
+  assign _0948_ = csr_addr_i == 12'h3be;
+  assign _0949_ = csr_addr_i == 12'h3bd;
+  assign _0950_ = csr_addr_i == 12'h3bc;
+  assign _0951_ = csr_addr_i == 12'h3bb;
+  assign _0952_ = csr_addr_i == 12'h3ba;
+  assign _0953_ = csr_addr_i == 12'h3b9;
+  assign _0954_ = csr_addr_i == 12'h3b8;
+  assign _0955_ = csr_addr_i == 12'h3b7;
+  assign _0956_ = csr_addr_i == 12'h3b6;
+  assign _0957_ = csr_addr_i == 12'h3b5;
+  assign _0958_ = csr_addr_i == 12'h3b4;
+  assign _0959_ = csr_addr_i == 12'h3b3;
+  assign _0960_ = csr_addr_i == 12'h3b2;
+  assign _0961_ = csr_addr_i == 12'h3b1;
+  assign _0962_ = csr_addr_i == 12'h3b0;
+  assign _0963_ = csr_addr_i == 12'h3a3;
+  assign _0964_ = csr_addr_i == 12'h3a2;
+  assign _0965_ = csr_addr_i == 12'h3a1;
+  assign _0966_ = csr_addr_i == 12'h3a0;
+  assign _0967_ = csr_addr_i == 12'h344;
+  assign _0968_ = csr_addr_i == 12'h343;
+  assign _0969_ = csr_addr_i == 12'h342;
+  assign _0970_ = csr_addr_i == 12'h341;
+  assign _0971_ = csr_addr_i == 12'h305;
+  assign _0972_ = csr_addr_i == 12'h340;
+  assign _0973_ = csr_addr_i == 12'h306;
+  assign _0974_ = csr_addr_i == 12'h304;
+  assign _0975_ = csr_addr_i == 12'h301;
+  assign _0976_ = csr_addr_i == 12'h300;
+  assign _0977_ = csr_addr_i == 12'hf14;
+  assign _0978_ = csr_addr_i == 12'hf12;
+  function [1:0] _4259_;
     input [1:0] a;
     input [89:0] b;
     input [44:0] s;
     casez (s) // synopsys parallel_case
       45'b????????????????????????????????????????????1:
-        _4956_ = b[1:0];
+        _4259_ = b[1:0];
       45'b???????????????????????????????????????????1?:
-        _4956_ = b[3:2];
+        _4259_ = b[3:2];
       45'b??????????????????????????????????????????1??:
-        _4956_ = b[5:4];
+        _4259_ = b[5:4];
       45'b?????????????????????????????????????????1???:
-        _4956_ = b[7:6];
+        _4259_ = b[7:6];
       45'b????????????????????????????????????????1????:
-        _4956_ = b[9:8];
+        _4259_ = b[9:8];
       45'b???????????????????????????????????????1?????:
-        _4956_ = b[11:10];
+        _4259_ = b[11:10];
       45'b??????????????????????????????????????1??????:
-        _4956_ = b[13:12];
+        _4259_ = b[13:12];
       45'b?????????????????????????????????????1???????:
-        _4956_ = b[15:14];
+        _4259_ = b[15:14];
       45'b????????????????????????????????????1????????:
-        _4956_ = b[17:16];
+        _4259_ = b[17:16];
       45'b???????????????????????????????????1?????????:
-        _4956_ = b[19:18];
+        _4259_ = b[19:18];
       45'b??????????????????????????????????1??????????:
-        _4956_ = b[21:20];
+        _4259_ = b[21:20];
       45'b?????????????????????????????????1???????????:
-        _4956_ = b[23:22];
+        _4259_ = b[23:22];
       45'b????????????????????????????????1????????????:
-        _4956_ = b[25:24];
+        _4259_ = b[25:24];
       45'b???????????????????????????????1?????????????:
-        _4956_ = b[27:26];
+        _4259_ = b[27:26];
       45'b??????????????????????????????1??????????????:
-        _4956_ = b[29:28];
+        _4259_ = b[29:28];
       45'b?????????????????????????????1???????????????:
-        _4956_ = b[31:30];
+        _4259_ = b[31:30];
       45'b????????????????????????????1????????????????:
-        _4956_ = b[33:32];
+        _4259_ = b[33:32];
       45'b???????????????????????????1?????????????????:
-        _4956_ = b[35:34];
+        _4259_ = b[35:34];
       45'b??????????????????????????1??????????????????:
-        _4956_ = b[37:36];
+        _4259_ = b[37:36];
       45'b?????????????????????????1???????????????????:
-        _4956_ = b[39:38];
+        _4259_ = b[39:38];
       45'b????????????????????????1????????????????????:
-        _4956_ = b[41:40];
+        _4259_ = b[41:40];
       45'b???????????????????????1?????????????????????:
-        _4956_ = b[43:42];
+        _4259_ = b[43:42];
       45'b??????????????????????1??????????????????????:
-        _4956_ = b[45:44];
+        _4259_ = b[45:44];
       45'b?????????????????????1???????????????????????:
-        _4956_ = b[47:46];
+        _4259_ = b[47:46];
       45'b????????????????????1????????????????????????:
-        _4956_ = b[49:48];
+        _4259_ = b[49:48];
       45'b???????????????????1?????????????????????????:
-        _4956_ = b[51:50];
+        _4259_ = b[51:50];
       45'b??????????????????1??????????????????????????:
-        _4956_ = b[53:52];
+        _4259_ = b[53:52];
       45'b?????????????????1???????????????????????????:
-        _4956_ = b[55:54];
+        _4259_ = b[55:54];
       45'b????????????????1????????????????????????????:
-        _4956_ = b[57:56];
+        _4259_ = b[57:56];
       45'b???????????????1?????????????????????????????:
-        _4956_ = b[59:58];
+        _4259_ = b[59:58];
       45'b??????????????1??????????????????????????????:
-        _4956_ = b[61:60];
+        _4259_ = b[61:60];
       45'b?????????????1???????????????????????????????:
-        _4956_ = b[63:62];
+        _4259_ = b[63:62];
       45'b????????????1????????????????????????????????:
-        _4956_ = b[65:64];
+        _4259_ = b[65:64];
       45'b???????????1?????????????????????????????????:
-        _4956_ = b[67:66];
+        _4259_ = b[67:66];
       45'b??????????1??????????????????????????????????:
-        _4956_ = b[69:68];
+        _4259_ = b[69:68];
       45'b?????????1???????????????????????????????????:
-        _4956_ = b[71:70];
+        _4259_ = b[71:70];
       45'b????????1????????????????????????????????????:
-        _4956_ = b[73:72];
+        _4259_ = b[73:72];
       45'b???????1?????????????????????????????????????:
-        _4956_ = b[75:74];
+        _4259_ = b[75:74];
       45'b??????1??????????????????????????????????????:
-        _4956_ = b[77:76];
+        _4259_ = b[77:76];
       45'b?????1???????????????????????????????????????:
-        _4956_ = b[79:78];
+        _4259_ = b[79:78];
       45'b????1????????????????????????????????????????:
-        _4956_ = b[81:80];
+        _4259_ = b[81:80];
       45'b???1?????????????????????????????????????????:
-        _4956_ = b[83:82];
+        _4259_ = b[83:82];
       45'b??1??????????????????????????????????????????:
-        _4956_ = b[85:84];
+        _4259_ = b[85:84];
       45'b?1???????????????????????????????????????????:
-        _4956_ = b[87:86];
+        _4259_ = b[87:86];
       45'b1????????????????????????????????????????????:
-        _4956_ = b[89:88];
+        _4259_ = b[89:88];
       default:
-        _4956_ = a;
+        _4259_ = a;
     endcase
   endfunction
-  assign csr_rdata_o[10:9] = _4956_(2'h0, { 2'h0, hart_id_i[10:9], 4'h0, mscratch_q[10:9], mtvec_q[10:9], mepc_q[10:9], _0024_[5:4], mtval_q[10:9], 40'h0000000000, dcsr_q[10:9], depc_q[10:9], dscratch0_q[10:9], dscratch1_q[10:9], 2'h0, _0048_[10:9], _0053_[10:9], _0064_[42:41], _0074_[10:9], _0083_[42:41], 6'h00, _0161_[10:9], _0162_[10:9], _0163_[10:9] }, { _0251_, _0250_, _0249_, _0248_, _0247_, _0246_, _0245_, _0244_, _0243_, _0242_, _0241_, _0240_, _0239_, _0238_, _0237_, _0236_, _0235_, _0234_, _0233_, _0232_, _0231_, _0230_, _0229_, _1194_, _1193_, _1192_, _1191_, _1190_, _1189_, _1188_, _1187_, _1186_, _1185_, _1184_, _1183_, _1181_, _1179_, _1177_, _1175_, _1173_, _1172_, _1171_, _1170_, _1169_, _1168_ });
-  assign _1168_ = csr_addr_i == 12'hbc4;
-  assign _1169_ = csr_addr_i == 12'hbc2;
-  assign _1170_ = csr_addr_i == 12'hbc1;
-  assign _1171_ = csr_addr_i == 12'h7a2;
-  assign _1172_ = csr_addr_i == 12'h7a1;
-  assign _1173_ = csr_addr_i == 12'h7a0;
-  assign _1175_ = | _1174_;
-  assign _1174_[0] = csr_addr_i == 12'hc80;
-  assign _1174_[1] = csr_addr_i == 12'hc82;
-  assign _1174_[10] = csr_addr_i == 12'hc8b;
-  assign _1174_[11] = csr_addr_i == 12'hc8c;
-  assign _1174_[12] = csr_addr_i == 12'hc8d;
-  assign _1174_[13] = csr_addr_i == 12'hc8e;
-  assign _1174_[14] = csr_addr_i == 12'hc8f;
-  assign _1174_[15] = csr_addr_i == 12'hc90;
-  assign _1174_[16] = csr_addr_i == 12'hc91;
-  assign _1174_[17] = csr_addr_i == 12'hc92;
-  assign _1174_[18] = csr_addr_i == 12'hc93;
-  assign _1174_[19] = csr_addr_i == 12'hc94;
-  assign _1174_[2] = csr_addr_i == 12'hc83;
-  assign _1174_[20] = csr_addr_i == 12'hc95;
-  assign _1174_[21] = csr_addr_i == 12'hc96;
-  assign _1174_[22] = csr_addr_i == 12'hc97;
-  assign _1174_[23] = csr_addr_i == 12'hc98;
-  assign _1174_[24] = csr_addr_i == 12'hc99;
-  assign _1174_[25] = csr_addr_i == 12'hc9a;
-  assign _1174_[26] = csr_addr_i == 12'hc9b;
-  assign _1174_[27] = csr_addr_i == 12'hc9c;
-  assign _1174_[28] = csr_addr_i == 12'hc9d;
-  assign _1174_[29] = csr_addr_i == 12'hc9e;
-  assign _1174_[3] = csr_addr_i == 12'hc84;
-  assign _1174_[30] = csr_addr_i == 12'hc9f;
-  assign _1174_[4] = csr_addr_i == 12'hc85;
-  assign _1174_[5] = csr_addr_i == 12'hc86;
-  assign _1174_[6] = csr_addr_i == 12'hc87;
-  assign _1174_[7] = csr_addr_i == 12'hc88;
-  assign _1174_[8] = csr_addr_i == 12'hc89;
-  assign _1174_[9] = csr_addr_i == 12'hc8a;
-  assign _1177_ = | _1176_;
-  assign _1176_[0] = csr_addr_i == 12'hc00;
-  assign _1176_[1] = csr_addr_i == 12'hc02;
-  assign _1176_[10] = csr_addr_i == 12'hc0b;
-  assign _1176_[11] = csr_addr_i == 12'hc0c;
-  assign _1176_[12] = csr_addr_i == 12'hc0d;
-  assign _1176_[13] = csr_addr_i == 12'hc0e;
-  assign _1176_[14] = csr_addr_i == 12'hc0f;
-  assign _1176_[15] = csr_addr_i == 12'hc10;
-  assign _1176_[16] = csr_addr_i == 12'hc11;
-  assign _1176_[17] = csr_addr_i == 12'hc12;
-  assign _1176_[18] = csr_addr_i == 12'hc13;
-  assign _1176_[19] = csr_addr_i == 12'hc14;
-  assign _1176_[2] = csr_addr_i == 12'hc03;
-  assign _1176_[20] = csr_addr_i == 12'hc15;
-  assign _1176_[21] = csr_addr_i == 12'hc16;
-  assign _1176_[22] = csr_addr_i == 12'hc17;
-  assign _1176_[23] = csr_addr_i == 12'hc18;
-  assign _1176_[24] = csr_addr_i == 12'hc19;
-  assign _1176_[25] = csr_addr_i == 12'hc1a;
-  assign _1176_[26] = csr_addr_i == 12'hc1b;
-  assign _1176_[27] = csr_addr_i == 12'hc1c;
-  assign _1176_[28] = csr_addr_i == 12'hc1d;
-  assign _1176_[29] = csr_addr_i == 12'hc1e;
-  assign _1176_[3] = csr_addr_i == 12'hc04;
-  assign _1176_[30] = csr_addr_i == 12'hc1f;
-  assign _1176_[4] = csr_addr_i == 12'hc05;
-  assign _1176_[5] = csr_addr_i == 12'hc06;
-  assign _1176_[6] = csr_addr_i == 12'hc07;
-  assign _1176_[7] = csr_addr_i == 12'hc08;
-  assign _1176_[8] = csr_addr_i == 12'hc09;
-  assign _1176_[9] = csr_addr_i == 12'hc0a;
-  assign _1179_ = | _1178_;
-  assign _1178_[0] = csr_addr_i == 12'hb80;
-  assign _1178_[1] = csr_addr_i == 12'hb82;
-  assign _1178_[10] = csr_addr_i == 12'hb8b;
-  assign _1178_[11] = csr_addr_i == 12'hb8c;
-  assign _1178_[12] = csr_addr_i == 12'hb8d;
-  assign _1178_[13] = csr_addr_i == 12'hb8e;
-  assign _1178_[14] = csr_addr_i == 12'hb8f;
-  assign _1178_[15] = csr_addr_i == 12'hb90;
-  assign _1178_[16] = csr_addr_i == 12'hb91;
-  assign _1178_[17] = csr_addr_i == 12'hb92;
-  assign _1178_[18] = csr_addr_i == 12'hb93;
-  assign _1178_[19] = csr_addr_i == 12'hb94;
-  assign _1178_[2] = csr_addr_i == 12'hb83;
-  assign _1178_[20] = csr_addr_i == 12'hb95;
-  assign _1178_[21] = csr_addr_i == 12'hb96;
-  assign _1178_[22] = csr_addr_i == 12'hb97;
-  assign _1178_[23] = csr_addr_i == 12'hb98;
-  assign _1178_[24] = csr_addr_i == 12'hb99;
-  assign _1178_[25] = csr_addr_i == 12'hb9a;
-  assign _1178_[26] = csr_addr_i == 12'hb9b;
-  assign _1178_[27] = csr_addr_i == 12'hb9c;
-  assign _1178_[28] = csr_addr_i == 12'hb9d;
-  assign _1178_[29] = csr_addr_i == 12'hb9e;
-  assign _1178_[3] = csr_addr_i == 12'hb84;
-  assign _1178_[30] = csr_addr_i == 12'hb9f;
-  assign _1178_[4] = csr_addr_i == 12'hb85;
-  assign _1178_[5] = csr_addr_i == 12'hb86;
-  assign _1178_[6] = csr_addr_i == 12'hb87;
-  assign _1178_[7] = csr_addr_i == 12'hb88;
-  assign _1178_[8] = csr_addr_i == 12'hb89;
-  assign _1178_[9] = csr_addr_i == 12'hb8a;
-  assign _1181_ = | _1180_;
-  assign _1180_[0] = csr_addr_i == 12'hb00;
-  assign _1180_[1] = csr_addr_i == 12'hb02;
-  assign _1180_[10] = csr_addr_i == 12'hb0b;
-  assign _1180_[11] = csr_addr_i == 12'hb0c;
-  assign _1180_[12] = csr_addr_i == 12'hb0d;
-  assign _1180_[13] = csr_addr_i == 12'hb0e;
-  assign _1180_[14] = csr_addr_i == 12'hb0f;
-  assign _1180_[15] = csr_addr_i == 12'hb10;
-  assign _1180_[16] = csr_addr_i == 12'hb11;
-  assign _1180_[17] = csr_addr_i == 12'hb12;
-  assign _1180_[18] = csr_addr_i == 12'hb13;
-  assign _1180_[19] = csr_addr_i == 12'hb14;
-  assign _1180_[2] = csr_addr_i == 12'hb03;
-  assign _1180_[20] = csr_addr_i == 12'hb15;
-  assign _1180_[21] = csr_addr_i == 12'hb16;
-  assign _1180_[22] = csr_addr_i == 12'hb17;
-  assign _1180_[23] = csr_addr_i == 12'hb18;
-  assign _1180_[24] = csr_addr_i == 12'hb19;
-  assign _1180_[25] = csr_addr_i == 12'hb1a;
-  assign _1180_[26] = csr_addr_i == 12'hb1b;
-  assign _1180_[27] = csr_addr_i == 12'hb1c;
-  assign _1180_[28] = csr_addr_i == 12'hb1d;
-  assign _1180_[29] = csr_addr_i == 12'hb1e;
-  assign _1180_[3] = csr_addr_i == 12'hb04;
-  assign _1180_[30] = csr_addr_i == 12'hb1f;
-  assign _1180_[4] = csr_addr_i == 12'hb05;
-  assign _1180_[5] = csr_addr_i == 12'hb06;
-  assign _1180_[6] = csr_addr_i == 12'hb07;
-  assign _1180_[7] = csr_addr_i == 12'hb08;
-  assign _1180_[8] = csr_addr_i == 12'hb09;
-  assign _1180_[9] = csr_addr_i == 12'hb0a;
-  assign _1183_ = | _1182_;
-  assign _1182_[0] = csr_addr_i == 12'h323;
-  assign _1182_[1] = csr_addr_i == 12'h324;
-  assign _1182_[10] = csr_addr_i == 12'h32d;
-  assign _1182_[11] = csr_addr_i == 12'h32e;
-  assign _1182_[12] = csr_addr_i == 12'h32f;
-  assign _1182_[13] = csr_addr_i == 12'h330;
-  assign _1182_[14] = csr_addr_i == 12'h331;
-  assign _1182_[15] = csr_addr_i == 12'h332;
-  assign _1182_[16] = csr_addr_i == 12'h333;
-  assign _1182_[17] = csr_addr_i == 12'h334;
-  assign _1182_[18] = csr_addr_i == 12'h335;
-  assign _1182_[19] = csr_addr_i == 12'h336;
-  assign _1182_[2] = csr_addr_i == 12'h325;
-  assign _1182_[20] = csr_addr_i == 12'h337;
-  assign _1182_[21] = csr_addr_i == 12'h338;
-  assign _1182_[22] = csr_addr_i == 12'h339;
-  assign _1182_[23] = csr_addr_i == 12'h33a;
-  assign _1182_[24] = csr_addr_i == 12'h33b;
-  assign _1182_[25] = csr_addr_i == 12'h33c;
-  assign _1182_[26] = csr_addr_i == 12'h33d;
-  assign _1182_[27] = csr_addr_i == 12'h33e;
-  assign _1182_[28] = csr_addr_i == 12'h33f;
-  assign _1182_[3] = csr_addr_i == 12'h326;
-  assign _1182_[4] = csr_addr_i == 12'h327;
-  assign _1182_[5] = csr_addr_i == 12'h328;
-  assign _1182_[6] = csr_addr_i == 12'h329;
-  assign _1182_[7] = csr_addr_i == 12'h32a;
-  assign _1182_[8] = csr_addr_i == 12'h32b;
-  assign _1182_[9] = csr_addr_i == 12'h32c;
-  assign _1184_ = csr_addr_i == 12'h320;
-  assign _1185_ = csr_addr_i == 12'h7b3;
-  assign _1186_ = csr_addr_i == 12'h7b2;
-  assign _1187_ = csr_addr_i == 12'h7b1;
-  assign _1188_ = csr_addr_i == 12'h7b0;
-  assign _1189_ = csr_addr_i == 12'h3bf;
-  assign _1190_ = csr_addr_i == 12'h3be;
-  assign _1191_ = csr_addr_i == 12'h3bd;
-  assign _1192_ = csr_addr_i == 12'h3bc;
-  assign _1193_ = csr_addr_i == 12'h3bb;
-  assign _1194_ = csr_addr_i == 12'h3ba;
+  assign csr_rdata_o[10:9] = _4259_(2'h0, { 2'h0, hart_id_i[10:9], 4'h0, mscratch_q[10:9], mtvec_q[10:9], mepc_q[10:9], _0024_[5:4], mtval_q[10:9], 40'h0000000000, dcsr_q[10:9], depc_q[10:9], dscratch0_q[10:9], dscratch1_q[10:9], 2'h0, _0048_[10:9], _0053_[10:9], _0064_[42:41], _0074_[10:9], _0083_[42:41], 6'h00, _0161_[10:9], _0162_[10:9], _0163_[10:9] }, { _1028_, _1027_, _1026_, _1025_, _1024_, _1023_, _1022_, _1021_, _1020_, _1019_, _1018_, _1017_, _1016_, _1015_, _1014_, _1013_, _1012_, _1011_, _1010_, _1009_, _1008_, _1007_, _1006_, _1005_, _1004_, _1003_, _1002_, _1001_, _1000_, _0999_, _0998_, _0997_, _0996_, _0995_, _0994_, _0992_, _0990_, _0988_, _0986_, _0984_, _0983_, _0982_, _0981_, _0980_, _0979_ });
+  assign _0979_ = csr_addr_i == 12'hbc4;
+  assign _0980_ = csr_addr_i == 12'hbc2;
+  assign _0981_ = csr_addr_i == 12'hbc1;
+  assign _0982_ = csr_addr_i == 12'h7a2;
+  assign _0983_ = csr_addr_i == 12'h7a1;
+  assign _0984_ = csr_addr_i == 12'h7a0;
+  assign _0986_ = | _0985_;
+  assign _0985_[0] = csr_addr_i == 12'hc80;
+  assign _0985_[1] = csr_addr_i == 12'hc82;
+  assign _0985_[10] = csr_addr_i == 12'hc8b;
+  assign _0985_[11] = csr_addr_i == 12'hc8c;
+  assign _0985_[12] = csr_addr_i == 12'hc8d;
+  assign _0985_[13] = csr_addr_i == 12'hc8e;
+  assign _0985_[14] = csr_addr_i == 12'hc8f;
+  assign _0985_[15] = csr_addr_i == 12'hc90;
+  assign _0985_[16] = csr_addr_i == 12'hc91;
+  assign _0985_[17] = csr_addr_i == 12'hc92;
+  assign _0985_[18] = csr_addr_i == 12'hc93;
+  assign _0985_[19] = csr_addr_i == 12'hc94;
+  assign _0985_[2] = csr_addr_i == 12'hc83;
+  assign _0985_[20] = csr_addr_i == 12'hc95;
+  assign _0985_[21] = csr_addr_i == 12'hc96;
+  assign _0985_[22] = csr_addr_i == 12'hc97;
+  assign _0985_[23] = csr_addr_i == 12'hc98;
+  assign _0985_[24] = csr_addr_i == 12'hc99;
+  assign _0985_[25] = csr_addr_i == 12'hc9a;
+  assign _0985_[26] = csr_addr_i == 12'hc9b;
+  assign _0985_[27] = csr_addr_i == 12'hc9c;
+  assign _0985_[28] = csr_addr_i == 12'hc9d;
+  assign _0985_[29] = csr_addr_i == 12'hc9e;
+  assign _0985_[3] = csr_addr_i == 12'hc84;
+  assign _0985_[30] = csr_addr_i == 12'hc9f;
+  assign _0985_[4] = csr_addr_i == 12'hc85;
+  assign _0985_[5] = csr_addr_i == 12'hc86;
+  assign _0985_[6] = csr_addr_i == 12'hc87;
+  assign _0985_[7] = csr_addr_i == 12'hc88;
+  assign _0985_[8] = csr_addr_i == 12'hc89;
+  assign _0985_[9] = csr_addr_i == 12'hc8a;
+  assign _0988_ = | _0987_;
+  assign _0987_[0] = csr_addr_i == 12'hc00;
+  assign _0987_[1] = csr_addr_i == 12'hc02;
+  assign _0987_[10] = csr_addr_i == 12'hc0b;
+  assign _0987_[11] = csr_addr_i == 12'hc0c;
+  assign _0987_[12] = csr_addr_i == 12'hc0d;
+  assign _0987_[13] = csr_addr_i == 12'hc0e;
+  assign _0987_[14] = csr_addr_i == 12'hc0f;
+  assign _0987_[15] = csr_addr_i == 12'hc10;
+  assign _0987_[16] = csr_addr_i == 12'hc11;
+  assign _0987_[17] = csr_addr_i == 12'hc12;
+  assign _0987_[18] = csr_addr_i == 12'hc13;
+  assign _0987_[19] = csr_addr_i == 12'hc14;
+  assign _0987_[2] = csr_addr_i == 12'hc03;
+  assign _0987_[20] = csr_addr_i == 12'hc15;
+  assign _0987_[21] = csr_addr_i == 12'hc16;
+  assign _0987_[22] = csr_addr_i == 12'hc17;
+  assign _0987_[23] = csr_addr_i == 12'hc18;
+  assign _0987_[24] = csr_addr_i == 12'hc19;
+  assign _0987_[25] = csr_addr_i == 12'hc1a;
+  assign _0987_[26] = csr_addr_i == 12'hc1b;
+  assign _0987_[27] = csr_addr_i == 12'hc1c;
+  assign _0987_[28] = csr_addr_i == 12'hc1d;
+  assign _0987_[29] = csr_addr_i == 12'hc1e;
+  assign _0987_[3] = csr_addr_i == 12'hc04;
+  assign _0987_[30] = csr_addr_i == 12'hc1f;
+  assign _0987_[4] = csr_addr_i == 12'hc05;
+  assign _0987_[5] = csr_addr_i == 12'hc06;
+  assign _0987_[6] = csr_addr_i == 12'hc07;
+  assign _0987_[7] = csr_addr_i == 12'hc08;
+  assign _0987_[8] = csr_addr_i == 12'hc09;
+  assign _0987_[9] = csr_addr_i == 12'hc0a;
+  assign _0990_ = | _0989_;
+  assign _0989_[0] = csr_addr_i == 12'hb80;
+  assign _0989_[1] = csr_addr_i == 12'hb82;
+  assign _0989_[10] = csr_addr_i == 12'hb8b;
+  assign _0989_[11] = csr_addr_i == 12'hb8c;
+  assign _0989_[12] = csr_addr_i == 12'hb8d;
+  assign _0989_[13] = csr_addr_i == 12'hb8e;
+  assign _0989_[14] = csr_addr_i == 12'hb8f;
+  assign _0989_[15] = csr_addr_i == 12'hb90;
+  assign _0989_[16] = csr_addr_i == 12'hb91;
+  assign _0989_[17] = csr_addr_i == 12'hb92;
+  assign _0989_[18] = csr_addr_i == 12'hb93;
+  assign _0989_[19] = csr_addr_i == 12'hb94;
+  assign _0989_[2] = csr_addr_i == 12'hb83;
+  assign _0989_[20] = csr_addr_i == 12'hb95;
+  assign _0989_[21] = csr_addr_i == 12'hb96;
+  assign _0989_[22] = csr_addr_i == 12'hb97;
+  assign _0989_[23] = csr_addr_i == 12'hb98;
+  assign _0989_[24] = csr_addr_i == 12'hb99;
+  assign _0989_[25] = csr_addr_i == 12'hb9a;
+  assign _0989_[26] = csr_addr_i == 12'hb9b;
+  assign _0989_[27] = csr_addr_i == 12'hb9c;
+  assign _0989_[28] = csr_addr_i == 12'hb9d;
+  assign _0989_[29] = csr_addr_i == 12'hb9e;
+  assign _0989_[3] = csr_addr_i == 12'hb84;
+  assign _0989_[30] = csr_addr_i == 12'hb9f;
+  assign _0989_[4] = csr_addr_i == 12'hb85;
+  assign _0989_[5] = csr_addr_i == 12'hb86;
+  assign _0989_[6] = csr_addr_i == 12'hb87;
+  assign _0989_[7] = csr_addr_i == 12'hb88;
+  assign _0989_[8] = csr_addr_i == 12'hb89;
+  assign _0989_[9] = csr_addr_i == 12'hb8a;
+  assign _0992_ = | _0991_;
+  assign _0991_[0] = csr_addr_i == 12'hb00;
+  assign _0991_[1] = csr_addr_i == 12'hb02;
+  assign _0991_[10] = csr_addr_i == 12'hb0b;
+  assign _0991_[11] = csr_addr_i == 12'hb0c;
+  assign _0991_[12] = csr_addr_i == 12'hb0d;
+  assign _0991_[13] = csr_addr_i == 12'hb0e;
+  assign _0991_[14] = csr_addr_i == 12'hb0f;
+  assign _0991_[15] = csr_addr_i == 12'hb10;
+  assign _0991_[16] = csr_addr_i == 12'hb11;
+  assign _0991_[17] = csr_addr_i == 12'hb12;
+  assign _0991_[18] = csr_addr_i == 12'hb13;
+  assign _0991_[19] = csr_addr_i == 12'hb14;
+  assign _0991_[2] = csr_addr_i == 12'hb03;
+  assign _0991_[20] = csr_addr_i == 12'hb15;
+  assign _0991_[21] = csr_addr_i == 12'hb16;
+  assign _0991_[22] = csr_addr_i == 12'hb17;
+  assign _0991_[23] = csr_addr_i == 12'hb18;
+  assign _0991_[24] = csr_addr_i == 12'hb19;
+  assign _0991_[25] = csr_addr_i == 12'hb1a;
+  assign _0991_[26] = csr_addr_i == 12'hb1b;
+  assign _0991_[27] = csr_addr_i == 12'hb1c;
+  assign _0991_[28] = csr_addr_i == 12'hb1d;
+  assign _0991_[29] = csr_addr_i == 12'hb1e;
+  assign _0991_[3] = csr_addr_i == 12'hb04;
+  assign _0991_[30] = csr_addr_i == 12'hb1f;
+  assign _0991_[4] = csr_addr_i == 12'hb05;
+  assign _0991_[5] = csr_addr_i == 12'hb06;
+  assign _0991_[6] = csr_addr_i == 12'hb07;
+  assign _0991_[7] = csr_addr_i == 12'hb08;
+  assign _0991_[8] = csr_addr_i == 12'hb09;
+  assign _0991_[9] = csr_addr_i == 12'hb0a;
+  assign _0994_ = | _0993_;
+  assign _0993_[0] = csr_addr_i == 12'h323;
+  assign _0993_[1] = csr_addr_i == 12'h324;
+  assign _0993_[10] = csr_addr_i == 12'h32d;
+  assign _0993_[11] = csr_addr_i == 12'h32e;
+  assign _0993_[12] = csr_addr_i == 12'h32f;
+  assign _0993_[13] = csr_addr_i == 12'h330;
+  assign _0993_[14] = csr_addr_i == 12'h331;
+  assign _0993_[15] = csr_addr_i == 12'h332;
+  assign _0993_[16] = csr_addr_i == 12'h333;
+  assign _0993_[17] = csr_addr_i == 12'h334;
+  assign _0993_[18] = csr_addr_i == 12'h335;
+  assign _0993_[19] = csr_addr_i == 12'h336;
+  assign _0993_[2] = csr_addr_i == 12'h325;
+  assign _0993_[20] = csr_addr_i == 12'h337;
+  assign _0993_[21] = csr_addr_i == 12'h338;
+  assign _0993_[22] = csr_addr_i == 12'h339;
+  assign _0993_[23] = csr_addr_i == 12'h33a;
+  assign _0993_[24] = csr_addr_i == 12'h33b;
+  assign _0993_[25] = csr_addr_i == 12'h33c;
+  assign _0993_[26] = csr_addr_i == 12'h33d;
+  assign _0993_[27] = csr_addr_i == 12'h33e;
+  assign _0993_[28] = csr_addr_i == 12'h33f;
+  assign _0993_[3] = csr_addr_i == 12'h326;
+  assign _0993_[4] = csr_addr_i == 12'h327;
+  assign _0993_[5] = csr_addr_i == 12'h328;
+  assign _0993_[6] = csr_addr_i == 12'h329;
+  assign _0993_[7] = csr_addr_i == 12'h32a;
+  assign _0993_[8] = csr_addr_i == 12'h32b;
+  assign _0993_[9] = csr_addr_i == 12'h32c;
+  assign _0995_ = csr_addr_i == 12'h320;
+  assign _0996_ = csr_addr_i == 12'h7b3;
+  assign _0997_ = csr_addr_i == 12'h7b2;
+  assign _0998_ = csr_addr_i == 12'h7b1;
+  assign _0999_ = csr_addr_i == 12'h7b0;
+  assign _1000_ = csr_addr_i == 12'h3bf;
+  assign _1001_ = csr_addr_i == 12'h3be;
+  assign _1002_ = csr_addr_i == 12'h3bd;
+  assign _1003_ = csr_addr_i == 12'h3bc;
+  assign _1004_ = csr_addr_i == 12'h3bb;
+  assign _1005_ = csr_addr_i == 12'h3ba;
+  assign _1006_ = csr_addr_i == 12'h3b9;
+  assign _1007_ = csr_addr_i == 12'h3b8;
+  assign _1008_ = csr_addr_i == 12'h3b7;
+  assign _1009_ = csr_addr_i == 12'h3b6;
+  assign _1010_ = csr_addr_i == 12'h3b5;
+  assign _1011_ = csr_addr_i == 12'h3b4;
+  assign _1012_ = csr_addr_i == 12'h3b3;
+  assign _1013_ = csr_addr_i == 12'h3b2;
+  assign _1014_ = csr_addr_i == 12'h3b1;
+  assign _1015_ = csr_addr_i == 12'h3b0;
+  assign _1016_ = csr_addr_i == 12'h3a3;
+  assign _1017_ = csr_addr_i == 12'h3a2;
+  assign _1018_ = csr_addr_i == 12'h3a1;
+  assign _1019_ = csr_addr_i == 12'h3a0;
+  assign _1020_ = csr_addr_i == 12'h343;
+  assign _1021_ = csr_addr_i == 12'h342;
+  assign _1022_ = csr_addr_i == 12'h341;
+  assign _1023_ = csr_addr_i == 12'h305;
+  assign _1024_ = csr_addr_i == 12'h340;
+  assign _1025_ = csr_addr_i == 12'h306;
+  assign _1026_ = csr_addr_i == 12'h301;
+  assign _1027_ = csr_addr_i == 12'hf14;
+  assign _1028_ = csr_addr_i == 12'hf12;
+  function [2:0] _4458_;
+    input [2:0] a;
+    input [137:0] b;
+    input [45:0] s;
+    casez (s) // synopsys parallel_case
+      46'b?????????????????????????????????????????????1:
+        _4458_ = b[2:0];
+      46'b????????????????????????????????????????????1?:
+        _4458_ = b[5:3];
+      46'b???????????????????????????????????????????1??:
+        _4458_ = b[8:6];
+      46'b??????????????????????????????????????????1???:
+        _4458_ = b[11:9];
+      46'b?????????????????????????????????????????1????:
+        _4458_ = b[14:12];
+      46'b????????????????????????????????????????1?????:
+        _4458_ = b[17:15];
+      46'b???????????????????????????????????????1??????:
+        _4458_ = b[20:18];
+      46'b??????????????????????????????????????1???????:
+        _4458_ = b[23:21];
+      46'b?????????????????????????????????????1????????:
+        _4458_ = b[26:24];
+      46'b????????????????????????????????????1?????????:
+        _4458_ = b[29:27];
+      46'b???????????????????????????????????1??????????:
+        _4458_ = b[32:30];
+      46'b??????????????????????????????????1???????????:
+        _4458_ = b[35:33];
+      46'b?????????????????????????????????1????????????:
+        _4458_ = b[38:36];
+      46'b????????????????????????????????1?????????????:
+        _4458_ = b[41:39];
+      46'b???????????????????????????????1??????????????:
+        _4458_ = b[44:42];
+      46'b??????????????????????????????1???????????????:
+        _4458_ = b[47:45];
+      46'b?????????????????????????????1????????????????:
+        _4458_ = b[50:48];
+      46'b????????????????????????????1?????????????????:
+        _4458_ = b[53:51];
+      46'b???????????????????????????1??????????????????:
+        _4458_ = b[56:54];
+      46'b??????????????????????????1???????????????????:
+        _4458_ = b[59:57];
+      46'b?????????????????????????1????????????????????:
+        _4458_ = b[62:60];
+      46'b????????????????????????1?????????????????????:
+        _4458_ = b[65:63];
+      46'b???????????????????????1??????????????????????:
+        _4458_ = b[68:66];
+      46'b??????????????????????1???????????????????????:
+        _4458_ = b[71:69];
+      46'b?????????????????????1????????????????????????:
+        _4458_ = b[74:72];
+      46'b????????????????????1?????????????????????????:
+        _4458_ = b[77:75];
+      46'b???????????????????1??????????????????????????:
+        _4458_ = b[80:78];
+      46'b??????????????????1???????????????????????????:
+        _4458_ = b[83:81];
+      46'b?????????????????1????????????????????????????:
+        _4458_ = b[86:84];
+      46'b????????????????1?????????????????????????????:
+        _4458_ = b[89:87];
+      46'b???????????????1??????????????????????????????:
+        _4458_ = b[92:90];
+      46'b??????????????1???????????????????????????????:
+        _4458_ = b[95:93];
+      46'b?????????????1????????????????????????????????:
+        _4458_ = b[98:96];
+      46'b????????????1?????????????????????????????????:
+        _4458_ = b[101:99];
+      46'b???????????1??????????????????????????????????:
+        _4458_ = b[104:102];
+      46'b??????????1???????????????????????????????????:
+        _4458_ = b[107:105];
+      46'b?????????1????????????????????????????????????:
+        _4458_ = b[110:108];
+      46'b????????1?????????????????????????????????????:
+        _4458_ = b[113:111];
+      46'b???????1??????????????????????????????????????:
+        _4458_ = b[116:114];
+      46'b??????1???????????????????????????????????????:
+        _4458_ = b[119:117];
+      46'b?????1????????????????????????????????????????:
+        _4458_ = b[122:120];
+      46'b????1?????????????????????????????????????????:
+        _4458_ = b[125:123];
+      46'b???1??????????????????????????????????????????:
+        _4458_ = b[128:126];
+      46'b??1???????????????????????????????????????????:
+        _4458_ = b[131:129];
+      46'b?1????????????????????????????????????????????:
+        _4458_ = b[134:132];
+      46'b1?????????????????????????????????????????????:
+        _4458_ = b[137:135];
+      default:
+        _4458_ = a;
+    endcase
+  endfunction
+  assign csr_rdata_o[2:0] = _4458_(3'h0, { 3'h6, hart_id_i[2:0], 3'h4, mcounteren_q, mscratch_q[2:0], mtvec_q[2:0], mepc_q[2:0], mcause_q[2:0], mtval_q[2:0], 60'h000000000000000, dcsr_q[2:0], depc_q[2:0], dscratch0_q[2:0], dscratch1_q[2:0], mcountinhibit_q, _0048_[2:0], _0053_[2:0], _0064_[34:32], _0074_[2:0], _0083_[34:32], 9'h000, cpuctrlsts_part_q[2:0], _0161_[2:0], _0162_[2:0], _0163_[2:0] }, { _1079_, _1078_, _1077_, _1076_, _1075_, _1074_, _1073_, _1072_, _1071_, _1070_, _1069_, _1068_, _1067_, _1066_, _1065_, _1064_, _1063_, _1062_, _1061_, _1060_, _1059_, _1058_, _1057_, _1056_, _1055_, _1054_, _1053_, _1052_, _1051_, _1050_, _1049_, _1048_, _1047_, _1046_, _1045_, _1043_, _1041_, _1039_, _1037_, _1035_, _1034_, _1033_, _1032_, _1031_, _1030_, _1029_ });
+  assign _1029_ = csr_addr_i == 12'hbc4;
+  assign _1030_ = csr_addr_i == 12'hbc2;
+  assign _1031_ = csr_addr_i == 12'hbc1;
+  assign _1032_ = csr_addr_i == 12'h7c0;
+  assign _1033_ = csr_addr_i == 12'h7a2;
+  assign _1034_ = csr_addr_i == 12'h7a1;
+  assign _1035_ = csr_addr_i == 12'h7a0;
+  assign _1037_ = | _1036_;
+  assign _1036_[0] = csr_addr_i == 12'hc80;
+  assign _1036_[1] = csr_addr_i == 12'hc82;
+  assign _1036_[10] = csr_addr_i == 12'hc8b;
+  assign _1036_[11] = csr_addr_i == 12'hc8c;
+  assign _1036_[12] = csr_addr_i == 12'hc8d;
+  assign _1036_[13] = csr_addr_i == 12'hc8e;
+  assign _1036_[14] = csr_addr_i == 12'hc8f;
+  assign _1036_[15] = csr_addr_i == 12'hc90;
+  assign _1036_[16] = csr_addr_i == 12'hc91;
+  assign _1036_[17] = csr_addr_i == 12'hc92;
+  assign _1036_[18] = csr_addr_i == 12'hc93;
+  assign _1036_[19] = csr_addr_i == 12'hc94;
+  assign _1036_[2] = csr_addr_i == 12'hc83;
+  assign _1036_[20] = csr_addr_i == 12'hc95;
+  assign _1036_[21] = csr_addr_i == 12'hc96;
+  assign _1036_[22] = csr_addr_i == 12'hc97;
+  assign _1036_[23] = csr_addr_i == 12'hc98;
+  assign _1036_[24] = csr_addr_i == 12'hc99;
+  assign _1036_[25] = csr_addr_i == 12'hc9a;
+  assign _1036_[26] = csr_addr_i == 12'hc9b;
+  assign _1036_[27] = csr_addr_i == 12'hc9c;
+  assign _1036_[28] = csr_addr_i == 12'hc9d;
+  assign _1036_[29] = csr_addr_i == 12'hc9e;
+  assign _1036_[3] = csr_addr_i == 12'hc84;
+  assign _1036_[30] = csr_addr_i == 12'hc9f;
+  assign _1036_[4] = csr_addr_i == 12'hc85;
+  assign _1036_[5] = csr_addr_i == 12'hc86;
+  assign _1036_[6] = csr_addr_i == 12'hc87;
+  assign _1036_[7] = csr_addr_i == 12'hc88;
+  assign _1036_[8] = csr_addr_i == 12'hc89;
+  assign _1036_[9] = csr_addr_i == 12'hc8a;
+  assign _1039_ = | _1038_;
+  assign _1038_[0] = csr_addr_i == 12'hc00;
+  assign _1038_[1] = csr_addr_i == 12'hc02;
+  assign _1038_[10] = csr_addr_i == 12'hc0b;
+  assign _1038_[11] = csr_addr_i == 12'hc0c;
+  assign _1038_[12] = csr_addr_i == 12'hc0d;
+  assign _1038_[13] = csr_addr_i == 12'hc0e;
+  assign _1038_[14] = csr_addr_i == 12'hc0f;
+  assign _1038_[15] = csr_addr_i == 12'hc10;
+  assign _1038_[16] = csr_addr_i == 12'hc11;
+  assign _1038_[17] = csr_addr_i == 12'hc12;
+  assign _1038_[18] = csr_addr_i == 12'hc13;
+  assign _1038_[19] = csr_addr_i == 12'hc14;
+  assign _1038_[2] = csr_addr_i == 12'hc03;
+  assign _1038_[20] = csr_addr_i == 12'hc15;
+  assign _1038_[21] = csr_addr_i == 12'hc16;
+  assign _1038_[22] = csr_addr_i == 12'hc17;
+  assign _1038_[23] = csr_addr_i == 12'hc18;
+  assign _1038_[24] = csr_addr_i == 12'hc19;
+  assign _1038_[25] = csr_addr_i == 12'hc1a;
+  assign _1038_[26] = csr_addr_i == 12'hc1b;
+  assign _1038_[27] = csr_addr_i == 12'hc1c;
+  assign _1038_[28] = csr_addr_i == 12'hc1d;
+  assign _1038_[29] = csr_addr_i == 12'hc1e;
+  assign _1038_[3] = csr_addr_i == 12'hc04;
+  assign _1038_[30] = csr_addr_i == 12'hc1f;
+  assign _1038_[4] = csr_addr_i == 12'hc05;
+  assign _1038_[5] = csr_addr_i == 12'hc06;
+  assign _1038_[6] = csr_addr_i == 12'hc07;
+  assign _1038_[7] = csr_addr_i == 12'hc08;
+  assign _1038_[8] = csr_addr_i == 12'hc09;
+  assign _1038_[9] = csr_addr_i == 12'hc0a;
+  assign _1041_ = | _1040_;
+  assign _1040_[0] = csr_addr_i == 12'hb80;
+  assign _1040_[1] = csr_addr_i == 12'hb82;
+  assign _1040_[10] = csr_addr_i == 12'hb8b;
+  assign _1040_[11] = csr_addr_i == 12'hb8c;
+  assign _1040_[12] = csr_addr_i == 12'hb8d;
+  assign _1040_[13] = csr_addr_i == 12'hb8e;
+  assign _1040_[14] = csr_addr_i == 12'hb8f;
+  assign _1040_[15] = csr_addr_i == 12'hb90;
+  assign _1040_[16] = csr_addr_i == 12'hb91;
+  assign _1040_[17] = csr_addr_i == 12'hb92;
+  assign _1040_[18] = csr_addr_i == 12'hb93;
+  assign _1040_[19] = csr_addr_i == 12'hb94;
+  assign _1040_[2] = csr_addr_i == 12'hb83;
+  assign _1040_[20] = csr_addr_i == 12'hb95;
+  assign _1040_[21] = csr_addr_i == 12'hb96;
+  assign _1040_[22] = csr_addr_i == 12'hb97;
+  assign _1040_[23] = csr_addr_i == 12'hb98;
+  assign _1040_[24] = csr_addr_i == 12'hb99;
+  assign _1040_[25] = csr_addr_i == 12'hb9a;
+  assign _1040_[26] = csr_addr_i == 12'hb9b;
+  assign _1040_[27] = csr_addr_i == 12'hb9c;
+  assign _1040_[28] = csr_addr_i == 12'hb9d;
+  assign _1040_[29] = csr_addr_i == 12'hb9e;
+  assign _1040_[3] = csr_addr_i == 12'hb84;
+  assign _1040_[30] = csr_addr_i == 12'hb9f;
+  assign _1040_[4] = csr_addr_i == 12'hb85;
+  assign _1040_[5] = csr_addr_i == 12'hb86;
+  assign _1040_[6] = csr_addr_i == 12'hb87;
+  assign _1040_[7] = csr_addr_i == 12'hb88;
+  assign _1040_[8] = csr_addr_i == 12'hb89;
+  assign _1040_[9] = csr_addr_i == 12'hb8a;
+  assign _1043_ = | _1042_;
+  assign _1042_[0] = csr_addr_i == 12'hb00;
+  assign _1042_[1] = csr_addr_i == 12'hb02;
+  assign _1042_[10] = csr_addr_i == 12'hb0b;
+  assign _1042_[11] = csr_addr_i == 12'hb0c;
+  assign _1042_[12] = csr_addr_i == 12'hb0d;
+  assign _1042_[13] = csr_addr_i == 12'hb0e;
+  assign _1042_[14] = csr_addr_i == 12'hb0f;
+  assign _1042_[15] = csr_addr_i == 12'hb10;
+  assign _1042_[16] = csr_addr_i == 12'hb11;
+  assign _1042_[17] = csr_addr_i == 12'hb12;
+  assign _1042_[18] = csr_addr_i == 12'hb13;
+  assign _1042_[19] = csr_addr_i == 12'hb14;
+  assign _1042_[2] = csr_addr_i == 12'hb03;
+  assign _1042_[20] = csr_addr_i == 12'hb15;
+  assign _1042_[21] = csr_addr_i == 12'hb16;
+  assign _1042_[22] = csr_addr_i == 12'hb17;
+  assign _1042_[23] = csr_addr_i == 12'hb18;
+  assign _1042_[24] = csr_addr_i == 12'hb19;
+  assign _1042_[25] = csr_addr_i == 12'hb1a;
+  assign _1042_[26] = csr_addr_i == 12'hb1b;
+  assign _1042_[27] = csr_addr_i == 12'hb1c;
+  assign _1042_[28] = csr_addr_i == 12'hb1d;
+  assign _1042_[29] = csr_addr_i == 12'hb1e;
+  assign _1042_[3] = csr_addr_i == 12'hb04;
+  assign _1042_[30] = csr_addr_i == 12'hb1f;
+  assign _1042_[4] = csr_addr_i == 12'hb05;
+  assign _1042_[5] = csr_addr_i == 12'hb06;
+  assign _1042_[6] = csr_addr_i == 12'hb07;
+  assign _1042_[7] = csr_addr_i == 12'hb08;
+  assign _1042_[8] = csr_addr_i == 12'hb09;
+  assign _1042_[9] = csr_addr_i == 12'hb0a;
+  assign _1045_ = | _1044_;
+  assign _1044_[0] = csr_addr_i == 12'h323;
+  assign _1044_[1] = csr_addr_i == 12'h324;
+  assign _1044_[10] = csr_addr_i == 12'h32d;
+  assign _1044_[11] = csr_addr_i == 12'h32e;
+  assign _1044_[12] = csr_addr_i == 12'h32f;
+  assign _1044_[13] = csr_addr_i == 12'h330;
+  assign _1044_[14] = csr_addr_i == 12'h331;
+  assign _1044_[15] = csr_addr_i == 12'h332;
+  assign _1044_[16] = csr_addr_i == 12'h333;
+  assign _1044_[17] = csr_addr_i == 12'h334;
+  assign _1044_[18] = csr_addr_i == 12'h335;
+  assign _1044_[19] = csr_addr_i == 12'h336;
+  assign _1044_[2] = csr_addr_i == 12'h325;
+  assign _1044_[20] = csr_addr_i == 12'h337;
+  assign _1044_[21] = csr_addr_i == 12'h338;
+  assign _1044_[22] = csr_addr_i == 12'h339;
+  assign _1044_[23] = csr_addr_i == 12'h33a;
+  assign _1044_[24] = csr_addr_i == 12'h33b;
+  assign _1044_[25] = csr_addr_i == 12'h33c;
+  assign _1044_[26] = csr_addr_i == 12'h33d;
+  assign _1044_[27] = csr_addr_i == 12'h33e;
+  assign _1044_[28] = csr_addr_i == 12'h33f;
+  assign _1044_[3] = csr_addr_i == 12'h326;
+  assign _1044_[4] = csr_addr_i == 12'h327;
+  assign _1044_[5] = csr_addr_i == 12'h328;
+  assign _1044_[6] = csr_addr_i == 12'h329;
+  assign _1044_[7] = csr_addr_i == 12'h32a;
+  assign _1044_[8] = csr_addr_i == 12'h32b;
+  assign _1044_[9] = csr_addr_i == 12'h32c;
+  assign _1046_ = csr_addr_i == 12'h320;
+  assign _1047_ = csr_addr_i == 12'h7b3;
+  assign _1048_ = csr_addr_i == 12'h7b2;
+  assign _1049_ = csr_addr_i == 12'h7b1;
+  assign _1050_ = csr_addr_i == 12'h7b0;
+  assign _1051_ = csr_addr_i == 12'h3bf;
+  assign _1052_ = csr_addr_i == 12'h3be;
+  assign _1053_ = csr_addr_i == 12'h3bd;
+  assign _1054_ = csr_addr_i == 12'h3bc;
+  assign _1055_ = csr_addr_i == 12'h3bb;
+  assign _1056_ = csr_addr_i == 12'h3ba;
+  assign _1057_ = csr_addr_i == 12'h3b9;
+  assign _1058_ = csr_addr_i == 12'h3b8;
+  assign _1059_ = csr_addr_i == 12'h3b7;
+  assign _1060_ = csr_addr_i == 12'h3b6;
+  assign _1061_ = csr_addr_i == 12'h3b5;
+  assign _1062_ = csr_addr_i == 12'h3b4;
+  assign _1063_ = csr_addr_i == 12'h3b3;
+  assign _1064_ = csr_addr_i == 12'h3b2;
+  assign _1065_ = csr_addr_i == 12'h3b1;
+  assign _1066_ = csr_addr_i == 12'h3b0;
+  assign _1067_ = csr_addr_i == 12'h3a3;
+  assign _1068_ = csr_addr_i == 12'h3a2;
+  assign _1069_ = csr_addr_i == 12'h3a1;
+  assign _1070_ = csr_addr_i == 12'h3a0;
+  assign _1071_ = csr_addr_i == 12'h343;
+  assign _1072_ = csr_addr_i == 12'h342;
+  assign _1073_ = csr_addr_i == 12'h341;
+  assign _1074_ = csr_addr_i == 12'h305;
+  assign _1075_ = csr_addr_i == 12'h340;
+  assign _1076_ = csr_addr_i == 12'h306;
+  assign _1077_ = csr_addr_i == 12'h301;
+  assign _1078_ = csr_addr_i == 12'hf14;
+  assign _1079_ = csr_addr_i == 12'hf12;
+  function [0:0] _4658_;
+    input [0:0] a;
+    input [45:0] b;
+    input [45:0] s;
+    casez (s) // synopsys parallel_case
+      46'b?????????????????????????????????????????????1:
+        _4658_ = b[0:0];
+      46'b????????????????????????????????????????????1?:
+        _4658_ = b[1:1];
+      46'b???????????????????????????????????????????1??:
+        _4658_ = b[2:2];
+      46'b??????????????????????????????????????????1???:
+        _4658_ = b[3:3];
+      46'b?????????????????????????????????????????1????:
+        _4658_ = b[4:4];
+      46'b????????????????????????????????????????1?????:
+        _4658_ = b[5:5];
+      46'b???????????????????????????????????????1??????:
+        _4658_ = b[6:6];
+      46'b??????????????????????????????????????1???????:
+        _4658_ = b[7:7];
+      46'b?????????????????????????????????????1????????:
+        _4658_ = b[8:8];
+      46'b????????????????????????????????????1?????????:
+        _4658_ = b[9:9];
+      46'b???????????????????????????????????1??????????:
+        _4658_ = b[10:10];
+      46'b??????????????????????????????????1???????????:
+        _4658_ = b[11:11];
+      46'b?????????????????????????????????1????????????:
+        _4658_ = b[12:12];
+      46'b????????????????????????????????1?????????????:
+        _4658_ = b[13:13];
+      46'b???????????????????????????????1??????????????:
+        _4658_ = b[14:14];
+      46'b??????????????????????????????1???????????????:
+        _4658_ = b[15:15];
+      46'b?????????????????????????????1????????????????:
+        _4658_ = b[16:16];
+      46'b????????????????????????????1?????????????????:
+        _4658_ = b[17:17];
+      46'b???????????????????????????1??????????????????:
+        _4658_ = b[18:18];
+      46'b??????????????????????????1???????????????????:
+        _4658_ = b[19:19];
+      46'b?????????????????????????1????????????????????:
+        _4658_ = b[20:20];
+      46'b????????????????????????1?????????????????????:
+        _4658_ = b[21:21];
+      46'b???????????????????????1??????????????????????:
+        _4658_ = b[22:22];
+      46'b??????????????????????1???????????????????????:
+        _4658_ = b[23:23];
+      46'b?????????????????????1????????????????????????:
+        _4658_ = b[24:24];
+      46'b????????????????????1?????????????????????????:
+        _4658_ = b[25:25];
+      46'b???????????????????1??????????????????????????:
+        _4658_ = b[26:26];
+      46'b??????????????????1???????????????????????????:
+        _4658_ = b[27:27];
+      46'b?????????????????1????????????????????????????:
+        _4658_ = b[28:28];
+      46'b????????????????1?????????????????????????????:
+        _4658_ = b[29:29];
+      46'b???????????????1??????????????????????????????:
+        _4658_ = b[30:30];
+      46'b??????????????1???????????????????????????????:
+        _4658_ = b[31:31];
+      46'b?????????????1????????????????????????????????:
+        _4658_ = b[32:32];
+      46'b????????????1?????????????????????????????????:
+        _4658_ = b[33:33];
+      46'b???????????1??????????????????????????????????:
+        _4658_ = b[34:34];
+      46'b??????????1???????????????????????????????????:
+        _4658_ = b[35:35];
+      46'b?????????1????????????????????????????????????:
+        _4658_ = b[36:36];
+      46'b????????1?????????????????????????????????????:
+        _4658_ = b[37:37];
+      46'b???????1??????????????????????????????????????:
+        _4658_ = b[38:38];
+      46'b??????1???????????????????????????????????????:
+        _4658_ = b[39:39];
+      46'b?????1????????????????????????????????????????:
+        _4658_ = b[40:40];
+      46'b????1?????????????????????????????????????????:
+        _4658_ = b[41:41];
+      46'b???1??????????????????????????????????????????:
+        _4658_ = b[42:42];
+      46'b??1???????????????????????????????????????????:
+        _4658_ = b[43:43];
+      46'b?1????????????????????????????????????????????:
+        _4658_ = b[44:44];
+      46'b1?????????????????????????????????????????????:
+        _4658_ = b[45:45];
+      default:
+        _4658_ = a;
+    endcase
+  endfunction
+  assign csr_rdata_o[12] = _4658_(1'h0, { 1'h0, hart_id_i[12], mstatus_q[3], 2'h2, mscratch_q[12], mtvec_q[12], mepc_q[12], _0024_[7], mtval_q[12], 20'h00000, dcsr_q[12], depc_q[12], dscratch0_q[12], dscratch1_q[12], 1'h0, _0048_[12], _0053_[12], _0064_[44], _0074_[12], _0083_[44], 3'h0, _0161_[12], _0162_[12], _0163_[12] }, { _1130_, _1129_, _1128_, _1127_, _1126_, _1125_, _1124_, _1123_, _1122_, _1121_, _1120_, _1119_, _1118_, _1117_, _1116_, _1115_, _1114_, _1113_, _1112_, _1111_, _1110_, _1109_, _1108_, _1107_, _1106_, _1105_, _1104_, _1103_, _1102_, _1101_, _1100_, _1099_, _1098_, _1097_, _1096_, _1095_, _1093_, _1091_, _1089_, _1087_, _1085_, _1084_, _1083_, _1082_, _1081_, _1080_ });
+  assign _1080_ = csr_addr_i == 12'hbc4;
+  assign _1081_ = csr_addr_i == 12'hbc2;
+  assign _1082_ = csr_addr_i == 12'hbc1;
+  assign _1083_ = csr_addr_i == 12'h7a2;
+  assign _1084_ = csr_addr_i == 12'h7a1;
+  assign _1085_ = csr_addr_i == 12'h7a0;
+  assign _1087_ = | _1086_;
+  assign _1086_[0] = csr_addr_i == 12'hc80;
+  assign _1086_[1] = csr_addr_i == 12'hc82;
+  assign _1086_[10] = csr_addr_i == 12'hc8b;
+  assign _1086_[11] = csr_addr_i == 12'hc8c;
+  assign _1086_[12] = csr_addr_i == 12'hc8d;
+  assign _1086_[13] = csr_addr_i == 12'hc8e;
+  assign _1086_[14] = csr_addr_i == 12'hc8f;
+  assign _1086_[15] = csr_addr_i == 12'hc90;
+  assign _1086_[16] = csr_addr_i == 12'hc91;
+  assign _1086_[17] = csr_addr_i == 12'hc92;
+  assign _1086_[18] = csr_addr_i == 12'hc93;
+  assign _1086_[19] = csr_addr_i == 12'hc94;
+  assign _1086_[2] = csr_addr_i == 12'hc83;
+  assign _1086_[20] = csr_addr_i == 12'hc95;
+  assign _1086_[21] = csr_addr_i == 12'hc96;
+  assign _1086_[22] = csr_addr_i == 12'hc97;
+  assign _1086_[23] = csr_addr_i == 12'hc98;
+  assign _1086_[24] = csr_addr_i == 12'hc99;
+  assign _1086_[25] = csr_addr_i == 12'hc9a;
+  assign _1086_[26] = csr_addr_i == 12'hc9b;
+  assign _1086_[27] = csr_addr_i == 12'hc9c;
+  assign _1086_[28] = csr_addr_i == 12'hc9d;
+  assign _1086_[29] = csr_addr_i == 12'hc9e;
+  assign _1086_[3] = csr_addr_i == 12'hc84;
+  assign _1086_[30] = csr_addr_i == 12'hc9f;
+  assign _1086_[4] = csr_addr_i == 12'hc85;
+  assign _1086_[5] = csr_addr_i == 12'hc86;
+  assign _1086_[6] = csr_addr_i == 12'hc87;
+  assign _1086_[7] = csr_addr_i == 12'hc88;
+  assign _1086_[8] = csr_addr_i == 12'hc89;
+  assign _1086_[9] = csr_addr_i == 12'hc8a;
+  assign _1089_ = | _1088_;
+  assign _1088_[0] = csr_addr_i == 12'hc00;
+  assign _1088_[1] = csr_addr_i == 12'hc02;
+  assign _1088_[10] = csr_addr_i == 12'hc0b;
+  assign _1088_[11] = csr_addr_i == 12'hc0c;
+  assign _1088_[12] = csr_addr_i == 12'hc0d;
+  assign _1088_[13] = csr_addr_i == 12'hc0e;
+  assign _1088_[14] = csr_addr_i == 12'hc0f;
+  assign _1088_[15] = csr_addr_i == 12'hc10;
+  assign _1088_[16] = csr_addr_i == 12'hc11;
+  assign _1088_[17] = csr_addr_i == 12'hc12;
+  assign _1088_[18] = csr_addr_i == 12'hc13;
+  assign _1088_[19] = csr_addr_i == 12'hc14;
+  assign _1088_[2] = csr_addr_i == 12'hc03;
+  assign _1088_[20] = csr_addr_i == 12'hc15;
+  assign _1088_[21] = csr_addr_i == 12'hc16;
+  assign _1088_[22] = csr_addr_i == 12'hc17;
+  assign _1088_[23] = csr_addr_i == 12'hc18;
+  assign _1088_[24] = csr_addr_i == 12'hc19;
+  assign _1088_[25] = csr_addr_i == 12'hc1a;
+  assign _1088_[26] = csr_addr_i == 12'hc1b;
+  assign _1088_[27] = csr_addr_i == 12'hc1c;
+  assign _1088_[28] = csr_addr_i == 12'hc1d;
+  assign _1088_[29] = csr_addr_i == 12'hc1e;
+  assign _1088_[3] = csr_addr_i == 12'hc04;
+  assign _1088_[30] = csr_addr_i == 12'hc1f;
+  assign _1088_[4] = csr_addr_i == 12'hc05;
+  assign _1088_[5] = csr_addr_i == 12'hc06;
+  assign _1088_[6] = csr_addr_i == 12'hc07;
+  assign _1088_[7] = csr_addr_i == 12'hc08;
+  assign _1088_[8] = csr_addr_i == 12'hc09;
+  assign _1088_[9] = csr_addr_i == 12'hc0a;
+  assign _1091_ = | _1090_;
+  assign _1090_[0] = csr_addr_i == 12'hb80;
+  assign _1090_[1] = csr_addr_i == 12'hb82;
+  assign _1090_[10] = csr_addr_i == 12'hb8b;
+  assign _1090_[11] = csr_addr_i == 12'hb8c;
+  assign _1090_[12] = csr_addr_i == 12'hb8d;
+  assign _1090_[13] = csr_addr_i == 12'hb8e;
+  assign _1090_[14] = csr_addr_i == 12'hb8f;
+  assign _1090_[15] = csr_addr_i == 12'hb90;
+  assign _1090_[16] = csr_addr_i == 12'hb91;
+  assign _1090_[17] = csr_addr_i == 12'hb92;
+  assign _1090_[18] = csr_addr_i == 12'hb93;
+  assign _1090_[19] = csr_addr_i == 12'hb94;
+  assign _1090_[2] = csr_addr_i == 12'hb83;
+  assign _1090_[20] = csr_addr_i == 12'hb95;
+  assign _1090_[21] = csr_addr_i == 12'hb96;
+  assign _1090_[22] = csr_addr_i == 12'hb97;
+  assign _1090_[23] = csr_addr_i == 12'hb98;
+  assign _1090_[24] = csr_addr_i == 12'hb99;
+  assign _1090_[25] = csr_addr_i == 12'hb9a;
+  assign _1090_[26] = csr_addr_i == 12'hb9b;
+  assign _1090_[27] = csr_addr_i == 12'hb9c;
+  assign _1090_[28] = csr_addr_i == 12'hb9d;
+  assign _1090_[29] = csr_addr_i == 12'hb9e;
+  assign _1090_[3] = csr_addr_i == 12'hb84;
+  assign _1090_[30] = csr_addr_i == 12'hb9f;
+  assign _1090_[4] = csr_addr_i == 12'hb85;
+  assign _1090_[5] = csr_addr_i == 12'hb86;
+  assign _1090_[6] = csr_addr_i == 12'hb87;
+  assign _1090_[7] = csr_addr_i == 12'hb88;
+  assign _1090_[8] = csr_addr_i == 12'hb89;
+  assign _1090_[9] = csr_addr_i == 12'hb8a;
+  assign _1093_ = | _1092_;
+  assign _1092_[0] = csr_addr_i == 12'hb00;
+  assign _1092_[1] = csr_addr_i == 12'hb02;
+  assign _1092_[10] = csr_addr_i == 12'hb0b;
+  assign _1092_[11] = csr_addr_i == 12'hb0c;
+  assign _1092_[12] = csr_addr_i == 12'hb0d;
+  assign _1092_[13] = csr_addr_i == 12'hb0e;
+  assign _1092_[14] = csr_addr_i == 12'hb0f;
+  assign _1092_[15] = csr_addr_i == 12'hb10;
+  assign _1092_[16] = csr_addr_i == 12'hb11;
+  assign _1092_[17] = csr_addr_i == 12'hb12;
+  assign _1092_[18] = csr_addr_i == 12'hb13;
+  assign _1092_[19] = csr_addr_i == 12'hb14;
+  assign _1092_[2] = csr_addr_i == 12'hb03;
+  assign _1092_[20] = csr_addr_i == 12'hb15;
+  assign _1092_[21] = csr_addr_i == 12'hb16;
+  assign _1092_[22] = csr_addr_i == 12'hb17;
+  assign _1092_[23] = csr_addr_i == 12'hb18;
+  assign _1092_[24] = csr_addr_i == 12'hb19;
+  assign _1092_[25] = csr_addr_i == 12'hb1a;
+  assign _1092_[26] = csr_addr_i == 12'hb1b;
+  assign _1092_[27] = csr_addr_i == 12'hb1c;
+  assign _1092_[28] = csr_addr_i == 12'hb1d;
+  assign _1092_[29] = csr_addr_i == 12'hb1e;
+  assign _1092_[3] = csr_addr_i == 12'hb04;
+  assign _1092_[30] = csr_addr_i == 12'hb1f;
+  assign _1092_[4] = csr_addr_i == 12'hb05;
+  assign _1092_[5] = csr_addr_i == 12'hb06;
+  assign _1092_[6] = csr_addr_i == 12'hb07;
+  assign _1092_[7] = csr_addr_i == 12'hb08;
+  assign _1092_[8] = csr_addr_i == 12'hb09;
+  assign _1092_[9] = csr_addr_i == 12'hb0a;
+  assign _1095_ = | _1094_;
+  assign _1094_[0] = csr_addr_i == 12'h323;
+  assign _1094_[1] = csr_addr_i == 12'h324;
+  assign _1094_[10] = csr_addr_i == 12'h32d;
+  assign _1094_[11] = csr_addr_i == 12'h32e;
+  assign _1094_[12] = csr_addr_i == 12'h32f;
+  assign _1094_[13] = csr_addr_i == 12'h330;
+  assign _1094_[14] = csr_addr_i == 12'h331;
+  assign _1094_[15] = csr_addr_i == 12'h332;
+  assign _1094_[16] = csr_addr_i == 12'h333;
+  assign _1094_[17] = csr_addr_i == 12'h334;
+  assign _1094_[18] = csr_addr_i == 12'h335;
+  assign _1094_[19] = csr_addr_i == 12'h336;
+  assign _1094_[2] = csr_addr_i == 12'h325;
+  assign _1094_[20] = csr_addr_i == 12'h337;
+  assign _1094_[21] = csr_addr_i == 12'h338;
+  assign _1094_[22] = csr_addr_i == 12'h339;
+  assign _1094_[23] = csr_addr_i == 12'h33a;
+  assign _1094_[24] = csr_addr_i == 12'h33b;
+  assign _1094_[25] = csr_addr_i == 12'h33c;
+  assign _1094_[26] = csr_addr_i == 12'h33d;
+  assign _1094_[27] = csr_addr_i == 12'h33e;
+  assign _1094_[28] = csr_addr_i == 12'h33f;
+  assign _1094_[3] = csr_addr_i == 12'h326;
+  assign _1094_[4] = csr_addr_i == 12'h327;
+  assign _1094_[5] = csr_addr_i == 12'h328;
+  assign _1094_[6] = csr_addr_i == 12'h329;
+  assign _1094_[7] = csr_addr_i == 12'h32a;
+  assign _1094_[8] = csr_addr_i == 12'h32b;
+  assign _1094_[9] = csr_addr_i == 12'h32c;
+  assign _1096_ = csr_addr_i == 12'h320;
+  assign _1097_ = csr_addr_i == 12'h7b3;
+  assign _1098_ = csr_addr_i == 12'h7b2;
+  assign _1099_ = csr_addr_i == 12'h7b1;
+  assign _1100_ = csr_addr_i == 12'h7b0;
+  assign _1101_ = csr_addr_i == 12'h3bf;
+  assign _1102_ = csr_addr_i == 12'h3be;
+  assign _1103_ = csr_addr_i == 12'h3bd;
+  assign _1104_ = csr_addr_i == 12'h3bc;
+  assign _1105_ = csr_addr_i == 12'h3bb;
+  assign _1106_ = csr_addr_i == 12'h3ba;
+  assign _1107_ = csr_addr_i == 12'h3b9;
+  assign _1108_ = csr_addr_i == 12'h3b8;
+  assign _1109_ = csr_addr_i == 12'h3b7;
+  assign _1110_ = csr_addr_i == 12'h3b6;
+  assign _1111_ = csr_addr_i == 12'h3b5;
+  assign _1112_ = csr_addr_i == 12'h3b4;
+  assign _1113_ = csr_addr_i == 12'h3b3;
+  assign _1114_ = csr_addr_i == 12'h3b2;
+  assign _1115_ = csr_addr_i == 12'h3b1;
+  assign _1116_ = csr_addr_i == 12'h3b0;
+  assign _1117_ = csr_addr_i == 12'h3a3;
+  assign _1118_ = csr_addr_i == 12'h3a2;
+  assign _1119_ = csr_addr_i == 12'h3a1;
+  assign _1120_ = csr_addr_i == 12'h3a0;
+  assign _1121_ = csr_addr_i == 12'h343;
+  assign _1122_ = csr_addr_i == 12'h342;
+  assign _1123_ = csr_addr_i == 12'h341;
+  assign _1124_ = csr_addr_i == 12'h305;
+  assign _1125_ = csr_addr_i == 12'h340;
+  assign _1126_ = csr_addr_i == 12'h306;
+  assign _1127_ = csr_addr_i == 12'h301;
+  assign _1128_ = csr_addr_i == 12'h300;
+  assign _1129_ = csr_addr_i == 12'hf14;
+  assign _1130_ = csr_addr_i == 12'hf12;
+  function [0:0] _4858_;
+    input [0:0] a;
+    input [47:0] b;
+    input [47:0] s;
+    casez (s) // synopsys parallel_case
+      48'b???????????????????????????????????????????????1:
+        _4858_ = b[0:0];
+      48'b??????????????????????????????????????????????1?:
+        _4858_ = b[1:1];
+      48'b?????????????????????????????????????????????1??:
+        _4858_ = b[2:2];
+      48'b????????????????????????????????????????????1???:
+        _4858_ = b[3:3];
+      48'b???????????????????????????????????????????1????:
+        _4858_ = b[4:4];
+      48'b??????????????????????????????????????????1?????:
+        _4858_ = b[5:5];
+      48'b?????????????????????????????????????????1??????:
+        _4858_ = b[6:6];
+      48'b????????????????????????????????????????1???????:
+        _4858_ = b[7:7];
+      48'b???????????????????????????????????????1????????:
+        _4858_ = b[8:8];
+      48'b??????????????????????????????????????1?????????:
+        _4858_ = b[9:9];
+      48'b?????????????????????????????????????1??????????:
+        _4858_ = b[10:10];
+      48'b????????????????????????????????????1???????????:
+        _4858_ = b[11:11];
+      48'b???????????????????????????????????1????????????:
+        _4858_ = b[12:12];
+      48'b??????????????????????????????????1?????????????:
+        _4858_ = b[13:13];
+      48'b?????????????????????????????????1??????????????:
+        _4858_ = b[14:14];
+      48'b????????????????????????????????1???????????????:
+        _4858_ = b[15:15];
+      48'b???????????????????????????????1????????????????:
+        _4858_ = b[16:16];
+      48'b??????????????????????????????1?????????????????:
+        _4858_ = b[17:17];
+      48'b?????????????????????????????1??????????????????:
+        _4858_ = b[18:18];
+      48'b????????????????????????????1???????????????????:
+        _4858_ = b[19:19];
+      48'b???????????????????????????1????????????????????:
+        _4858_ = b[20:20];
+      48'b??????????????????????????1?????????????????????:
+        _4858_ = b[21:21];
+      48'b?????????????????????????1??????????????????????:
+        _4858_ = b[22:22];
+      48'b????????????????????????1???????????????????????:
+        _4858_ = b[23:23];
+      48'b???????????????????????1????????????????????????:
+        _4858_ = b[24:24];
+      48'b??????????????????????1?????????????????????????:
+        _4858_ = b[25:25];
+      48'b?????????????????????1??????????????????????????:
+        _4858_ = b[26:26];
+      48'b????????????????????1???????????????????????????:
+        _4858_ = b[27:27];
+      48'b???????????????????1????????????????????????????:
+        _4858_ = b[28:28];
+      48'b??????????????????1?????????????????????????????:
+        _4858_ = b[29:29];
+      48'b?????????????????1??????????????????????????????:
+        _4858_ = b[30:30];
+      48'b????????????????1???????????????????????????????:
+        _4858_ = b[31:31];
+      48'b???????????????1????????????????????????????????:
+        _4858_ = b[32:32];
+      48'b??????????????1?????????????????????????????????:
+        _4858_ = b[33:33];
+      48'b?????????????1??????????????????????????????????:
+        _4858_ = b[34:34];
+      48'b????????????1???????????????????????????????????:
+        _4858_ = b[35:35];
+      48'b???????????1????????????????????????????????????:
+        _4858_ = b[36:36];
+      48'b??????????1?????????????????????????????????????:
+        _4858_ = b[37:37];
+      48'b?????????1??????????????????????????????????????:
+        _4858_ = b[38:38];
+      48'b????????1???????????????????????????????????????:
+        _4858_ = b[39:39];
+      48'b???????1????????????????????????????????????????:
+        _4858_ = b[40:40];
+      48'b??????1?????????????????????????????????????????:
+        _4858_ = b[41:41];
+      48'b?????1??????????????????????????????????????????:
+        _4858_ = b[42:42];
+      48'b????1???????????????????????????????????????????:
+        _4858_ = b[43:43];
+      48'b???1????????????????????????????????????????????:
+        _4858_ = b[44:44];
+      48'b??1?????????????????????????????????????????????:
+        _4858_ = b[45:45];
+      48'b?1??????????????????????????????????????????????:
+        _4858_ = b[46:46];
+      48'b1???????????????????????????????????????????????:
+        _4858_ = b[47:47];
+      default:
+        _4858_ = a;
+    endcase
+  endfunction
+  assign csr_rdata_o[11] = _4858_(1'h0, { 1'h0, hart_id_i[11], mstatus_q[2], 1'h0, mie_q[15], 1'h0, mscratch_q[11], mtvec_q[11], mepc_q[11], _0024_[6], mtval_q[11], irq_external_i, 20'h00000, dcsr_q[11], depc_q[11], dscratch0_q[11], dscratch1_q[11], 1'h0, _0048_[11], _0053_[11], _0064_[43], _0074_[11], _0083_[43], 3'h0, _0161_[11], _0162_[11], _0163_[11] }, { _1183_, _1182_, _1181_, _1180_, _1179_, _1178_, _1177_, _1176_, _1175_, _1174_, _1173_, _1172_, _1171_, _1170_, _1169_, _1168_, _1167_, _1166_, _1165_, _1164_, _1163_, _1162_, _1161_, _1160_, _1159_, _1158_, _1157_, _1156_, _1155_, _1154_, _1153_, _1152_, _1151_, _1150_, _1149_, _1148_, _1147_, _1146_, _1144_, _1142_, _1140_, _1138_, _1136_, _1135_, _1134_, _1133_, _1132_, _1131_ });
+  assign _1131_ = csr_addr_i == 12'hbc4;
+  assign _1132_ = csr_addr_i == 12'hbc2;
+  assign _1133_ = csr_addr_i == 12'hbc1;
+  assign _1134_ = csr_addr_i == 12'h7a2;
+  assign _1135_ = csr_addr_i == 12'h7a1;
+  assign _1136_ = csr_addr_i == 12'h7a0;
+  assign _1138_ = | _1137_;
+  assign _1137_[0] = csr_addr_i == 12'hc80;
+  assign _1137_[1] = csr_addr_i == 12'hc82;
+  assign _1137_[10] = csr_addr_i == 12'hc8b;
+  assign _1137_[11] = csr_addr_i == 12'hc8c;
+  assign _1137_[12] = csr_addr_i == 12'hc8d;
+  assign _1137_[13] = csr_addr_i == 12'hc8e;
+  assign _1137_[14] = csr_addr_i == 12'hc8f;
+  assign _1137_[15] = csr_addr_i == 12'hc90;
+  assign _1137_[16] = csr_addr_i == 12'hc91;
+  assign _1137_[17] = csr_addr_i == 12'hc92;
+  assign _1137_[18] = csr_addr_i == 12'hc93;
+  assign _1137_[19] = csr_addr_i == 12'hc94;
+  assign _1137_[2] = csr_addr_i == 12'hc83;
+  assign _1137_[20] = csr_addr_i == 12'hc95;
+  assign _1137_[21] = csr_addr_i == 12'hc96;
+  assign _1137_[22] = csr_addr_i == 12'hc97;
+  assign _1137_[23] = csr_addr_i == 12'hc98;
+  assign _1137_[24] = csr_addr_i == 12'hc99;
+  assign _1137_[25] = csr_addr_i == 12'hc9a;
+  assign _1137_[26] = csr_addr_i == 12'hc9b;
+  assign _1137_[27] = csr_addr_i == 12'hc9c;
+  assign _1137_[28] = csr_addr_i == 12'hc9d;
+  assign _1137_[29] = csr_addr_i == 12'hc9e;
+  assign _1137_[3] = csr_addr_i == 12'hc84;
+  assign _1137_[30] = csr_addr_i == 12'hc9f;
+  assign _1137_[4] = csr_addr_i == 12'hc85;
+  assign _1137_[5] = csr_addr_i == 12'hc86;
+  assign _1137_[6] = csr_addr_i == 12'hc87;
+  assign _1137_[7] = csr_addr_i == 12'hc88;
+  assign _1137_[8] = csr_addr_i == 12'hc89;
+  assign _1137_[9] = csr_addr_i == 12'hc8a;
+  assign _1140_ = | _1139_;
+  assign _1139_[0] = csr_addr_i == 12'hc00;
+  assign _1139_[1] = csr_addr_i == 12'hc02;
+  assign _1139_[10] = csr_addr_i == 12'hc0b;
+  assign _1139_[11] = csr_addr_i == 12'hc0c;
+  assign _1139_[12] = csr_addr_i == 12'hc0d;
+  assign _1139_[13] = csr_addr_i == 12'hc0e;
+  assign _1139_[14] = csr_addr_i == 12'hc0f;
+  assign _1139_[15] = csr_addr_i == 12'hc10;
+  assign _1139_[16] = csr_addr_i == 12'hc11;
+  assign _1139_[17] = csr_addr_i == 12'hc12;
+  assign _1139_[18] = csr_addr_i == 12'hc13;
+  assign _1139_[19] = csr_addr_i == 12'hc14;
+  assign _1139_[2] = csr_addr_i == 12'hc03;
+  assign _1139_[20] = csr_addr_i == 12'hc15;
+  assign _1139_[21] = csr_addr_i == 12'hc16;
+  assign _1139_[22] = csr_addr_i == 12'hc17;
+  assign _1139_[23] = csr_addr_i == 12'hc18;
+  assign _1139_[24] = csr_addr_i == 12'hc19;
+  assign _1139_[25] = csr_addr_i == 12'hc1a;
+  assign _1139_[26] = csr_addr_i == 12'hc1b;
+  assign _1139_[27] = csr_addr_i == 12'hc1c;
+  assign _1139_[28] = csr_addr_i == 12'hc1d;
+  assign _1139_[29] = csr_addr_i == 12'hc1e;
+  assign _1139_[3] = csr_addr_i == 12'hc04;
+  assign _1139_[30] = csr_addr_i == 12'hc1f;
+  assign _1139_[4] = csr_addr_i == 12'hc05;
+  assign _1139_[5] = csr_addr_i == 12'hc06;
+  assign _1139_[6] = csr_addr_i == 12'hc07;
+  assign _1139_[7] = csr_addr_i == 12'hc08;
+  assign _1139_[8] = csr_addr_i == 12'hc09;
+  assign _1139_[9] = csr_addr_i == 12'hc0a;
+  assign _1142_ = | _1141_;
+  assign _1141_[0] = csr_addr_i == 12'hb80;
+  assign _1141_[1] = csr_addr_i == 12'hb82;
+  assign _1141_[10] = csr_addr_i == 12'hb8b;
+  assign _1141_[11] = csr_addr_i == 12'hb8c;
+  assign _1141_[12] = csr_addr_i == 12'hb8d;
+  assign _1141_[13] = csr_addr_i == 12'hb8e;
+  assign _1141_[14] = csr_addr_i == 12'hb8f;
+  assign _1141_[15] = csr_addr_i == 12'hb90;
+  assign _1141_[16] = csr_addr_i == 12'hb91;
+  assign _1141_[17] = csr_addr_i == 12'hb92;
+  assign _1141_[18] = csr_addr_i == 12'hb93;
+  assign _1141_[19] = csr_addr_i == 12'hb94;
+  assign _1141_[2] = csr_addr_i == 12'hb83;
+  assign _1141_[20] = csr_addr_i == 12'hb95;
+  assign _1141_[21] = csr_addr_i == 12'hb96;
+  assign _1141_[22] = csr_addr_i == 12'hb97;
+  assign _1141_[23] = csr_addr_i == 12'hb98;
+  assign _1141_[24] = csr_addr_i == 12'hb99;
+  assign _1141_[25] = csr_addr_i == 12'hb9a;
+  assign _1141_[26] = csr_addr_i == 12'hb9b;
+  assign _1141_[27] = csr_addr_i == 12'hb9c;
+  assign _1141_[28] = csr_addr_i == 12'hb9d;
+  assign _1141_[29] = csr_addr_i == 12'hb9e;
+  assign _1141_[3] = csr_addr_i == 12'hb84;
+  assign _1141_[30] = csr_addr_i == 12'hb9f;
+  assign _1141_[4] = csr_addr_i == 12'hb85;
+  assign _1141_[5] = csr_addr_i == 12'hb86;
+  assign _1141_[6] = csr_addr_i == 12'hb87;
+  assign _1141_[7] = csr_addr_i == 12'hb88;
+  assign _1141_[8] = csr_addr_i == 12'hb89;
+  assign _1141_[9] = csr_addr_i == 12'hb8a;
+  assign _1144_ = | _1143_;
+  assign _1143_[0] = csr_addr_i == 12'hb00;
+  assign _1143_[1] = csr_addr_i == 12'hb02;
+  assign _1143_[10] = csr_addr_i == 12'hb0b;
+  assign _1143_[11] = csr_addr_i == 12'hb0c;
+  assign _1143_[12] = csr_addr_i == 12'hb0d;
+  assign _1143_[13] = csr_addr_i == 12'hb0e;
+  assign _1143_[14] = csr_addr_i == 12'hb0f;
+  assign _1143_[15] = csr_addr_i == 12'hb10;
+  assign _1143_[16] = csr_addr_i == 12'hb11;
+  assign _1143_[17] = csr_addr_i == 12'hb12;
+  assign _1143_[18] = csr_addr_i == 12'hb13;
+  assign _1143_[19] = csr_addr_i == 12'hb14;
+  assign _1143_[2] = csr_addr_i == 12'hb03;
+  assign _1143_[20] = csr_addr_i == 12'hb15;
+  assign _1143_[21] = csr_addr_i == 12'hb16;
+  assign _1143_[22] = csr_addr_i == 12'hb17;
+  assign _1143_[23] = csr_addr_i == 12'hb18;
+  assign _1143_[24] = csr_addr_i == 12'hb19;
+  assign _1143_[25] = csr_addr_i == 12'hb1a;
+  assign _1143_[26] = csr_addr_i == 12'hb1b;
+  assign _1143_[27] = csr_addr_i == 12'hb1c;
+  assign _1143_[28] = csr_addr_i == 12'hb1d;
+  assign _1143_[29] = csr_addr_i == 12'hb1e;
+  assign _1143_[3] = csr_addr_i == 12'hb04;
+  assign _1143_[30] = csr_addr_i == 12'hb1f;
+  assign _1143_[4] = csr_addr_i == 12'hb05;
+  assign _1143_[5] = csr_addr_i == 12'hb06;
+  assign _1143_[6] = csr_addr_i == 12'hb07;
+  assign _1143_[7] = csr_addr_i == 12'hb08;
+  assign _1143_[8] = csr_addr_i == 12'hb09;
+  assign _1143_[9] = csr_addr_i == 12'hb0a;
+  assign _1146_ = | _1145_;
+  assign _1145_[0] = csr_addr_i == 12'h323;
+  assign _1145_[1] = csr_addr_i == 12'h324;
+  assign _1145_[10] = csr_addr_i == 12'h32d;
+  assign _1145_[11] = csr_addr_i == 12'h32e;
+  assign _1145_[12] = csr_addr_i == 12'h32f;
+  assign _1145_[13] = csr_addr_i == 12'h330;
+  assign _1145_[14] = csr_addr_i == 12'h331;
+  assign _1145_[15] = csr_addr_i == 12'h332;
+  assign _1145_[16] = csr_addr_i == 12'h333;
+  assign _1145_[17] = csr_addr_i == 12'h334;
+  assign _1145_[18] = csr_addr_i == 12'h335;
+  assign _1145_[19] = csr_addr_i == 12'h336;
+  assign _1145_[2] = csr_addr_i == 12'h325;
+  assign _1145_[20] = csr_addr_i == 12'h337;
+  assign _1145_[21] = csr_addr_i == 12'h338;
+  assign _1145_[22] = csr_addr_i == 12'h339;
+  assign _1145_[23] = csr_addr_i == 12'h33a;
+  assign _1145_[24] = csr_addr_i == 12'h33b;
+  assign _1145_[25] = csr_addr_i == 12'h33c;
+  assign _1145_[26] = csr_addr_i == 12'h33d;
+  assign _1145_[27] = csr_addr_i == 12'h33e;
+  assign _1145_[28] = csr_addr_i == 12'h33f;
+  assign _1145_[3] = csr_addr_i == 12'h326;
+  assign _1145_[4] = csr_addr_i == 12'h327;
+  assign _1145_[5] = csr_addr_i == 12'h328;
+  assign _1145_[6] = csr_addr_i == 12'h329;
+  assign _1145_[7] = csr_addr_i == 12'h32a;
+  assign _1145_[8] = csr_addr_i == 12'h32b;
+  assign _1145_[9] = csr_addr_i == 12'h32c;
+  assign _1147_ = csr_addr_i == 12'h320;
+  assign _1148_ = csr_addr_i == 12'h7b3;
+  assign _1149_ = csr_addr_i == 12'h7b2;
+  assign _1150_ = csr_addr_i == 12'h7b1;
+  assign _1151_ = csr_addr_i == 12'h7b0;
+  assign _1152_ = csr_addr_i == 12'h3bf;
+  assign _1153_ = csr_addr_i == 12'h3be;
+  assign _1154_ = csr_addr_i == 12'h3bd;
+  assign _1155_ = csr_addr_i == 12'h3bc;
+  assign _1156_ = csr_addr_i == 12'h3bb;
+  assign _1157_ = csr_addr_i == 12'h3ba;
+  assign _1158_ = csr_addr_i == 12'h3b9;
+  assign _1159_ = csr_addr_i == 12'h3b8;
+  assign _1160_ = csr_addr_i == 12'h3b7;
+  assign _1161_ = csr_addr_i == 12'h3b6;
+  assign _1162_ = csr_addr_i == 12'h3b5;
+  assign _1163_ = csr_addr_i == 12'h3b4;
+  assign _1164_ = csr_addr_i == 12'h3b3;
+  assign _1165_ = csr_addr_i == 12'h3b2;
+  assign _1166_ = csr_addr_i == 12'h3b1;
+  assign _1167_ = csr_addr_i == 12'h3b0;
+  assign _1168_ = csr_addr_i == 12'h3a3;
+  assign _1169_ = csr_addr_i == 12'h3a2;
+  assign _1170_ = csr_addr_i == 12'h3a1;
+  assign _1171_ = csr_addr_i == 12'h3a0;
+  assign _1172_ = csr_addr_i == 12'h344;
+  assign _1173_ = csr_addr_i == 12'h343;
+  assign _1174_ = csr_addr_i == 12'h342;
+  assign _1175_ = csr_addr_i == 12'h341;
+  assign _1176_ = csr_addr_i == 12'h305;
+  assign _1177_ = csr_addr_i == 12'h340;
+  assign _1178_ = csr_addr_i == 12'h306;
+  assign _1179_ = csr_addr_i == 12'h304;
+  assign _1180_ = csr_addr_i == 12'h301;
+  assign _1181_ = csr_addr_i == 12'h300;
+  assign _1182_ = csr_addr_i == 12'hf14;
+  assign _1183_ = csr_addr_i == 12'hf12;
+  function [0:0] _5060_;
+    input [0:0] a;
+    input [48:0] b;
+    input [48:0] s;
+    casez (s) // synopsys parallel_case
+      49'b????????????????????????????????????????????????1:
+        _5060_ = b[0:0];
+      49'b???????????????????????????????????????????????1?:
+        _5060_ = b[1:1];
+      49'b??????????????????????????????????????????????1??:
+        _5060_ = b[2:2];
+      49'b?????????????????????????????????????????????1???:
+        _5060_ = b[3:3];
+      49'b????????????????????????????????????????????1????:
+        _5060_ = b[4:4];
+      49'b???????????????????????????????????????????1?????:
+        _5060_ = b[5:5];
+      49'b??????????????????????????????????????????1??????:
+        _5060_ = b[6:6];
+      49'b?????????????????????????????????????????1???????:
+        _5060_ = b[7:7];
+      49'b????????????????????????????????????????1????????:
+        _5060_ = b[8:8];
+      49'b???????????????????????????????????????1?????????:
+        _5060_ = b[9:9];
+      49'b??????????????????????????????????????1??????????:
+        _5060_ = b[10:10];
+      49'b?????????????????????????????????????1???????????:
+        _5060_ = b[11:11];
+      49'b????????????????????????????????????1????????????:
+        _5060_ = b[12:12];
+      49'b???????????????????????????????????1?????????????:
+        _5060_ = b[13:13];
+      49'b??????????????????????????????????1??????????????:
+        _5060_ = b[14:14];
+      49'b?????????????????????????????????1???????????????:
+        _5060_ = b[15:15];
+      49'b????????????????????????????????1????????????????:
+        _5060_ = b[16:16];
+      49'b???????????????????????????????1?????????????????:
+        _5060_ = b[17:17];
+      49'b??????????????????????????????1??????????????????:
+        _5060_ = b[18:18];
+      49'b?????????????????????????????1???????????????????:
+        _5060_ = b[19:19];
+      49'b????????????????????????????1????????????????????:
+        _5060_ = b[20:20];
+      49'b???????????????????????????1?????????????????????:
+        _5060_ = b[21:21];
+      49'b??????????????????????????1??????????????????????:
+        _5060_ = b[22:22];
+      49'b?????????????????????????1???????????????????????:
+        _5060_ = b[23:23];
+      49'b????????????????????????1????????????????????????:
+        _5060_ = b[24:24];
+      49'b???????????????????????1?????????????????????????:
+        _5060_ = b[25:25];
+      49'b??????????????????????1??????????????????????????:
+        _5060_ = b[26:26];
+      49'b?????????????????????1???????????????????????????:
+        _5060_ = b[27:27];
+      49'b????????????????????1????????????????????????????:
+        _5060_ = b[28:28];
+      49'b???????????????????1?????????????????????????????:
+        _5060_ = b[29:29];
+      49'b??????????????????1??????????????????????????????:
+        _5060_ = b[30:30];
+      49'b?????????????????1???????????????????????????????:
+        _5060_ = b[31:31];
+      49'b????????????????1????????????????????????????????:
+        _5060_ = b[32:32];
+      49'b???????????????1?????????????????????????????????:
+        _5060_ = b[33:33];
+      49'b??????????????1??????????????????????????????????:
+        _5060_ = b[34:34];
+      49'b?????????????1???????????????????????????????????:
+        _5060_ = b[35:35];
+      49'b????????????1????????????????????????????????????:
+        _5060_ = b[36:36];
+      49'b???????????1?????????????????????????????????????:
+        _5060_ = b[37:37];
+      49'b??????????1??????????????????????????????????????:
+        _5060_ = b[38:38];
+      49'b?????????1???????????????????????????????????????:
+        _5060_ = b[39:39];
+      49'b????????1????????????????????????????????????????:
+        _5060_ = b[40:40];
+      49'b???????1?????????????????????????????????????????:
+        _5060_ = b[41:41];
+      49'b??????1??????????????????????????????????????????:
+        _5060_ = b[42:42];
+      49'b?????1???????????????????????????????????????????:
+        _5060_ = b[43:43];
+      49'b????1????????????????????????????????????????????:
+        _5060_ = b[44:44];
+      49'b???1?????????????????????????????????????????????:
+        _5060_ = b[45:45];
+      49'b??1??????????????????????????????????????????????:
+        _5060_ = b[46:46];
+      49'b?1???????????????????????????????????????????????:
+        _5060_ = b[47:47];
+      49'b1????????????????????????????????????????????????:
+        _5060_ = b[48:48];
+      default:
+        _5060_ = a;
+    endcase
+  endfunction
+  assign csr_rdata_o[7] = _5060_(1'h0, { 1'h0, hart_id_i[7], mstatus_q[4], 1'h0, mie_q[16], 1'h0, mscratch_q[7], mtvec_q[7], mepc_q[7], _0024_[2], mtval_q[7], irq_timer_i, 20'h00000, dcsr_q[7], depc_q[7], dscratch0_q[7], dscratch1_q[7], 1'h0, _0048_[7], _0053_[7], _0064_[39], _0074_[7], _0083_[39], 3'h0, cpuctrlsts_part_q[7], _0161_[7], _0162_[7], _0163_[7] }, { _0271_, _0270_, _0269_, _0268_, _0267_, _0266_, _0265_, _0264_, _0263_, _0262_, _0261_, _0260_, _0259_, _0258_, _0257_, _0256_, _0255_, _0254_, _0253_, _0252_, _0251_, _0250_, _0249_, _0248_, _0247_, _0246_, _0245_, _0244_, _0243_, _0242_, _0241_, _0240_, _0239_, _0238_, _0237_, _0236_, _0235_, _0234_, _0232_, _0230_, _1194_, _1192_, _1190_, _1189_, _1188_, _1187_, _1186_, _1185_, _1184_ });
+  assign _1184_ = csr_addr_i == 12'hbc4;
+  assign _1185_ = csr_addr_i == 12'hbc2;
+  assign _1186_ = csr_addr_i == 12'hbc1;
+  assign _1187_ = csr_addr_i == 12'h7c0;
+  assign _1188_ = csr_addr_i == 12'h7a2;
+  assign _1189_ = csr_addr_i == 12'h7a1;
+  assign _1190_ = csr_addr_i == 12'h7a0;
+  assign _1192_ = | _1191_;
+  assign _1191_[0] = csr_addr_i == 12'hc80;
+  assign _1191_[1] = csr_addr_i == 12'hc82;
+  assign _1191_[10] = csr_addr_i == 12'hc8b;
+  assign _1191_[11] = csr_addr_i == 12'hc8c;
+  assign _1191_[12] = csr_addr_i == 12'hc8d;
+  assign _1191_[13] = csr_addr_i == 12'hc8e;
+  assign _1191_[14] = csr_addr_i == 12'hc8f;
+  assign _1191_[15] = csr_addr_i == 12'hc90;
+  assign _1191_[16] = csr_addr_i == 12'hc91;
+  assign _1191_[17] = csr_addr_i == 12'hc92;
+  assign _1191_[18] = csr_addr_i == 12'hc93;
+  assign _1191_[19] = csr_addr_i == 12'hc94;
+  assign _1191_[2] = csr_addr_i == 12'hc83;
+  assign _1191_[20] = csr_addr_i == 12'hc95;
+  assign _1191_[21] = csr_addr_i == 12'hc96;
+  assign _1191_[22] = csr_addr_i == 12'hc97;
+  assign _1191_[23] = csr_addr_i == 12'hc98;
+  assign _1191_[24] = csr_addr_i == 12'hc99;
+  assign _1191_[25] = csr_addr_i == 12'hc9a;
+  assign _1191_[26] = csr_addr_i == 12'hc9b;
+  assign _1191_[27] = csr_addr_i == 12'hc9c;
+  assign _1191_[28] = csr_addr_i == 12'hc9d;
+  assign _1191_[29] = csr_addr_i == 12'hc9e;
+  assign _1191_[3] = csr_addr_i == 12'hc84;
+  assign _1191_[30] = csr_addr_i == 12'hc9f;
+  assign _1191_[4] = csr_addr_i == 12'hc85;
+  assign _1191_[5] = csr_addr_i == 12'hc86;
+  assign _1191_[6] = csr_addr_i == 12'hc87;
+  assign _1191_[7] = csr_addr_i == 12'hc88;
+  assign _1191_[8] = csr_addr_i == 12'hc89;
+  assign _1191_[9] = csr_addr_i == 12'hc8a;
+  assign _1194_ = | _1193_;
+  assign _1193_[0] = csr_addr_i == 12'hc00;
+  assign _1193_[1] = csr_addr_i == 12'hc02;
+  assign _1193_[10] = csr_addr_i == 12'hc0b;
+  assign _1193_[11] = csr_addr_i == 12'hc0c;
+  assign _1193_[12] = csr_addr_i == 12'hc0d;
+  assign _1193_[13] = csr_addr_i == 12'hc0e;
+  assign _1193_[14] = csr_addr_i == 12'hc0f;
+  assign _1193_[15] = csr_addr_i == 12'hc10;
+  assign _1193_[16] = csr_addr_i == 12'hc11;
+  assign _1193_[17] = csr_addr_i == 12'hc12;
+  assign _1193_[18] = csr_addr_i == 12'hc13;
+  assign _1193_[19] = csr_addr_i == 12'hc14;
+  assign _1193_[2] = csr_addr_i == 12'hc03;
+  assign _1193_[20] = csr_addr_i == 12'hc15;
+  assign _1193_[21] = csr_addr_i == 12'hc16;
+  assign _1193_[22] = csr_addr_i == 12'hc17;
+  assign _1193_[23] = csr_addr_i == 12'hc18;
+  assign _1193_[24] = csr_addr_i == 12'hc19;
+  assign _1193_[25] = csr_addr_i == 12'hc1a;
+  assign _1193_[26] = csr_addr_i == 12'hc1b;
+  assign _1193_[27] = csr_addr_i == 12'hc1c;
+  assign _1193_[28] = csr_addr_i == 12'hc1d;
+  assign _1193_[29] = csr_addr_i == 12'hc1e;
+  assign _1193_[3] = csr_addr_i == 12'hc04;
+  assign _1193_[30] = csr_addr_i == 12'hc1f;
+  assign _1193_[4] = csr_addr_i == 12'hc05;
+  assign _1193_[5] = csr_addr_i == 12'hc06;
+  assign _1193_[6] = csr_addr_i == 12'hc07;
+  assign _1193_[7] = csr_addr_i == 12'hc08;
+  assign _1193_[8] = csr_addr_i == 12'hc09;
+  assign _1193_[9] = csr_addr_i == 12'hc0a;
   ibex_small__counter__mcycle_counter_i mcycle_counter_i (
     .clk_i(clk_i),
     .counter_inc_i(_0056_),
@@ -20762,7 +20762,7 @@ module ibex_small__prim_clock_gating(clk_i, test_en_i, en_i, clk_o);
   );
 endmodule
 
-module ibex_small__register_file_latch(clk_i, rst_ni, test_en_i, cheriot_enable_i, dummy_instr_id_i, dummy_instr_wb_i, raddr_a_i, rdata_a_o, rcap_a_o, raddr_b_i, rdata_b_o, rcap_b_o, waddr_a_i, wdata_a_i, wcap_a_i, we_a_i);
+module ibex_small__register_file_ff(clk_i, rst_ni, test_en_i, cheriot_enable_i, dummy_instr_id_i, dummy_instr_wb_i, raddr_a_i, rdata_a_o, rcap_a_o, raddr_b_i, rdata_b_o, rcap_b_o, waddr_a_i, wdata_a_i, wcap_a_i, we_a_i);
   input clk_i;
   wire clk_i;
   input rst_ni;
@@ -20795,4554 +20795,382 @@ module ibex_small__register_file_latch(clk_i, rst_ni, test_en_i, cheriot_enable_
   wire [34:0] wcap_a_i;
   input we_a_i;
   wire we_a_i;
-  wire _0000_;
-  wire [31:0] _0001_;
-  wire [31:0] _0002_;
-  wire _0003_;
-  wire _0004_;
-  wire _0005_;
-  wire [31:0] _0006_;
-  wire [31:0] _0007_;
-  wire _0008_;
-  wire _0009_;
-  wire [31:0] _0010_;
-  wire [31:0] _0011_;
-  wire _0012_;
-  wire _0013_;
-  wire _0014_;
-  wire [31:0] _0015_;
-  wire [31:0] _0016_;
-  wire _0017_;
-  wire _0018_;
-  wire _0019_;
-  wire [31:0] _0020_;
-  wire [31:0] _0021_;
-  wire _0022_;
-  wire _0023_;
-  wire [31:0] _0024_;
-  wire [31:0] _0025_;
-  wire [31:0] _0026_;
-  wire _0027_;
-  wire [31:0] _0028_;
-  wire [31:0] _0029_;
-  wire [31:0] _0030_;
-  wire [31:0] _0031_;
-  wire [31:0] _0032_;
-  wire [31:0] _0033_;
-  wire [31:0] _0034_;
-  wire [31:0] _0035_;
-  wire [31:0] _0036_;
-  wire [31:0] _0037_;
-  wire [31:0] _0038_;
-  wire _0039_;
-  wire [31:0] _0040_;
-  wire [31:0] _0041_;
-  wire _0042_;
-  wire _0043_;
-  wire _0044_;
-  wire [31:0] _0045_;
-  wire [31:0] _0046_;
-  wire _0047_;
-  wire _0048_;
-  wire [31:0] _0049_;
-  wire [31:0] _0050_;
-  wire _0051_;
-  wire _0052_;
-  wire [5:0] _0053_;
-  wire [31:0] _0054_;
-  wire [31:0] _0055_;
-  wire _0056_;
-  wire _0057_;
-  wire _0058_;
-  wire [31:0] _0059_;
-  wire [31:0] _0060_;
-  wire _0061_;
-  wire _0062_;
-  wire [31:0] _0063_;
-  wire [31:0] _0064_;
-  wire _0065_;
-  wire _0066_;
-  wire _0067_;
-  wire _0068_;
-  wire [31:0] _0069_;
-  wire [31:0] _0070_;
-  wire _0071_;
-  wire _0072_;
-  wire [31:0] _0073_;
-  wire [31:0] _0074_;
-  wire _0075_;
-  wire _0076_;
-  wire [31:0] _0077_;
-  wire [31:0] _0078_;
-  wire _0079_;
-  wire [31:0] _0080_;
-  wire _0081_;
-  wire _0082_;
-  wire [31:0] _0083_;
-  wire [31:0] _0084_;
-  wire _0085_;
-  wire _0086_;
-  wire [31:0] _0087_;
-  wire [31:0] _0088_;
-  wire _0089_;
-  wire _0090_;
-  wire _0091_;
-  wire [31:0] _0092_;
-  wire [31:0] _0093_;
-  wire [31:0] _0094_;
-  wire _0095_;
-  wire _0096_;
-  wire [31:0] _0097_;
-  wire [31:0] _0098_;
-  wire _0099_;
-  wire _0100_;
-  wire [31:0] _0101_;
-  wire [31:0] _0102_;
-  wire _0103_;
-  wire _0104_;
-  wire _0105_;
-  wire [31:0] _0106_;
-  wire [31:0] _0107_;
-  wire _0108_;
-  wire _0109_;
-  wire [31:0] _0110_;
-  wire [31:0] _0111_;
-  wire _0112_;
-  wire _0113_;
-  wire _0114_;
-  wire [31:0] _0115_;
-  wire [31:0] _0116_;
-  wire _0117_;
-  wire _0118_;
-  wire [31:0] _0119_;
-  wire [31:0] _0120_;
-  wire _0121_;
-  wire _0122_;
-  wire [31:0] _0123_;
-  wire [31:0] _0124_;
-  wire _0125_;
-  wire _0126_;
-  wire _0127_;
-  wire [31:0] _0128_;
-  wire [31:0] _0129_;
-  wire _0130_;
-  wire [5:0] _0131_;
-  wire [511:0] _0132_;
-  wire [255:0] _0133_;
-  wire [127:0] _0134_;
-  wire [63:0] _0135_;
-  wire [31:0] _0136_;
-  wire [511:0] _0137_;
-  wire [255:0] _0138_;
-  wire [127:0] _0139_;
-  wire [63:0] _0140_;
-  wire [31:0] _0141_;
-  wire [31:0] _0142_;
-  wire \g_plain_rf.clk_int ;
-  wire [1023:0] \g_plain_rf.mem ;
-  wire [31:1] \g_plain_rf.mem_clocks ;
-  wire [4:0] \g_plain_rf.raddr_a_int ;
-  wire [4:0] \g_plain_rf.raddr_b_int ;
-  wire [4:0] \g_plain_rf.waddr_a_int ;
-  wire [31:0] \g_plain_rf.waddr_onehot_a ;
-  reg [31:0] \g_plain_rf.wdata_a_q ;
-  assign _0012_ = $signed(_0131_) >= $signed(6'h20);
-  reg \g_plain_rf.mem_reg[200] ;
-  always @*
-    if (_0128_[8]) \g_plain_rf.mem_reg[200]  = _0129_[8];
-  assign \g_plain_rf.mem [200] = \g_plain_rf.mem_reg[200] ;
-  reg \g_plain_rf.mem_reg[201] ;
-  always @*
-    if (_0128_[9]) \g_plain_rf.mem_reg[201]  = _0129_[9];
-  assign \g_plain_rf.mem [201] = \g_plain_rf.mem_reg[201] ;
-  reg \g_plain_rf.mem_reg[202] ;
-  always @*
-    if (_0128_[10]) \g_plain_rf.mem_reg[202]  = _0129_[10];
-  assign \g_plain_rf.mem [202] = \g_plain_rf.mem_reg[202] ;
-  reg \g_plain_rf.mem_reg[203] ;
-  always @*
-    if (_0128_[11]) \g_plain_rf.mem_reg[203]  = _0129_[11];
-  assign \g_plain_rf.mem [203] = \g_plain_rf.mem_reg[203] ;
-  reg \g_plain_rf.mem_reg[204] ;
-  always @*
-    if (_0128_[12]) \g_plain_rf.mem_reg[204]  = _0129_[12];
-  assign \g_plain_rf.mem [204] = \g_plain_rf.mem_reg[204] ;
-  reg \g_plain_rf.mem_reg[205] ;
-  always @*
-    if (_0128_[13]) \g_plain_rf.mem_reg[205]  = _0129_[13];
-  assign \g_plain_rf.mem [205] = \g_plain_rf.mem_reg[205] ;
-  reg \g_plain_rf.mem_reg[206] ;
-  always @*
-    if (_0128_[14]) \g_plain_rf.mem_reg[206]  = _0129_[14];
-  assign \g_plain_rf.mem [206] = \g_plain_rf.mem_reg[206] ;
-  reg \g_plain_rf.mem_reg[207] ;
-  always @*
-    if (_0128_[15]) \g_plain_rf.mem_reg[207]  = _0129_[15];
-  assign \g_plain_rf.mem [207] = \g_plain_rf.mem_reg[207] ;
-  reg \g_plain_rf.mem_reg[208] ;
-  always @*
-    if (_0128_[16]) \g_plain_rf.mem_reg[208]  = _0129_[16];
-  assign \g_plain_rf.mem [208] = \g_plain_rf.mem_reg[208] ;
-  reg \g_plain_rf.mem_reg[209] ;
-  always @*
-    if (_0128_[17]) \g_plain_rf.mem_reg[209]  = _0129_[17];
-  assign \g_plain_rf.mem [209] = \g_plain_rf.mem_reg[209] ;
-  assign _0000_ = waddr_a_i == 5'h19;
-  reg \g_plain_rf.mem_reg[210] ;
-  always @*
-    if (_0128_[18]) \g_plain_rf.mem_reg[210]  = _0129_[18];
-  assign \g_plain_rf.mem [210] = \g_plain_rf.mem_reg[210] ;
-  reg \g_plain_rf.mem_reg[211] ;
-  always @*
-    if (_0128_[19]) \g_plain_rf.mem_reg[211]  = _0129_[19];
-  assign \g_plain_rf.mem [211] = \g_plain_rf.mem_reg[211] ;
-  reg \g_plain_rf.mem_reg[212] ;
-  always @*
-    if (_0128_[20]) \g_plain_rf.mem_reg[212]  = _0129_[20];
-  assign \g_plain_rf.mem [212] = \g_plain_rf.mem_reg[212] ;
-  reg \g_plain_rf.mem_reg[213] ;
-  always @*
-    if (_0128_[21]) \g_plain_rf.mem_reg[213]  = _0129_[21];
-  assign \g_plain_rf.mem [213] = \g_plain_rf.mem_reg[213] ;
-  reg \g_plain_rf.mem_reg[214] ;
-  always @*
-    if (_0128_[22]) \g_plain_rf.mem_reg[214]  = _0129_[22];
-  assign \g_plain_rf.mem [214] = \g_plain_rf.mem_reg[214] ;
-  reg \g_plain_rf.mem_reg[215] ;
-  always @*
-    if (_0128_[23]) \g_plain_rf.mem_reg[215]  = _0129_[23];
-  assign \g_plain_rf.mem [215] = \g_plain_rf.mem_reg[215] ;
-  reg \g_plain_rf.mem_reg[216] ;
-  always @*
-    if (_0128_[24]) \g_plain_rf.mem_reg[216]  = _0129_[24];
-  assign \g_plain_rf.mem [216] = \g_plain_rf.mem_reg[216] ;
-  reg \g_plain_rf.mem_reg[217] ;
-  always @*
-    if (_0128_[25]) \g_plain_rf.mem_reg[217]  = _0129_[25];
-  assign \g_plain_rf.mem [217] = \g_plain_rf.mem_reg[217] ;
-  reg \g_plain_rf.mem_reg[218] ;
-  always @*
-    if (_0128_[26]) \g_plain_rf.mem_reg[218]  = _0129_[26];
-  assign \g_plain_rf.mem [218] = \g_plain_rf.mem_reg[218] ;
-  reg \g_plain_rf.mem_reg[219] ;
-  always @*
-    if (_0128_[27]) \g_plain_rf.mem_reg[219]  = _0129_[27];
-  assign \g_plain_rf.mem [219] = \g_plain_rf.mem_reg[219] ;
-  assign _0003_ = we_a_i && _0000_;
-  reg \g_plain_rf.mem_reg[220] ;
-  always @*
-    if (_0128_[28]) \g_plain_rf.mem_reg[220]  = _0129_[28];
-  assign \g_plain_rf.mem [220] = \g_plain_rf.mem_reg[220] ;
-  reg \g_plain_rf.mem_reg[221] ;
-  always @*
-    if (_0128_[29]) \g_plain_rf.mem_reg[221]  = _0129_[29];
-  assign \g_plain_rf.mem [221] = \g_plain_rf.mem_reg[221] ;
-  reg \g_plain_rf.mem_reg[222] ;
-  always @*
-    if (_0128_[30]) \g_plain_rf.mem_reg[222]  = _0129_[30];
-  assign \g_plain_rf.mem [222] = \g_plain_rf.mem_reg[222] ;
-  reg \g_plain_rf.mem_reg[223] ;
-  always @*
-    if (_0128_[31]) \g_plain_rf.mem_reg[223]  = _0129_[31];
-  assign \g_plain_rf.mem [223] = \g_plain_rf.mem_reg[223] ;
-  reg \g_plain_rf.mem_reg[160] ;
-  always @*
-    if (_0001_[0]) \g_plain_rf.mem_reg[160]  = _0002_[0];
-  assign \g_plain_rf.mem [160] = \g_plain_rf.mem_reg[160] ;
-  reg \g_plain_rf.mem_reg[161] ;
-  always @*
-    if (_0001_[1]) \g_plain_rf.mem_reg[161]  = _0002_[1];
-  assign \g_plain_rf.mem [161] = \g_plain_rf.mem_reg[161] ;
-  reg \g_plain_rf.mem_reg[162] ;
-  always @*
-    if (_0001_[2]) \g_plain_rf.mem_reg[162]  = _0002_[2];
-  assign \g_plain_rf.mem [162] = \g_plain_rf.mem_reg[162] ;
-  reg \g_plain_rf.mem_reg[163] ;
-  always @*
-    if (_0001_[3]) \g_plain_rf.mem_reg[163]  = _0002_[3];
-  assign \g_plain_rf.mem [163] = \g_plain_rf.mem_reg[163] ;
-  reg \g_plain_rf.mem_reg[164] ;
-  always @*
-    if (_0001_[4]) \g_plain_rf.mem_reg[164]  = _0002_[4];
-  assign \g_plain_rf.mem [164] = \g_plain_rf.mem_reg[164] ;
-  reg \g_plain_rf.mem_reg[165] ;
-  always @*
-    if (_0001_[5]) \g_plain_rf.mem_reg[165]  = _0002_[5];
-  assign \g_plain_rf.mem [165] = \g_plain_rf.mem_reg[165] ;
-  reg \g_plain_rf.mem_reg[166] ;
-  always @*
-    if (_0001_[6]) \g_plain_rf.mem_reg[166]  = _0002_[6];
-  assign \g_plain_rf.mem [166] = \g_plain_rf.mem_reg[166] ;
-  reg \g_plain_rf.mem_reg[167] ;
-  always @*
-    if (_0001_[7]) \g_plain_rf.mem_reg[167]  = _0002_[7];
-  assign \g_plain_rf.mem [167] = \g_plain_rf.mem_reg[167] ;
-  reg \g_plain_rf.mem_reg[168] ;
-  always @*
-    if (_0001_[8]) \g_plain_rf.mem_reg[168]  = _0002_[8];
-  assign \g_plain_rf.mem [168] = \g_plain_rf.mem_reg[168] ;
-  reg \g_plain_rf.mem_reg[169] ;
-  always @*
-    if (_0001_[9]) \g_plain_rf.mem_reg[169]  = _0002_[9];
-  assign \g_plain_rf.mem [169] = \g_plain_rf.mem_reg[169] ;
-  reg \g_plain_rf.mem_reg[170] ;
-  always @*
-    if (_0001_[10]) \g_plain_rf.mem_reg[170]  = _0002_[10];
-  assign \g_plain_rf.mem [170] = \g_plain_rf.mem_reg[170] ;
-  reg \g_plain_rf.mem_reg[171] ;
-  always @*
-    if (_0001_[11]) \g_plain_rf.mem_reg[171]  = _0002_[11];
-  assign \g_plain_rf.mem [171] = \g_plain_rf.mem_reg[171] ;
-  assign _0004_ = waddr_a_i == 5'h1a;
-  reg \g_plain_rf.mem_reg[172] ;
-  always @*
-    if (_0001_[12]) \g_plain_rf.mem_reg[172]  = _0002_[12];
-  assign \g_plain_rf.mem [172] = \g_plain_rf.mem_reg[172] ;
-  reg \g_plain_rf.mem_reg[173] ;
-  always @*
-    if (_0001_[13]) \g_plain_rf.mem_reg[173]  = _0002_[13];
-  assign \g_plain_rf.mem [173] = \g_plain_rf.mem_reg[173] ;
-  reg \g_plain_rf.mem_reg[174] ;
-  always @*
-    if (_0001_[14]) \g_plain_rf.mem_reg[174]  = _0002_[14];
-  assign \g_plain_rf.mem [174] = \g_plain_rf.mem_reg[174] ;
-  reg \g_plain_rf.mem_reg[175] ;
-  always @*
-    if (_0001_[15]) \g_plain_rf.mem_reg[175]  = _0002_[15];
-  assign \g_plain_rf.mem [175] = \g_plain_rf.mem_reg[175] ;
-  reg \g_plain_rf.mem_reg[176] ;
-  always @*
-    if (_0001_[16]) \g_plain_rf.mem_reg[176]  = _0002_[16];
-  assign \g_plain_rf.mem [176] = \g_plain_rf.mem_reg[176] ;
-  reg \g_plain_rf.mem_reg[177] ;
-  always @*
-    if (_0001_[17]) \g_plain_rf.mem_reg[177]  = _0002_[17];
-  assign \g_plain_rf.mem [177] = \g_plain_rf.mem_reg[177] ;
-  reg \g_plain_rf.mem_reg[178] ;
-  always @*
-    if (_0001_[18]) \g_plain_rf.mem_reg[178]  = _0002_[18];
-  assign \g_plain_rf.mem [178] = \g_plain_rf.mem_reg[178] ;
-  reg \g_plain_rf.mem_reg[179] ;
-  always @*
-    if (_0001_[19]) \g_plain_rf.mem_reg[179]  = _0002_[19];
-  assign \g_plain_rf.mem [179] = \g_plain_rf.mem_reg[179] ;
-  reg \g_plain_rf.mem_reg[180] ;
-  always @*
-    if (_0001_[20]) \g_plain_rf.mem_reg[180]  = _0002_[20];
-  assign \g_plain_rf.mem [180] = \g_plain_rf.mem_reg[180] ;
-  reg \g_plain_rf.mem_reg[181] ;
-  always @*
-    if (_0001_[21]) \g_plain_rf.mem_reg[181]  = _0002_[21];
-  assign \g_plain_rf.mem [181] = \g_plain_rf.mem_reg[181] ;
-  assign _0005_ = we_a_i && _0004_;
-  reg \g_plain_rf.mem_reg[182] ;
-  always @*
-    if (_0001_[22]) \g_plain_rf.mem_reg[182]  = _0002_[22];
-  assign \g_plain_rf.mem [182] = \g_plain_rf.mem_reg[182] ;
-  reg \g_plain_rf.mem_reg[183] ;
-  always @*
-    if (_0001_[23]) \g_plain_rf.mem_reg[183]  = _0002_[23];
-  assign \g_plain_rf.mem [183] = \g_plain_rf.mem_reg[183] ;
-  reg \g_plain_rf.mem_reg[184] ;
-  always @*
-    if (_0001_[24]) \g_plain_rf.mem_reg[184]  = _0002_[24];
-  assign \g_plain_rf.mem [184] = \g_plain_rf.mem_reg[184] ;
-  reg \g_plain_rf.mem_reg[185] ;
-  always @*
-    if (_0001_[25]) \g_plain_rf.mem_reg[185]  = _0002_[25];
-  assign \g_plain_rf.mem [185] = \g_plain_rf.mem_reg[185] ;
-  reg \g_plain_rf.mem_reg[186] ;
-  always @*
-    if (_0001_[26]) \g_plain_rf.mem_reg[186]  = _0002_[26];
-  assign \g_plain_rf.mem [186] = \g_plain_rf.mem_reg[186] ;
-  reg \g_plain_rf.mem_reg[187] ;
-  always @*
-    if (_0001_[27]) \g_plain_rf.mem_reg[187]  = _0002_[27];
-  assign \g_plain_rf.mem [187] = \g_plain_rf.mem_reg[187] ;
-  reg \g_plain_rf.mem_reg[188] ;
-  always @*
-    if (_0001_[28]) \g_plain_rf.mem_reg[188]  = _0002_[28];
-  assign \g_plain_rf.mem [188] = \g_plain_rf.mem_reg[188] ;
-  reg \g_plain_rf.mem_reg[189] ;
-  always @*
-    if (_0001_[29]) \g_plain_rf.mem_reg[189]  = _0002_[29];
-  assign \g_plain_rf.mem [189] = \g_plain_rf.mem_reg[189] ;
-  reg \g_plain_rf.mem_reg[190] ;
-  always @*
-    if (_0001_[30]) \g_plain_rf.mem_reg[190]  = _0002_[30];
-  assign \g_plain_rf.mem [190] = \g_plain_rf.mem_reg[190] ;
-  reg \g_plain_rf.mem_reg[191] ;
-  always @*
-    if (_0001_[31]) \g_plain_rf.mem_reg[191]  = _0002_[31];
-  assign \g_plain_rf.mem [191] = \g_plain_rf.mem_reg[191] ;
-  reg \g_plain_rf.mem_reg[128] ;
-  always @*
-    if (_0006_[0]) \g_plain_rf.mem_reg[128]  = _0007_[0];
-  assign \g_plain_rf.mem [128] = \g_plain_rf.mem_reg[128] ;
-  reg \g_plain_rf.mem_reg[129] ;
-  always @*
-    if (_0006_[1]) \g_plain_rf.mem_reg[129]  = _0007_[1];
-  assign \g_plain_rf.mem [129] = \g_plain_rf.mem_reg[129] ;
-  reg \g_plain_rf.mem_reg[130] ;
-  always @*
-    if (_0006_[2]) \g_plain_rf.mem_reg[130]  = _0007_[2];
-  assign \g_plain_rf.mem [130] = \g_plain_rf.mem_reg[130] ;
-  reg \g_plain_rf.mem_reg[131] ;
-  always @*
-    if (_0006_[3]) \g_plain_rf.mem_reg[131]  = _0007_[3];
-  assign \g_plain_rf.mem [131] = \g_plain_rf.mem_reg[131] ;
-  reg \g_plain_rf.mem_reg[132] ;
-  always @*
-    if (_0006_[4]) \g_plain_rf.mem_reg[132]  = _0007_[4];
-  assign \g_plain_rf.mem [132] = \g_plain_rf.mem_reg[132] ;
-  reg \g_plain_rf.mem_reg[133] ;
-  always @*
-    if (_0006_[5]) \g_plain_rf.mem_reg[133]  = _0007_[5];
-  assign \g_plain_rf.mem [133] = \g_plain_rf.mem_reg[133] ;
-  assign _0008_ = waddr_a_i == 5'h1b;
-  reg \g_plain_rf.mem_reg[134] ;
-  always @*
-    if (_0006_[6]) \g_plain_rf.mem_reg[134]  = _0007_[6];
-  assign \g_plain_rf.mem [134] = \g_plain_rf.mem_reg[134] ;
-  reg \g_plain_rf.mem_reg[135] ;
-  always @*
-    if (_0006_[7]) \g_plain_rf.mem_reg[135]  = _0007_[7];
-  assign \g_plain_rf.mem [135] = \g_plain_rf.mem_reg[135] ;
-  reg \g_plain_rf.mem_reg[136] ;
-  always @*
-    if (_0006_[8]) \g_plain_rf.mem_reg[136]  = _0007_[8];
-  assign \g_plain_rf.mem [136] = \g_plain_rf.mem_reg[136] ;
-  reg \g_plain_rf.mem_reg[137] ;
-  always @*
-    if (_0006_[9]) \g_plain_rf.mem_reg[137]  = _0007_[9];
-  assign \g_plain_rf.mem [137] = \g_plain_rf.mem_reg[137] ;
-  reg \g_plain_rf.mem_reg[138] ;
-  always @*
-    if (_0006_[10]) \g_plain_rf.mem_reg[138]  = _0007_[10];
-  assign \g_plain_rf.mem [138] = \g_plain_rf.mem_reg[138] ;
-  reg \g_plain_rf.mem_reg[139] ;
-  always @*
-    if (_0006_[11]) \g_plain_rf.mem_reg[139]  = _0007_[11];
-  assign \g_plain_rf.mem [139] = \g_plain_rf.mem_reg[139] ;
-  reg \g_plain_rf.mem_reg[140] ;
-  always @*
-    if (_0006_[12]) \g_plain_rf.mem_reg[140]  = _0007_[12];
-  assign \g_plain_rf.mem [140] = \g_plain_rf.mem_reg[140] ;
-  reg \g_plain_rf.mem_reg[141] ;
-  always @*
-    if (_0006_[13]) \g_plain_rf.mem_reg[141]  = _0007_[13];
-  assign \g_plain_rf.mem [141] = \g_plain_rf.mem_reg[141] ;
-  reg \g_plain_rf.mem_reg[142] ;
-  always @*
-    if (_0006_[14]) \g_plain_rf.mem_reg[142]  = _0007_[14];
-  assign \g_plain_rf.mem [142] = \g_plain_rf.mem_reg[142] ;
-  reg \g_plain_rf.mem_reg[143] ;
-  always @*
-    if (_0006_[15]) \g_plain_rf.mem_reg[143]  = _0007_[15];
-  assign \g_plain_rf.mem [143] = \g_plain_rf.mem_reg[143] ;
-  assign _0009_ = we_a_i && _0008_;
-  reg \g_plain_rf.mem_reg[144] ;
-  always @*
-    if (_0006_[16]) \g_plain_rf.mem_reg[144]  = _0007_[16];
-  assign \g_plain_rf.mem [144] = \g_plain_rf.mem_reg[144] ;
-  reg \g_plain_rf.mem_reg[145] ;
-  always @*
-    if (_0006_[17]) \g_plain_rf.mem_reg[145]  = _0007_[17];
-  assign \g_plain_rf.mem [145] = \g_plain_rf.mem_reg[145] ;
-  reg \g_plain_rf.mem_reg[146] ;
-  always @*
-    if (_0006_[18]) \g_plain_rf.mem_reg[146]  = _0007_[18];
-  assign \g_plain_rf.mem [146] = \g_plain_rf.mem_reg[146] ;
-  reg \g_plain_rf.mem_reg[147] ;
-  always @*
-    if (_0006_[19]) \g_plain_rf.mem_reg[147]  = _0007_[19];
-  assign \g_plain_rf.mem [147] = \g_plain_rf.mem_reg[147] ;
-  reg \g_plain_rf.mem_reg[148] ;
-  always @*
-    if (_0006_[20]) \g_plain_rf.mem_reg[148]  = _0007_[20];
-  assign \g_plain_rf.mem [148] = \g_plain_rf.mem_reg[148] ;
-  reg \g_plain_rf.mem_reg[149] ;
-  always @*
-    if (_0006_[21]) \g_plain_rf.mem_reg[149]  = _0007_[21];
-  assign \g_plain_rf.mem [149] = \g_plain_rf.mem_reg[149] ;
-  reg \g_plain_rf.mem_reg[150] ;
-  always @*
-    if (_0006_[22]) \g_plain_rf.mem_reg[150]  = _0007_[22];
-  assign \g_plain_rf.mem [150] = \g_plain_rf.mem_reg[150] ;
-  reg \g_plain_rf.mem_reg[151] ;
-  always @*
-    if (_0006_[23]) \g_plain_rf.mem_reg[151]  = _0007_[23];
-  assign \g_plain_rf.mem [151] = \g_plain_rf.mem_reg[151] ;
-  reg \g_plain_rf.mem_reg[152] ;
-  always @*
-    if (_0006_[24]) \g_plain_rf.mem_reg[152]  = _0007_[24];
-  assign \g_plain_rf.mem [152] = \g_plain_rf.mem_reg[152] ;
-  reg \g_plain_rf.mem_reg[153] ;
-  always @*
-    if (_0006_[25]) \g_plain_rf.mem_reg[153]  = _0007_[25];
-  assign \g_plain_rf.mem [153] = \g_plain_rf.mem_reg[153] ;
-  reg \g_plain_rf.mem_reg[154] ;
-  always @*
-    if (_0006_[26]) \g_plain_rf.mem_reg[154]  = _0007_[26];
-  assign \g_plain_rf.mem [154] = \g_plain_rf.mem_reg[154] ;
-  reg \g_plain_rf.mem_reg[155] ;
-  always @*
-    if (_0006_[27]) \g_plain_rf.mem_reg[155]  = _0007_[27];
-  assign \g_plain_rf.mem [155] = \g_plain_rf.mem_reg[155] ;
-  reg \g_plain_rf.mem_reg[156] ;
-  always @*
-    if (_0006_[28]) \g_plain_rf.mem_reg[156]  = _0007_[28];
-  assign \g_plain_rf.mem [156] = \g_plain_rf.mem_reg[156] ;
-  reg \g_plain_rf.mem_reg[157] ;
-  always @*
-    if (_0006_[29]) \g_plain_rf.mem_reg[157]  = _0007_[29];
-  assign \g_plain_rf.mem [157] = \g_plain_rf.mem_reg[157] ;
-  reg \g_plain_rf.mem_reg[158] ;
-  always @*
-    if (_0006_[30]) \g_plain_rf.mem_reg[158]  = _0007_[30];
-  assign \g_plain_rf.mem [158] = \g_plain_rf.mem_reg[158] ;
-  reg \g_plain_rf.mem_reg[159] ;
-  always @*
-    if (_0006_[31]) \g_plain_rf.mem_reg[159]  = _0007_[31];
-  assign \g_plain_rf.mem [159] = \g_plain_rf.mem_reg[159] ;
-  assign _0013_ = waddr_a_i == 5'h1c;
-  reg \g_plain_rf.mem_reg[96] ;
-  always @*
-    if (_0010_[0]) \g_plain_rf.mem_reg[96]  = _0011_[0];
-  assign \g_plain_rf.mem [96] = \g_plain_rf.mem_reg[96] ;
-  reg \g_plain_rf.mem_reg[97] ;
-  always @*
-    if (_0010_[1]) \g_plain_rf.mem_reg[97]  = _0011_[1];
-  assign \g_plain_rf.mem [97] = \g_plain_rf.mem_reg[97] ;
-  reg \g_plain_rf.mem_reg[98] ;
-  always @*
-    if (_0010_[2]) \g_plain_rf.mem_reg[98]  = _0011_[2];
-  assign \g_plain_rf.mem [98] = \g_plain_rf.mem_reg[98] ;
-  reg \g_plain_rf.mem_reg[99] ;
-  always @*
-    if (_0010_[3]) \g_plain_rf.mem_reg[99]  = _0011_[3];
-  assign \g_plain_rf.mem [99] = \g_plain_rf.mem_reg[99] ;
-  reg \g_plain_rf.mem_reg[100] ;
-  always @*
-    if (_0010_[4]) \g_plain_rf.mem_reg[100]  = _0011_[4];
-  assign \g_plain_rf.mem [100] = \g_plain_rf.mem_reg[100] ;
-  reg \g_plain_rf.mem_reg[101] ;
-  always @*
-    if (_0010_[5]) \g_plain_rf.mem_reg[101]  = _0011_[5];
-  assign \g_plain_rf.mem [101] = \g_plain_rf.mem_reg[101] ;
-  reg \g_plain_rf.mem_reg[102] ;
-  always @*
-    if (_0010_[6]) \g_plain_rf.mem_reg[102]  = _0011_[6];
-  assign \g_plain_rf.mem [102] = \g_plain_rf.mem_reg[102] ;
-  reg \g_plain_rf.mem_reg[103] ;
-  always @*
-    if (_0010_[7]) \g_plain_rf.mem_reg[103]  = _0011_[7];
-  assign \g_plain_rf.mem [103] = \g_plain_rf.mem_reg[103] ;
-  reg \g_plain_rf.mem_reg[104] ;
-  always @*
-    if (_0010_[8]) \g_plain_rf.mem_reg[104]  = _0011_[8];
-  assign \g_plain_rf.mem [104] = \g_plain_rf.mem_reg[104] ;
-  reg \g_plain_rf.mem_reg[105] ;
-  always @*
-    if (_0010_[9]) \g_plain_rf.mem_reg[105]  = _0011_[9];
-  assign \g_plain_rf.mem [105] = \g_plain_rf.mem_reg[105] ;
-  assign _0014_ = we_a_i && _0013_;
-  reg \g_plain_rf.mem_reg[106] ;
-  always @*
-    if (_0010_[10]) \g_plain_rf.mem_reg[106]  = _0011_[10];
-  assign \g_plain_rf.mem [106] = \g_plain_rf.mem_reg[106] ;
-  reg \g_plain_rf.mem_reg[107] ;
-  always @*
-    if (_0010_[11]) \g_plain_rf.mem_reg[107]  = _0011_[11];
-  assign \g_plain_rf.mem [107] = \g_plain_rf.mem_reg[107] ;
-  reg \g_plain_rf.mem_reg[108] ;
-  always @*
-    if (_0010_[12]) \g_plain_rf.mem_reg[108]  = _0011_[12];
-  assign \g_plain_rf.mem [108] = \g_plain_rf.mem_reg[108] ;
-  reg \g_plain_rf.mem_reg[109] ;
-  always @*
-    if (_0010_[13]) \g_plain_rf.mem_reg[109]  = _0011_[13];
-  assign \g_plain_rf.mem [109] = \g_plain_rf.mem_reg[109] ;
-  reg \g_plain_rf.mem_reg[110] ;
-  always @*
-    if (_0010_[14]) \g_plain_rf.mem_reg[110]  = _0011_[14];
-  assign \g_plain_rf.mem [110] = \g_plain_rf.mem_reg[110] ;
-  reg \g_plain_rf.mem_reg[111] ;
-  always @*
-    if (_0010_[15]) \g_plain_rf.mem_reg[111]  = _0011_[15];
-  assign \g_plain_rf.mem [111] = \g_plain_rf.mem_reg[111] ;
-  reg \g_plain_rf.mem_reg[112] ;
-  always @*
-    if (_0010_[16]) \g_plain_rf.mem_reg[112]  = _0011_[16];
-  assign \g_plain_rf.mem [112] = \g_plain_rf.mem_reg[112] ;
-  reg \g_plain_rf.mem_reg[113] ;
-  always @*
-    if (_0010_[17]) \g_plain_rf.mem_reg[113]  = _0011_[17];
-  assign \g_plain_rf.mem [113] = \g_plain_rf.mem_reg[113] ;
-  reg \g_plain_rf.mem_reg[114] ;
-  always @*
-    if (_0010_[18]) \g_plain_rf.mem_reg[114]  = _0011_[18];
-  assign \g_plain_rf.mem [114] = \g_plain_rf.mem_reg[114] ;
-  reg \g_plain_rf.mem_reg[115] ;
-  always @*
-    if (_0010_[19]) \g_plain_rf.mem_reg[115]  = _0011_[19];
-  assign \g_plain_rf.mem [115] = \g_plain_rf.mem_reg[115] ;
-  reg \g_plain_rf.mem_reg[116] ;
-  always @*
-    if (_0010_[20]) \g_plain_rf.mem_reg[116]  = _0011_[20];
-  assign \g_plain_rf.mem [116] = \g_plain_rf.mem_reg[116] ;
-  reg \g_plain_rf.mem_reg[117] ;
-  always @*
-    if (_0010_[21]) \g_plain_rf.mem_reg[117]  = _0011_[21];
-  assign \g_plain_rf.mem [117] = \g_plain_rf.mem_reg[117] ;
-  reg \g_plain_rf.mem_reg[118] ;
-  always @*
-    if (_0010_[22]) \g_plain_rf.mem_reg[118]  = _0011_[22];
-  assign \g_plain_rf.mem [118] = \g_plain_rf.mem_reg[118] ;
-  reg \g_plain_rf.mem_reg[119] ;
-  always @*
-    if (_0010_[23]) \g_plain_rf.mem_reg[119]  = _0011_[23];
-  assign \g_plain_rf.mem [119] = \g_plain_rf.mem_reg[119] ;
-  reg \g_plain_rf.mem_reg[120] ;
-  always @*
-    if (_0010_[24]) \g_plain_rf.mem_reg[120]  = _0011_[24];
-  assign \g_plain_rf.mem [120] = \g_plain_rf.mem_reg[120] ;
-  reg \g_plain_rf.mem_reg[121] ;
-  always @*
-    if (_0010_[25]) \g_plain_rf.mem_reg[121]  = _0011_[25];
-  assign \g_plain_rf.mem [121] = \g_plain_rf.mem_reg[121] ;
-  reg \g_plain_rf.mem_reg[122] ;
-  always @*
-    if (_0010_[26]) \g_plain_rf.mem_reg[122]  = _0011_[26];
-  assign \g_plain_rf.mem [122] = \g_plain_rf.mem_reg[122] ;
-  reg \g_plain_rf.mem_reg[123] ;
-  always @*
-    if (_0010_[27]) \g_plain_rf.mem_reg[123]  = _0011_[27];
-  assign \g_plain_rf.mem [123] = \g_plain_rf.mem_reg[123] ;
-  reg \g_plain_rf.mem_reg[124] ;
-  always @*
-    if (_0010_[28]) \g_plain_rf.mem_reg[124]  = _0011_[28];
-  assign \g_plain_rf.mem [124] = \g_plain_rf.mem_reg[124] ;
-  reg \g_plain_rf.mem_reg[125] ;
-  always @*
-    if (_0010_[29]) \g_plain_rf.mem_reg[125]  = _0011_[29];
-  assign \g_plain_rf.mem [125] = \g_plain_rf.mem_reg[125] ;
-  assign _0017_ = waddr_a_i == 5'h1d;
-  reg \g_plain_rf.mem_reg[126] ;
-  always @*
-    if (_0010_[30]) \g_plain_rf.mem_reg[126]  = _0011_[30];
-  assign \g_plain_rf.mem [126] = \g_plain_rf.mem_reg[126] ;
-  reg \g_plain_rf.mem_reg[127] ;
-  always @*
-    if (_0010_[31]) \g_plain_rf.mem_reg[127]  = _0011_[31];
-  assign \g_plain_rf.mem [127] = \g_plain_rf.mem_reg[127] ;
-  reg \g_plain_rf.mem_reg[64] ;
-  always @*
-    if (_0015_[0]) \g_plain_rf.mem_reg[64]  = _0016_[0];
-  assign \g_plain_rf.mem [64] = \g_plain_rf.mem_reg[64] ;
-  reg \g_plain_rf.mem_reg[65] ;
-  always @*
-    if (_0015_[1]) \g_plain_rf.mem_reg[65]  = _0016_[1];
-  assign \g_plain_rf.mem [65] = \g_plain_rf.mem_reg[65] ;
-  reg \g_plain_rf.mem_reg[66] ;
-  always @*
-    if (_0015_[2]) \g_plain_rf.mem_reg[66]  = _0016_[2];
-  assign \g_plain_rf.mem [66] = \g_plain_rf.mem_reg[66] ;
-  reg \g_plain_rf.mem_reg[67] ;
-  always @*
-    if (_0015_[3]) \g_plain_rf.mem_reg[67]  = _0016_[3];
-  assign \g_plain_rf.mem [67] = \g_plain_rf.mem_reg[67] ;
-  assign _0018_ = we_a_i && _0017_;
-  reg \g_plain_rf.mem_reg[68] ;
-  always @*
-    if (_0015_[4]) \g_plain_rf.mem_reg[68]  = _0016_[4];
-  assign \g_plain_rf.mem [68] = \g_plain_rf.mem_reg[68] ;
-  reg \g_plain_rf.mem_reg[69] ;
-  always @*
-    if (_0015_[5]) \g_plain_rf.mem_reg[69]  = _0016_[5];
-  assign \g_plain_rf.mem [69] = \g_plain_rf.mem_reg[69] ;
-  reg \g_plain_rf.mem_reg[70] ;
-  always @*
-    if (_0015_[6]) \g_plain_rf.mem_reg[70]  = _0016_[6];
-  assign \g_plain_rf.mem [70] = \g_plain_rf.mem_reg[70] ;
-  reg \g_plain_rf.mem_reg[71] ;
-  always @*
-    if (_0015_[7]) \g_plain_rf.mem_reg[71]  = _0016_[7];
-  assign \g_plain_rf.mem [71] = \g_plain_rf.mem_reg[71] ;
-  reg \g_plain_rf.mem_reg[72] ;
-  always @*
-    if (_0015_[8]) \g_plain_rf.mem_reg[72]  = _0016_[8];
-  assign \g_plain_rf.mem [72] = \g_plain_rf.mem_reg[72] ;
-  reg \g_plain_rf.mem_reg[73] ;
-  always @*
-    if (_0015_[9]) \g_plain_rf.mem_reg[73]  = _0016_[9];
-  assign \g_plain_rf.mem [73] = \g_plain_rf.mem_reg[73] ;
-  reg \g_plain_rf.mem_reg[74] ;
-  always @*
-    if (_0015_[10]) \g_plain_rf.mem_reg[74]  = _0016_[10];
-  assign \g_plain_rf.mem [74] = \g_plain_rf.mem_reg[74] ;
-  reg \g_plain_rf.mem_reg[75] ;
-  always @*
-    if (_0015_[11]) \g_plain_rf.mem_reg[75]  = _0016_[11];
-  assign \g_plain_rf.mem [75] = \g_plain_rf.mem_reg[75] ;
-  reg \g_plain_rf.mem_reg[76] ;
-  always @*
-    if (_0015_[12]) \g_plain_rf.mem_reg[76]  = _0016_[12];
-  assign \g_plain_rf.mem [76] = \g_plain_rf.mem_reg[76] ;
-  reg \g_plain_rf.mem_reg[77] ;
-  always @*
-    if (_0015_[13]) \g_plain_rf.mem_reg[77]  = _0016_[13];
-  assign \g_plain_rf.mem [77] = \g_plain_rf.mem_reg[77] ;
-  reg \g_plain_rf.mem_reg[78] ;
-  always @*
-    if (_0015_[14]) \g_plain_rf.mem_reg[78]  = _0016_[14];
-  assign \g_plain_rf.mem [78] = \g_plain_rf.mem_reg[78] ;
-  reg \g_plain_rf.mem_reg[79] ;
-  always @*
-    if (_0015_[15]) \g_plain_rf.mem_reg[79]  = _0016_[15];
-  assign \g_plain_rf.mem [79] = \g_plain_rf.mem_reg[79] ;
-  reg \g_plain_rf.mem_reg[80] ;
-  always @*
-    if (_0015_[16]) \g_plain_rf.mem_reg[80]  = _0016_[16];
-  assign \g_plain_rf.mem [80] = \g_plain_rf.mem_reg[80] ;
-  reg \g_plain_rf.mem_reg[81] ;
-  always @*
-    if (_0015_[17]) \g_plain_rf.mem_reg[81]  = _0016_[17];
-  assign \g_plain_rf.mem [81] = \g_plain_rf.mem_reg[81] ;
-  reg \g_plain_rf.mem_reg[82] ;
-  always @*
-    if (_0015_[18]) \g_plain_rf.mem_reg[82]  = _0016_[18];
-  assign \g_plain_rf.mem [82] = \g_plain_rf.mem_reg[82] ;
-  reg \g_plain_rf.mem_reg[83] ;
-  always @*
-    if (_0015_[19]) \g_plain_rf.mem_reg[83]  = _0016_[19];
-  assign \g_plain_rf.mem [83] = \g_plain_rf.mem_reg[83] ;
-  reg \g_plain_rf.mem_reg[84] ;
-  always @*
-    if (_0015_[20]) \g_plain_rf.mem_reg[84]  = _0016_[20];
-  assign \g_plain_rf.mem [84] = \g_plain_rf.mem_reg[84] ;
-  reg \g_plain_rf.mem_reg[85] ;
-  always @*
-    if (_0015_[21]) \g_plain_rf.mem_reg[85]  = _0016_[21];
-  assign \g_plain_rf.mem [85] = \g_plain_rf.mem_reg[85] ;
-  reg \g_plain_rf.mem_reg[86] ;
-  always @*
-    if (_0015_[22]) \g_plain_rf.mem_reg[86]  = _0016_[22];
-  assign \g_plain_rf.mem [86] = \g_plain_rf.mem_reg[86] ;
-  reg \g_plain_rf.mem_reg[87] ;
-  always @*
-    if (_0015_[23]) \g_plain_rf.mem_reg[87]  = _0016_[23];
-  assign \g_plain_rf.mem [87] = \g_plain_rf.mem_reg[87] ;
-  assign _0019_ = waddr_a_i == 5'h1e;
-  reg \g_plain_rf.mem_reg[88] ;
-  always @*
-    if (_0015_[24]) \g_plain_rf.mem_reg[88]  = _0016_[24];
-  assign \g_plain_rf.mem [88] = \g_plain_rf.mem_reg[88] ;
-  reg \g_plain_rf.mem_reg[89] ;
-  always @*
-    if (_0015_[25]) \g_plain_rf.mem_reg[89]  = _0016_[25];
-  assign \g_plain_rf.mem [89] = \g_plain_rf.mem_reg[89] ;
-  reg \g_plain_rf.mem_reg[90] ;
-  always @*
-    if (_0015_[26]) \g_plain_rf.mem_reg[90]  = _0016_[26];
-  assign \g_plain_rf.mem [90] = \g_plain_rf.mem_reg[90] ;
-  reg \g_plain_rf.mem_reg[91] ;
-  always @*
-    if (_0015_[27]) \g_plain_rf.mem_reg[91]  = _0016_[27];
-  assign \g_plain_rf.mem [91] = \g_plain_rf.mem_reg[91] ;
-  reg \g_plain_rf.mem_reg[92] ;
-  always @*
-    if (_0015_[28]) \g_plain_rf.mem_reg[92]  = _0016_[28];
-  assign \g_plain_rf.mem [92] = \g_plain_rf.mem_reg[92] ;
-  reg \g_plain_rf.mem_reg[93] ;
-  always @*
-    if (_0015_[29]) \g_plain_rf.mem_reg[93]  = _0016_[29];
-  assign \g_plain_rf.mem [93] = \g_plain_rf.mem_reg[93] ;
-  reg \g_plain_rf.mem_reg[94] ;
-  always @*
-    if (_0015_[30]) \g_plain_rf.mem_reg[94]  = _0016_[30];
-  assign \g_plain_rf.mem [94] = \g_plain_rf.mem_reg[94] ;
-  reg \g_plain_rf.mem_reg[95] ;
-  always @*
-    if (_0015_[31]) \g_plain_rf.mem_reg[95]  = _0016_[31];
-  assign \g_plain_rf.mem [95] = \g_plain_rf.mem_reg[95] ;
-  assign _0022_ = we_a_i && _0019_;
-  reg \g_plain_rf.mem_reg[32] ;
-  always @*
-    if (_0020_[0]) \g_plain_rf.mem_reg[32]  = _0021_[0];
-  assign \g_plain_rf.mem [32] = \g_plain_rf.mem_reg[32] ;
-  reg \g_plain_rf.mem_reg[33] ;
-  always @*
-    if (_0020_[1]) \g_plain_rf.mem_reg[33]  = _0021_[1];
-  assign \g_plain_rf.mem [33] = \g_plain_rf.mem_reg[33] ;
-  reg \g_plain_rf.mem_reg[34] ;
-  always @*
-    if (_0020_[2]) \g_plain_rf.mem_reg[34]  = _0021_[2];
-  assign \g_plain_rf.mem [34] = \g_plain_rf.mem_reg[34] ;
-  reg \g_plain_rf.mem_reg[35] ;
-  always @*
-    if (_0020_[3]) \g_plain_rf.mem_reg[35]  = _0021_[3];
-  assign \g_plain_rf.mem [35] = \g_plain_rf.mem_reg[35] ;
-  reg \g_plain_rf.mem_reg[36] ;
-  always @*
-    if (_0020_[4]) \g_plain_rf.mem_reg[36]  = _0021_[4];
-  assign \g_plain_rf.mem [36] = \g_plain_rf.mem_reg[36] ;
-  reg \g_plain_rf.mem_reg[37] ;
-  always @*
-    if (_0020_[5]) \g_plain_rf.mem_reg[37]  = _0021_[5];
-  assign \g_plain_rf.mem [37] = \g_plain_rf.mem_reg[37] ;
-  reg \g_plain_rf.mem_reg[38] ;
-  always @*
-    if (_0020_[6]) \g_plain_rf.mem_reg[38]  = _0021_[6];
-  assign \g_plain_rf.mem [38] = \g_plain_rf.mem_reg[38] ;
-  reg \g_plain_rf.mem_reg[39] ;
-  always @*
-    if (_0020_[7]) \g_plain_rf.mem_reg[39]  = _0021_[7];
-  assign \g_plain_rf.mem [39] = \g_plain_rf.mem_reg[39] ;
-  reg \g_plain_rf.mem_reg[40] ;
-  always @*
-    if (_0020_[8]) \g_plain_rf.mem_reg[40]  = _0021_[8];
-  assign \g_plain_rf.mem [40] = \g_plain_rf.mem_reg[40] ;
-  reg \g_plain_rf.mem_reg[41] ;
-  always @*
-    if (_0020_[9]) \g_plain_rf.mem_reg[41]  = _0021_[9];
-  assign \g_plain_rf.mem [41] = \g_plain_rf.mem_reg[41] ;
-  reg \g_plain_rf.mem_reg[42] ;
-  always @*
-    if (_0020_[10]) \g_plain_rf.mem_reg[42]  = _0021_[10];
-  assign \g_plain_rf.mem [42] = \g_plain_rf.mem_reg[42] ;
-  reg \g_plain_rf.mem_reg[43] ;
-  always @*
-    if (_0020_[11]) \g_plain_rf.mem_reg[43]  = _0021_[11];
-  assign \g_plain_rf.mem [43] = \g_plain_rf.mem_reg[43] ;
-  reg \g_plain_rf.mem_reg[44] ;
-  always @*
-    if (_0020_[12]) \g_plain_rf.mem_reg[44]  = _0021_[12];
-  assign \g_plain_rf.mem [44] = \g_plain_rf.mem_reg[44] ;
-  reg \g_plain_rf.mem_reg[45] ;
-  always @*
-    if (_0020_[13]) \g_plain_rf.mem_reg[45]  = _0021_[13];
-  assign \g_plain_rf.mem [45] = \g_plain_rf.mem_reg[45] ;
-  reg \g_plain_rf.mem_reg[46] ;
-  always @*
-    if (_0020_[14]) \g_plain_rf.mem_reg[46]  = _0021_[14];
-  assign \g_plain_rf.mem [46] = \g_plain_rf.mem_reg[46] ;
-  reg \g_plain_rf.mem_reg[47] ;
-  always @*
-    if (_0020_[15]) \g_plain_rf.mem_reg[47]  = _0021_[15];
-  assign \g_plain_rf.mem [47] = \g_plain_rf.mem_reg[47] ;
-  reg \g_plain_rf.mem_reg[48] ;
-  always @*
-    if (_0020_[16]) \g_plain_rf.mem_reg[48]  = _0021_[16];
-  assign \g_plain_rf.mem [48] = \g_plain_rf.mem_reg[48] ;
-  reg \g_plain_rf.mem_reg[49] ;
-  always @*
-    if (_0020_[17]) \g_plain_rf.mem_reg[49]  = _0021_[17];
-  assign \g_plain_rf.mem [49] = \g_plain_rf.mem_reg[49] ;
-  assign _0023_ = waddr_a_i == 5'h1f;
-  reg \g_plain_rf.mem_reg[50] ;
-  always @*
-    if (_0020_[18]) \g_plain_rf.mem_reg[50]  = _0021_[18];
-  assign \g_plain_rf.mem [50] = \g_plain_rf.mem_reg[50] ;
-  reg \g_plain_rf.mem_reg[51] ;
-  always @*
-    if (_0020_[19]) \g_plain_rf.mem_reg[51]  = _0021_[19];
-  assign \g_plain_rf.mem [51] = \g_plain_rf.mem_reg[51] ;
-  reg \g_plain_rf.mem_reg[52] ;
-  always @*
-    if (_0020_[20]) \g_plain_rf.mem_reg[52]  = _0021_[20];
-  assign \g_plain_rf.mem [52] = \g_plain_rf.mem_reg[52] ;
-  reg \g_plain_rf.mem_reg[53] ;
-  always @*
-    if (_0020_[21]) \g_plain_rf.mem_reg[53]  = _0021_[21];
-  assign \g_plain_rf.mem [53] = \g_plain_rf.mem_reg[53] ;
-  reg \g_plain_rf.mem_reg[54] ;
-  always @*
-    if (_0020_[22]) \g_plain_rf.mem_reg[54]  = _0021_[22];
-  assign \g_plain_rf.mem [54] = \g_plain_rf.mem_reg[54] ;
-  reg \g_plain_rf.mem_reg[55] ;
-  always @*
-    if (_0020_[23]) \g_plain_rf.mem_reg[55]  = _0021_[23];
-  assign \g_plain_rf.mem [55] = \g_plain_rf.mem_reg[55] ;
-  reg \g_plain_rf.mem_reg[56] ;
-  always @*
-    if (_0020_[24]) \g_plain_rf.mem_reg[56]  = _0021_[24];
-  assign \g_plain_rf.mem [56] = \g_plain_rf.mem_reg[56] ;
-  reg \g_plain_rf.mem_reg[57] ;
-  always @*
-    if (_0020_[25]) \g_plain_rf.mem_reg[57]  = _0021_[25];
-  assign \g_plain_rf.mem [57] = \g_plain_rf.mem_reg[57] ;
-  reg \g_plain_rf.mem_reg[58] ;
-  always @*
-    if (_0020_[26]) \g_plain_rf.mem_reg[58]  = _0021_[26];
-  assign \g_plain_rf.mem [58] = \g_plain_rf.mem_reg[58] ;
-  reg \g_plain_rf.mem_reg[59] ;
-  always @*
-    if (_0020_[27]) \g_plain_rf.mem_reg[59]  = _0021_[27];
-  assign \g_plain_rf.mem [59] = \g_plain_rf.mem_reg[59] ;
-  assign _0030_ = _0012_ ? _0024_ : 32'hxxxxxxxx;
-  assign _0027_ = we_a_i && _0023_;
-  reg \g_plain_rf.mem_reg[60] ;
-  always @*
-    if (_0020_[28]) \g_plain_rf.mem_reg[60]  = _0021_[28];
-  assign \g_plain_rf.mem [60] = \g_plain_rf.mem_reg[60] ;
-  reg \g_plain_rf.mem_reg[61] ;
-  always @*
-    if (_0020_[29]) \g_plain_rf.mem_reg[61]  = _0021_[29];
-  assign \g_plain_rf.mem [61] = \g_plain_rf.mem_reg[61] ;
-  reg \g_plain_rf.mem_reg[62] ;
-  always @*
-    if (_0020_[30]) \g_plain_rf.mem_reg[62]  = _0021_[30];
-  assign \g_plain_rf.mem [62] = \g_plain_rf.mem_reg[62] ;
-  reg \g_plain_rf.mem_reg[63] ;
-  always @*
-    if (_0020_[31]) \g_plain_rf.mem_reg[63]  = _0021_[31];
-  assign \g_plain_rf.mem [63] = \g_plain_rf.mem_reg[63] ;
-  reg \g_plain_rf.mem_reg[0] ;
-  always @*
-    if (_0025_[0]) \g_plain_rf.mem_reg[0]  = _0026_[0];
-  assign \g_plain_rf.mem [0] = \g_plain_rf.mem_reg[0] ;
-  reg \g_plain_rf.mem_reg[1] ;
-  always @*
-    if (_0025_[1]) \g_plain_rf.mem_reg[1]  = _0026_[1];
-  assign \g_plain_rf.mem [1] = \g_plain_rf.mem_reg[1] ;
-  reg \g_plain_rf.mem_reg[2] ;
-  always @*
-    if (_0025_[2]) \g_plain_rf.mem_reg[2]  = _0026_[2];
-  assign \g_plain_rf.mem [2] = \g_plain_rf.mem_reg[2] ;
-  reg \g_plain_rf.mem_reg[3] ;
-  always @*
-    if (_0025_[3]) \g_plain_rf.mem_reg[3]  = _0026_[3];
-  assign \g_plain_rf.mem [3] = \g_plain_rf.mem_reg[3] ;
-  reg \g_plain_rf.mem_reg[4] ;
-  always @*
-    if (_0025_[4]) \g_plain_rf.mem_reg[4]  = _0026_[4];
-  assign \g_plain_rf.mem [4] = \g_plain_rf.mem_reg[4] ;
-  reg \g_plain_rf.mem_reg[5] ;
-  always @*
-    if (_0025_[5]) \g_plain_rf.mem_reg[5]  = _0026_[5];
-  assign \g_plain_rf.mem [5] = \g_plain_rf.mem_reg[5] ;
-  reg \g_plain_rf.mem_reg[6] ;
-  always @*
-    if (_0025_[6]) \g_plain_rf.mem_reg[6]  = _0026_[6];
-  assign \g_plain_rf.mem [6] = \g_plain_rf.mem_reg[6] ;
-  reg \g_plain_rf.mem_reg[7] ;
-  always @*
-    if (_0025_[7]) \g_plain_rf.mem_reg[7]  = _0026_[7];
-  assign \g_plain_rf.mem [7] = \g_plain_rf.mem_reg[7] ;
-  reg \g_plain_rf.mem_reg[8] ;
-  always @*
-    if (_0025_[8]) \g_plain_rf.mem_reg[8]  = _0026_[8];
-  assign \g_plain_rf.mem [8] = \g_plain_rf.mem_reg[8] ;
-  reg \g_plain_rf.mem_reg[9] ;
-  always @*
-    if (_0025_[9]) \g_plain_rf.mem_reg[9]  = _0026_[9];
-  assign \g_plain_rf.mem [9] = \g_plain_rf.mem_reg[9] ;
-  reg \g_plain_rf.mem_reg[10] ;
-  always @*
-    if (_0025_[10]) \g_plain_rf.mem_reg[10]  = _0026_[10];
-  assign \g_plain_rf.mem [10] = \g_plain_rf.mem_reg[10] ;
-  reg \g_plain_rf.mem_reg[11] ;
-  always @*
-    if (_0025_[11]) \g_plain_rf.mem_reg[11]  = _0026_[11];
-  assign \g_plain_rf.mem [11] = \g_plain_rf.mem_reg[11] ;
-  reg \g_plain_rf.mem_reg[12] ;
-  always @*
-    if (_0025_[12]) \g_plain_rf.mem_reg[12]  = _0026_[12];
-  assign \g_plain_rf.mem [12] = \g_plain_rf.mem_reg[12] ;
-  reg \g_plain_rf.mem_reg[13] ;
-  always @*
-    if (_0025_[13]) \g_plain_rf.mem_reg[13]  = _0026_[13];
-  assign \g_plain_rf.mem [13] = \g_plain_rf.mem_reg[13] ;
-  reg \g_plain_rf.mem_reg[14] ;
-  always @*
-    if (_0025_[14]) \g_plain_rf.mem_reg[14]  = _0026_[14];
-  assign \g_plain_rf.mem [14] = \g_plain_rf.mem_reg[14] ;
-  reg \g_plain_rf.mem_reg[15] ;
-  always @*
-    if (_0025_[15]) \g_plain_rf.mem_reg[15]  = _0026_[15];
-  assign \g_plain_rf.mem [15] = \g_plain_rf.mem_reg[15] ;
-  reg \g_plain_rf.mem_reg[16] ;
-  always @*
-    if (_0025_[16]) \g_plain_rf.mem_reg[16]  = _0026_[16];
-  assign \g_plain_rf.mem [16] = \g_plain_rf.mem_reg[16] ;
-  reg \g_plain_rf.mem_reg[17] ;
-  always @*
-    if (_0025_[17]) \g_plain_rf.mem_reg[17]  = _0026_[17];
-  assign \g_plain_rf.mem [17] = \g_plain_rf.mem_reg[17] ;
-  reg \g_plain_rf.mem_reg[18] ;
-  always @*
-    if (_0025_[18]) \g_plain_rf.mem_reg[18]  = _0026_[18];
-  assign \g_plain_rf.mem [18] = \g_plain_rf.mem_reg[18] ;
-  reg \g_plain_rf.mem_reg[19] ;
-  always @*
-    if (_0025_[19]) \g_plain_rf.mem_reg[19]  = _0026_[19];
-  assign \g_plain_rf.mem [19] = \g_plain_rf.mem_reg[19] ;
-  reg \g_plain_rf.mem_reg[20] ;
-  always @*
-    if (_0025_[20]) \g_plain_rf.mem_reg[20]  = _0026_[20];
-  assign \g_plain_rf.mem [20] = \g_plain_rf.mem_reg[20] ;
-  reg \g_plain_rf.mem_reg[21] ;
-  always @*
-    if (_0025_[21]) \g_plain_rf.mem_reg[21]  = _0026_[21];
-  assign \g_plain_rf.mem [21] = \g_plain_rf.mem_reg[21] ;
-  reg \g_plain_rf.mem_reg[22] ;
-  always @*
-    if (_0025_[22]) \g_plain_rf.mem_reg[22]  = _0026_[22];
-  assign \g_plain_rf.mem [22] = \g_plain_rf.mem_reg[22] ;
-  reg \g_plain_rf.mem_reg[23] ;
-  always @*
-    if (_0025_[23]) \g_plain_rf.mem_reg[23]  = _0026_[23];
-  assign \g_plain_rf.mem [23] = \g_plain_rf.mem_reg[23] ;
-  reg \g_plain_rf.mem_reg[24] ;
-  always @*
-    if (_0025_[24]) \g_plain_rf.mem_reg[24]  = _0026_[24];
-  assign \g_plain_rf.mem [24] = \g_plain_rf.mem_reg[24] ;
-  reg \g_plain_rf.mem_reg[25] ;
-  always @*
-    if (_0025_[25]) \g_plain_rf.mem_reg[25]  = _0026_[25];
-  assign \g_plain_rf.mem [25] = \g_plain_rf.mem_reg[25] ;
-  reg \g_plain_rf.mem_reg[26] ;
-  always @*
-    if (_0025_[26]) \g_plain_rf.mem_reg[26]  = _0026_[26];
-  assign \g_plain_rf.mem [26] = \g_plain_rf.mem_reg[26] ;
-  reg \g_plain_rf.mem_reg[27] ;
-  always @*
-    if (_0025_[27]) \g_plain_rf.mem_reg[27]  = _0026_[27];
-  assign \g_plain_rf.mem [27] = \g_plain_rf.mem_reg[27] ;
-  reg \g_plain_rf.mem_reg[28] ;
-  always @*
-    if (_0025_[28]) \g_plain_rf.mem_reg[28]  = _0026_[28];
-  assign \g_plain_rf.mem [28] = \g_plain_rf.mem_reg[28] ;
-  reg \g_plain_rf.mem_reg[29] ;
-  always @*
-    if (_0025_[29]) \g_plain_rf.mem_reg[29]  = _0026_[29];
-  assign \g_plain_rf.mem [29] = \g_plain_rf.mem_reg[29] ;
-  reg \g_plain_rf.mem_reg[30] ;
-  always @*
-    if (_0025_[30]) \g_plain_rf.mem_reg[30]  = _0026_[30];
-  assign \g_plain_rf.mem [30] = \g_plain_rf.mem_reg[30] ;
-  reg \g_plain_rf.mem_reg[31] ;
-  always @*
-    if (_0025_[31]) \g_plain_rf.mem_reg[31]  = _0026_[31];
-  assign \g_plain_rf.mem [31] = \g_plain_rf.mem_reg[31] ;
-  reg \g_plain_rf.mem_reg[960] ;
-  always @*
-    if (_0028_[0]) \g_plain_rf.mem_reg[960]  = _0029_[0];
-  assign \g_plain_rf.mem [960] = \g_plain_rf.mem_reg[960] ;
-  reg \g_plain_rf.mem_reg[961] ;
-  always @*
-    if (_0028_[1]) \g_plain_rf.mem_reg[961]  = _0029_[1];
-  assign \g_plain_rf.mem [961] = \g_plain_rf.mem_reg[961] ;
-  assign rdata_b_o = _0131_[5] ? _0030_ : 32'hxxxxxxxx;
-  reg \g_plain_rf.mem_reg[962] ;
-  always @*
-    if (_0028_[2]) \g_plain_rf.mem_reg[962]  = _0029_[2];
-  assign \g_plain_rf.mem [962] = \g_plain_rf.mem_reg[962] ;
-  reg \g_plain_rf.mem_reg[963] ;
-  always @*
-    if (_0028_[3]) \g_plain_rf.mem_reg[963]  = _0029_[3];
-  assign \g_plain_rf.mem [963] = \g_plain_rf.mem_reg[963] ;
-  reg \g_plain_rf.mem_reg[964] ;
-  always @*
-    if (_0028_[4]) \g_plain_rf.mem_reg[964]  = _0029_[4];
-  assign \g_plain_rf.mem [964] = \g_plain_rf.mem_reg[964] ;
-  reg \g_plain_rf.mem_reg[965] ;
-  always @*
-    if (_0028_[5]) \g_plain_rf.mem_reg[965]  = _0029_[5];
-  assign \g_plain_rf.mem [965] = \g_plain_rf.mem_reg[965] ;
-  reg \g_plain_rf.mem_reg[966] ;
-  always @*
-    if (_0028_[6]) \g_plain_rf.mem_reg[966]  = _0029_[6];
-  assign \g_plain_rf.mem [966] = \g_plain_rf.mem_reg[966] ;
-  reg \g_plain_rf.mem_reg[967] ;
-  always @*
-    if (_0028_[7]) \g_plain_rf.mem_reg[967]  = _0029_[7];
-  assign \g_plain_rf.mem [967] = \g_plain_rf.mem_reg[967] ;
-  reg \g_plain_rf.mem_reg[968] ;
-  always @*
-    if (_0028_[8]) \g_plain_rf.mem_reg[968]  = _0029_[8];
-  assign \g_plain_rf.mem [968] = \g_plain_rf.mem_reg[968] ;
-  reg \g_plain_rf.mem_reg[969] ;
-  always @*
-    if (_0028_[9]) \g_plain_rf.mem_reg[969]  = _0029_[9];
-  assign \g_plain_rf.mem [969] = \g_plain_rf.mem_reg[969] ;
-  reg \g_plain_rf.mem_reg[970] ;
-  always @*
-    if (_0028_[10]) \g_plain_rf.mem_reg[970]  = _0029_[10];
-  assign \g_plain_rf.mem [970] = \g_plain_rf.mem_reg[970] ;
-  reg \g_plain_rf.mem_reg[971] ;
-  always @*
-    if (_0028_[11]) \g_plain_rf.mem_reg[971]  = _0029_[11];
-  assign \g_plain_rf.mem [971] = \g_plain_rf.mem_reg[971] ;
-  reg \g_plain_rf.mem_reg[972] ;
-  always @*
-    if (_0028_[12]) \g_plain_rf.mem_reg[972]  = _0029_[12];
-  assign \g_plain_rf.mem [972] = \g_plain_rf.mem_reg[972] ;
-  reg \g_plain_rf.mem_reg[973] ;
-  always @*
-    if (_0028_[13]) \g_plain_rf.mem_reg[973]  = _0029_[13];
-  assign \g_plain_rf.mem [973] = \g_plain_rf.mem_reg[973] ;
-  reg \g_plain_rf.mem_reg[974] ;
-  always @*
-    if (_0028_[14]) \g_plain_rf.mem_reg[974]  = _0029_[14];
-  assign \g_plain_rf.mem [974] = \g_plain_rf.mem_reg[974] ;
-  reg \g_plain_rf.mem_reg[975] ;
-  always @*
-    if (_0028_[15]) \g_plain_rf.mem_reg[975]  = _0029_[15];
-  assign \g_plain_rf.mem [975] = \g_plain_rf.mem_reg[975] ;
-  reg \g_plain_rf.mem_reg[976] ;
-  always @*
-    if (_0028_[16]) \g_plain_rf.mem_reg[976]  = _0029_[16];
-  assign \g_plain_rf.mem [976] = \g_plain_rf.mem_reg[976] ;
-  reg \g_plain_rf.mem_reg[977] ;
-  always @*
-    if (_0028_[17]) \g_plain_rf.mem_reg[977]  = _0029_[17];
-  assign \g_plain_rf.mem [977] = \g_plain_rf.mem_reg[977] ;
-  reg \g_plain_rf.mem_reg[978] ;
-  always @*
-    if (_0028_[18]) \g_plain_rf.mem_reg[978]  = _0029_[18];
-  assign \g_plain_rf.mem [978] = \g_plain_rf.mem_reg[978] ;
-  reg \g_plain_rf.mem_reg[979] ;
-  always @*
-    if (_0028_[19]) \g_plain_rf.mem_reg[979]  = _0029_[19];
-  assign \g_plain_rf.mem [979] = \g_plain_rf.mem_reg[979] ;
-  reg \g_plain_rf.mem_reg[980] ;
-  always @*
-    if (_0028_[20]) \g_plain_rf.mem_reg[980]  = _0029_[20];
-  assign \g_plain_rf.mem [980] = \g_plain_rf.mem_reg[980] ;
-  reg \g_plain_rf.mem_reg[981] ;
-  always @*
-    if (_0028_[21]) \g_plain_rf.mem_reg[981]  = _0029_[21];
-  assign \g_plain_rf.mem [981] = \g_plain_rf.mem_reg[981] ;
-  reg \g_plain_rf.mem_reg[982] ;
-  always @*
-    if (_0028_[22]) \g_plain_rf.mem_reg[982]  = _0029_[22];
-  assign \g_plain_rf.mem [982] = \g_plain_rf.mem_reg[982] ;
-  reg \g_plain_rf.mem_reg[983] ;
-  always @*
-    if (_0028_[23]) \g_plain_rf.mem_reg[983]  = _0029_[23];
-  assign \g_plain_rf.mem [983] = \g_plain_rf.mem_reg[983] ;
-  reg \g_plain_rf.mem_reg[984] ;
-  always @*
-    if (_0028_[24]) \g_plain_rf.mem_reg[984]  = _0029_[24];
-  assign \g_plain_rf.mem [984] = \g_plain_rf.mem_reg[984] ;
-  reg \g_plain_rf.mem_reg[985] ;
-  always @*
-    if (_0028_[25]) \g_plain_rf.mem_reg[985]  = _0029_[25];
-  assign \g_plain_rf.mem [985] = \g_plain_rf.mem_reg[985] ;
-  reg \g_plain_rf.mem_reg[986] ;
-  always @*
-    if (_0028_[26]) \g_plain_rf.mem_reg[986]  = _0029_[26];
-  assign \g_plain_rf.mem [986] = \g_plain_rf.mem_reg[986] ;
-  reg \g_plain_rf.mem_reg[987] ;
-  always @*
-    if (_0028_[27]) \g_plain_rf.mem_reg[987]  = _0029_[27];
-  assign \g_plain_rf.mem [987] = \g_plain_rf.mem_reg[987] ;
-  reg \g_plain_rf.mem_reg[988] ;
-  always @*
-    if (_0028_[28]) \g_plain_rf.mem_reg[988]  = _0029_[28];
-  assign \g_plain_rf.mem [988] = \g_plain_rf.mem_reg[988] ;
-  reg \g_plain_rf.mem_reg[989] ;
-  always @*
-    if (_0028_[29]) \g_plain_rf.mem_reg[989]  = _0029_[29];
-  assign \g_plain_rf.mem [989] = \g_plain_rf.mem_reg[989] ;
-  reg \g_plain_rf.mem_reg[990] ;
-  always @*
-    if (_0028_[30]) \g_plain_rf.mem_reg[990]  = _0029_[30];
-  assign \g_plain_rf.mem [990] = \g_plain_rf.mem_reg[990] ;
-  reg \g_plain_rf.mem_reg[991] ;
-  always @*
-    if (_0028_[31]) \g_plain_rf.mem_reg[991]  = _0029_[31];
-  assign \g_plain_rf.mem [991] = \g_plain_rf.mem_reg[991] ;
-  reg \g_plain_rf.mem_reg[928] ;
-  always @*
-    if (_0031_[0]) \g_plain_rf.mem_reg[928]  = _0032_[0];
-  assign \g_plain_rf.mem [928] = \g_plain_rf.mem_reg[928] ;
-  reg \g_plain_rf.mem_reg[929] ;
-  always @*
-    if (_0031_[1]) \g_plain_rf.mem_reg[929]  = _0032_[1];
-  assign \g_plain_rf.mem [929] = \g_plain_rf.mem_reg[929] ;
-  reg \g_plain_rf.mem_reg[930] ;
-  always @*
-    if (_0031_[2]) \g_plain_rf.mem_reg[930]  = _0032_[2];
-  assign \g_plain_rf.mem [930] = \g_plain_rf.mem_reg[930] ;
-  reg \g_plain_rf.mem_reg[931] ;
-  always @*
-    if (_0031_[3]) \g_plain_rf.mem_reg[931]  = _0032_[3];
-  assign \g_plain_rf.mem [931] = \g_plain_rf.mem_reg[931] ;
-  reg \g_plain_rf.mem_reg[932] ;
-  always @*
-    if (_0031_[4]) \g_plain_rf.mem_reg[932]  = _0032_[4];
-  assign \g_plain_rf.mem [932] = \g_plain_rf.mem_reg[932] ;
-  reg \g_plain_rf.mem_reg[933] ;
-  always @*
-    if (_0031_[5]) \g_plain_rf.mem_reg[933]  = _0032_[5];
-  assign \g_plain_rf.mem [933] = \g_plain_rf.mem_reg[933] ;
-  reg \g_plain_rf.mem_reg[934] ;
-  always @*
-    if (_0031_[6]) \g_plain_rf.mem_reg[934]  = _0032_[6];
-  assign \g_plain_rf.mem [934] = \g_plain_rf.mem_reg[934] ;
-  reg \g_plain_rf.mem_reg[935] ;
-  always @*
-    if (_0031_[7]) \g_plain_rf.mem_reg[935]  = _0032_[7];
-  assign \g_plain_rf.mem [935] = \g_plain_rf.mem_reg[935] ;
-  reg \g_plain_rf.mem_reg[936] ;
-  always @*
-    if (_0031_[8]) \g_plain_rf.mem_reg[936]  = _0032_[8];
-  assign \g_plain_rf.mem [936] = \g_plain_rf.mem_reg[936] ;
-  reg \g_plain_rf.mem_reg[937] ;
-  always @*
-    if (_0031_[9]) \g_plain_rf.mem_reg[937]  = _0032_[9];
-  assign \g_plain_rf.mem [937] = \g_plain_rf.mem_reg[937] ;
-  reg \g_plain_rf.mem_reg[938] ;
-  always @*
-    if (_0031_[10]) \g_plain_rf.mem_reg[938]  = _0032_[10];
-  assign \g_plain_rf.mem [938] = \g_plain_rf.mem_reg[938] ;
-  reg \g_plain_rf.mem_reg[939] ;
-  always @*
-    if (_0031_[11]) \g_plain_rf.mem_reg[939]  = _0032_[11];
-  assign \g_plain_rf.mem [939] = \g_plain_rf.mem_reg[939] ;
-  reg \g_plain_rf.mem_reg[940] ;
-  always @*
-    if (_0031_[12]) \g_plain_rf.mem_reg[940]  = _0032_[12];
-  assign \g_plain_rf.mem [940] = \g_plain_rf.mem_reg[940] ;
-  reg \g_plain_rf.mem_reg[941] ;
-  always @*
-    if (_0031_[13]) \g_plain_rf.mem_reg[941]  = _0032_[13];
-  assign \g_plain_rf.mem [941] = \g_plain_rf.mem_reg[941] ;
-  reg \g_plain_rf.mem_reg[942] ;
-  always @*
-    if (_0031_[14]) \g_plain_rf.mem_reg[942]  = _0032_[14];
-  assign \g_plain_rf.mem [942] = \g_plain_rf.mem_reg[942] ;
-  reg \g_plain_rf.mem_reg[943] ;
-  always @*
-    if (_0031_[15]) \g_plain_rf.mem_reg[943]  = _0032_[15];
-  assign \g_plain_rf.mem [943] = \g_plain_rf.mem_reg[943] ;
-  reg \g_plain_rf.mem_reg[944] ;
-  always @*
-    if (_0031_[16]) \g_plain_rf.mem_reg[944]  = _0032_[16];
-  assign \g_plain_rf.mem [944] = \g_plain_rf.mem_reg[944] ;
-  reg \g_plain_rf.mem_reg[945] ;
-  always @*
-    if (_0031_[17]) \g_plain_rf.mem_reg[945]  = _0032_[17];
-  assign \g_plain_rf.mem [945] = \g_plain_rf.mem_reg[945] ;
-  reg \g_plain_rf.mem_reg[946] ;
-  always @*
-    if (_0031_[18]) \g_plain_rf.mem_reg[946]  = _0032_[18];
-  assign \g_plain_rf.mem [946] = \g_plain_rf.mem_reg[946] ;
-  reg \g_plain_rf.mem_reg[947] ;
-  always @*
-    if (_0031_[19]) \g_plain_rf.mem_reg[947]  = _0032_[19];
-  assign \g_plain_rf.mem [947] = \g_plain_rf.mem_reg[947] ;
-  reg \g_plain_rf.mem_reg[948] ;
-  always @*
-    if (_0031_[20]) \g_plain_rf.mem_reg[948]  = _0032_[20];
-  assign \g_plain_rf.mem [948] = \g_plain_rf.mem_reg[948] ;
-  reg \g_plain_rf.mem_reg[949] ;
-  always @*
-    if (_0031_[21]) \g_plain_rf.mem_reg[949]  = _0032_[21];
-  assign \g_plain_rf.mem [949] = \g_plain_rf.mem_reg[949] ;
-  reg \g_plain_rf.mem_reg[950] ;
-  always @*
-    if (_0031_[22]) \g_plain_rf.mem_reg[950]  = _0032_[22];
-  assign \g_plain_rf.mem [950] = \g_plain_rf.mem_reg[950] ;
-  reg \g_plain_rf.mem_reg[951] ;
-  always @*
-    if (_0031_[23]) \g_plain_rf.mem_reg[951]  = _0032_[23];
-  assign \g_plain_rf.mem [951] = \g_plain_rf.mem_reg[951] ;
-  reg \g_plain_rf.mem_reg[952] ;
-  always @*
-    if (_0031_[24]) \g_plain_rf.mem_reg[952]  = _0032_[24];
-  assign \g_plain_rf.mem [952] = \g_plain_rf.mem_reg[952] ;
-  reg \g_plain_rf.mem_reg[953] ;
-  always @*
-    if (_0031_[25]) \g_plain_rf.mem_reg[953]  = _0032_[25];
-  assign \g_plain_rf.mem [953] = \g_plain_rf.mem_reg[953] ;
-  reg \g_plain_rf.mem_reg[954] ;
-  always @*
-    if (_0031_[26]) \g_plain_rf.mem_reg[954]  = _0032_[26];
-  assign \g_plain_rf.mem [954] = \g_plain_rf.mem_reg[954] ;
-  reg \g_plain_rf.mem_reg[955] ;
-  always @*
-    if (_0031_[27]) \g_plain_rf.mem_reg[955]  = _0032_[27];
-  assign \g_plain_rf.mem [955] = \g_plain_rf.mem_reg[955] ;
-  reg \g_plain_rf.mem_reg[956] ;
-  always @*
-    if (_0031_[28]) \g_plain_rf.mem_reg[956]  = _0032_[28];
-  assign \g_plain_rf.mem [956] = \g_plain_rf.mem_reg[956] ;
-  reg \g_plain_rf.mem_reg[957] ;
-  always @*
-    if (_0031_[29]) \g_plain_rf.mem_reg[957]  = _0032_[29];
-  assign \g_plain_rf.mem [957] = \g_plain_rf.mem_reg[957] ;
-  reg \g_plain_rf.mem_reg[958] ;
-  always @*
-    if (_0031_[30]) \g_plain_rf.mem_reg[958]  = _0032_[30];
-  assign \g_plain_rf.mem [958] = \g_plain_rf.mem_reg[958] ;
-  reg \g_plain_rf.mem_reg[959] ;
-  always @*
-    if (_0031_[31]) \g_plain_rf.mem_reg[959]  = _0032_[31];
-  assign \g_plain_rf.mem [959] = \g_plain_rf.mem_reg[959] ;
-  reg \g_plain_rf.mem_reg[896] ;
-  always @*
-    if (_0033_[0]) \g_plain_rf.mem_reg[896]  = _0034_[0];
-  assign \g_plain_rf.mem [896] = \g_plain_rf.mem_reg[896] ;
-  reg \g_plain_rf.mem_reg[897] ;
-  always @*
-    if (_0033_[1]) \g_plain_rf.mem_reg[897]  = _0034_[1];
-  assign \g_plain_rf.mem [897] = \g_plain_rf.mem_reg[897] ;
-  reg \g_plain_rf.mem_reg[898] ;
-  always @*
-    if (_0033_[2]) \g_plain_rf.mem_reg[898]  = _0034_[2];
-  assign \g_plain_rf.mem [898] = \g_plain_rf.mem_reg[898] ;
-  reg \g_plain_rf.mem_reg[899] ;
-  always @*
-    if (_0033_[3]) \g_plain_rf.mem_reg[899]  = _0034_[3];
-  assign \g_plain_rf.mem [899] = \g_plain_rf.mem_reg[899] ;
-  reg \g_plain_rf.mem_reg[900] ;
-  always @*
-    if (_0033_[4]) \g_plain_rf.mem_reg[900]  = _0034_[4];
-  assign \g_plain_rf.mem [900] = \g_plain_rf.mem_reg[900] ;
-  reg \g_plain_rf.mem_reg[901] ;
-  always @*
-    if (_0033_[5]) \g_plain_rf.mem_reg[901]  = _0034_[5];
-  assign \g_plain_rf.mem [901] = \g_plain_rf.mem_reg[901] ;
-  reg \g_plain_rf.mem_reg[902] ;
-  always @*
-    if (_0033_[6]) \g_plain_rf.mem_reg[902]  = _0034_[6];
-  assign \g_plain_rf.mem [902] = \g_plain_rf.mem_reg[902] ;
-  reg \g_plain_rf.mem_reg[903] ;
-  always @*
-    if (_0033_[7]) \g_plain_rf.mem_reg[903]  = _0034_[7];
-  assign \g_plain_rf.mem [903] = \g_plain_rf.mem_reg[903] ;
-  reg \g_plain_rf.mem_reg[904] ;
-  always @*
-    if (_0033_[8]) \g_plain_rf.mem_reg[904]  = _0034_[8];
-  assign \g_plain_rf.mem [904] = \g_plain_rf.mem_reg[904] ;
-  reg \g_plain_rf.mem_reg[905] ;
-  always @*
-    if (_0033_[9]) \g_plain_rf.mem_reg[905]  = _0034_[9];
-  assign \g_plain_rf.mem [905] = \g_plain_rf.mem_reg[905] ;
-  reg \g_plain_rf.mem_reg[906] ;
-  always @*
-    if (_0033_[10]) \g_plain_rf.mem_reg[906]  = _0034_[10];
-  assign \g_plain_rf.mem [906] = \g_plain_rf.mem_reg[906] ;
-  reg \g_plain_rf.mem_reg[907] ;
-  always @*
-    if (_0033_[11]) \g_plain_rf.mem_reg[907]  = _0034_[11];
-  assign \g_plain_rf.mem [907] = \g_plain_rf.mem_reg[907] ;
-  reg \g_plain_rf.mem_reg[908] ;
-  always @*
-    if (_0033_[12]) \g_plain_rf.mem_reg[908]  = _0034_[12];
-  assign \g_plain_rf.mem [908] = \g_plain_rf.mem_reg[908] ;
-  reg \g_plain_rf.mem_reg[909] ;
-  always @*
-    if (_0033_[13]) \g_plain_rf.mem_reg[909]  = _0034_[13];
-  assign \g_plain_rf.mem [909] = \g_plain_rf.mem_reg[909] ;
-  reg \g_plain_rf.mem_reg[910] ;
-  always @*
-    if (_0033_[14]) \g_plain_rf.mem_reg[910]  = _0034_[14];
-  assign \g_plain_rf.mem [910] = \g_plain_rf.mem_reg[910] ;
-  reg \g_plain_rf.mem_reg[911] ;
-  always @*
-    if (_0033_[15]) \g_plain_rf.mem_reg[911]  = _0034_[15];
-  assign \g_plain_rf.mem [911] = \g_plain_rf.mem_reg[911] ;
-  reg \g_plain_rf.mem_reg[912] ;
-  always @*
-    if (_0033_[16]) \g_plain_rf.mem_reg[912]  = _0034_[16];
-  assign \g_plain_rf.mem [912] = \g_plain_rf.mem_reg[912] ;
-  reg \g_plain_rf.mem_reg[913] ;
-  always @*
-    if (_0033_[17]) \g_plain_rf.mem_reg[913]  = _0034_[17];
-  assign \g_plain_rf.mem [913] = \g_plain_rf.mem_reg[913] ;
-  reg \g_plain_rf.mem_reg[914] ;
-  always @*
-    if (_0033_[18]) \g_plain_rf.mem_reg[914]  = _0034_[18];
-  assign \g_plain_rf.mem [914] = \g_plain_rf.mem_reg[914] ;
-  reg \g_plain_rf.mem_reg[915] ;
-  always @*
-    if (_0033_[19]) \g_plain_rf.mem_reg[915]  = _0034_[19];
-  assign \g_plain_rf.mem [915] = \g_plain_rf.mem_reg[915] ;
-  reg \g_plain_rf.mem_reg[916] ;
-  always @*
-    if (_0033_[20]) \g_plain_rf.mem_reg[916]  = _0034_[20];
-  assign \g_plain_rf.mem [916] = \g_plain_rf.mem_reg[916] ;
-  reg \g_plain_rf.mem_reg[917] ;
-  always @*
-    if (_0033_[21]) \g_plain_rf.mem_reg[917]  = _0034_[21];
-  assign \g_plain_rf.mem [917] = \g_plain_rf.mem_reg[917] ;
-  reg \g_plain_rf.mem_reg[918] ;
-  always @*
-    if (_0033_[22]) \g_plain_rf.mem_reg[918]  = _0034_[22];
-  assign \g_plain_rf.mem [918] = \g_plain_rf.mem_reg[918] ;
-  reg \g_plain_rf.mem_reg[919] ;
-  always @*
-    if (_0033_[23]) \g_plain_rf.mem_reg[919]  = _0034_[23];
-  assign \g_plain_rf.mem [919] = \g_plain_rf.mem_reg[919] ;
-  reg \g_plain_rf.mem_reg[920] ;
-  always @*
-    if (_0033_[24]) \g_plain_rf.mem_reg[920]  = _0034_[24];
-  assign \g_plain_rf.mem [920] = \g_plain_rf.mem_reg[920] ;
-  reg \g_plain_rf.mem_reg[921] ;
-  always @*
-    if (_0033_[25]) \g_plain_rf.mem_reg[921]  = _0034_[25];
-  assign \g_plain_rf.mem [921] = \g_plain_rf.mem_reg[921] ;
-  reg \g_plain_rf.mem_reg[922] ;
-  always @*
-    if (_0033_[26]) \g_plain_rf.mem_reg[922]  = _0034_[26];
-  assign \g_plain_rf.mem [922] = \g_plain_rf.mem_reg[922] ;
-  reg \g_plain_rf.mem_reg[923] ;
-  always @*
-    if (_0033_[27]) \g_plain_rf.mem_reg[923]  = _0034_[27];
-  assign \g_plain_rf.mem [923] = \g_plain_rf.mem_reg[923] ;
-  reg \g_plain_rf.mem_reg[924] ;
-  always @*
-    if (_0033_[28]) \g_plain_rf.mem_reg[924]  = _0034_[28];
-  assign \g_plain_rf.mem [924] = \g_plain_rf.mem_reg[924] ;
-  reg \g_plain_rf.mem_reg[925] ;
-  always @*
-    if (_0033_[29]) \g_plain_rf.mem_reg[925]  = _0034_[29];
-  assign \g_plain_rf.mem [925] = \g_plain_rf.mem_reg[925] ;
-  reg \g_plain_rf.mem_reg[926] ;
-  always @*
-    if (_0033_[30]) \g_plain_rf.mem_reg[926]  = _0034_[30];
-  assign \g_plain_rf.mem [926] = \g_plain_rf.mem_reg[926] ;
-  reg \g_plain_rf.mem_reg[927] ;
-  always @*
-    if (_0033_[31]) \g_plain_rf.mem_reg[927]  = _0034_[31];
-  assign \g_plain_rf.mem [927] = \g_plain_rf.mem_reg[927] ;
-  reg \g_plain_rf.mem_reg[864] ;
-  always @*
-    if (_0035_[0]) \g_plain_rf.mem_reg[864]  = _0036_[0];
-  assign \g_plain_rf.mem [864] = \g_plain_rf.mem_reg[864] ;
-  reg \g_plain_rf.mem_reg[865] ;
-  always @*
-    if (_0035_[1]) \g_plain_rf.mem_reg[865]  = _0036_[1];
-  assign \g_plain_rf.mem [865] = \g_plain_rf.mem_reg[865] ;
-  reg \g_plain_rf.mem_reg[866] ;
-  always @*
-    if (_0035_[2]) \g_plain_rf.mem_reg[866]  = _0036_[2];
-  assign \g_plain_rf.mem [866] = \g_plain_rf.mem_reg[866] ;
-  reg \g_plain_rf.mem_reg[867] ;
-  always @*
-    if (_0035_[3]) \g_plain_rf.mem_reg[867]  = _0036_[3];
-  assign \g_plain_rf.mem [867] = \g_plain_rf.mem_reg[867] ;
-  reg \g_plain_rf.mem_reg[868] ;
-  always @*
-    if (_0035_[4]) \g_plain_rf.mem_reg[868]  = _0036_[4];
-  assign \g_plain_rf.mem [868] = \g_plain_rf.mem_reg[868] ;
-  reg \g_plain_rf.mem_reg[869] ;
-  always @*
-    if (_0035_[5]) \g_plain_rf.mem_reg[869]  = _0036_[5];
-  assign \g_plain_rf.mem [869] = \g_plain_rf.mem_reg[869] ;
-  reg \g_plain_rf.mem_reg[870] ;
-  always @*
-    if (_0035_[6]) \g_plain_rf.mem_reg[870]  = _0036_[6];
-  assign \g_plain_rf.mem [870] = \g_plain_rf.mem_reg[870] ;
-  reg \g_plain_rf.mem_reg[871] ;
-  always @*
-    if (_0035_[7]) \g_plain_rf.mem_reg[871]  = _0036_[7];
-  assign \g_plain_rf.mem [871] = \g_plain_rf.mem_reg[871] ;
-  reg \g_plain_rf.mem_reg[872] ;
-  always @*
-    if (_0035_[8]) \g_plain_rf.mem_reg[872]  = _0036_[8];
-  assign \g_plain_rf.mem [872] = \g_plain_rf.mem_reg[872] ;
-  reg \g_plain_rf.mem_reg[873] ;
-  always @*
-    if (_0035_[9]) \g_plain_rf.mem_reg[873]  = _0036_[9];
-  assign \g_plain_rf.mem [873] = \g_plain_rf.mem_reg[873] ;
-  reg \g_plain_rf.mem_reg[874] ;
-  always @*
-    if (_0035_[10]) \g_plain_rf.mem_reg[874]  = _0036_[10];
-  assign \g_plain_rf.mem [874] = \g_plain_rf.mem_reg[874] ;
-  reg \g_plain_rf.mem_reg[875] ;
-  always @*
-    if (_0035_[11]) \g_plain_rf.mem_reg[875]  = _0036_[11];
-  assign \g_plain_rf.mem [875] = \g_plain_rf.mem_reg[875] ;
-  reg \g_plain_rf.mem_reg[876] ;
-  always @*
-    if (_0035_[12]) \g_plain_rf.mem_reg[876]  = _0036_[12];
-  assign \g_plain_rf.mem [876] = \g_plain_rf.mem_reg[876] ;
-  reg \g_plain_rf.mem_reg[877] ;
-  always @*
-    if (_0035_[13]) \g_plain_rf.mem_reg[877]  = _0036_[13];
-  assign \g_plain_rf.mem [877] = \g_plain_rf.mem_reg[877] ;
-  reg \g_plain_rf.mem_reg[878] ;
-  always @*
-    if (_0035_[14]) \g_plain_rf.mem_reg[878]  = _0036_[14];
-  assign \g_plain_rf.mem [878] = \g_plain_rf.mem_reg[878] ;
-  reg \g_plain_rf.mem_reg[879] ;
-  always @*
-    if (_0035_[15]) \g_plain_rf.mem_reg[879]  = _0036_[15];
-  assign \g_plain_rf.mem [879] = \g_plain_rf.mem_reg[879] ;
-  reg \g_plain_rf.mem_reg[880] ;
-  always @*
-    if (_0035_[16]) \g_plain_rf.mem_reg[880]  = _0036_[16];
-  assign \g_plain_rf.mem [880] = \g_plain_rf.mem_reg[880] ;
-  reg \g_plain_rf.mem_reg[881] ;
-  always @*
-    if (_0035_[17]) \g_plain_rf.mem_reg[881]  = _0036_[17];
-  assign \g_plain_rf.mem [881] = \g_plain_rf.mem_reg[881] ;
-  reg \g_plain_rf.mem_reg[882] ;
-  always @*
-    if (_0035_[18]) \g_plain_rf.mem_reg[882]  = _0036_[18];
-  assign \g_plain_rf.mem [882] = \g_plain_rf.mem_reg[882] ;
-  reg \g_plain_rf.mem_reg[883] ;
-  always @*
-    if (_0035_[19]) \g_plain_rf.mem_reg[883]  = _0036_[19];
-  assign \g_plain_rf.mem [883] = \g_plain_rf.mem_reg[883] ;
-  reg \g_plain_rf.mem_reg[884] ;
-  always @*
-    if (_0035_[20]) \g_plain_rf.mem_reg[884]  = _0036_[20];
-  assign \g_plain_rf.mem [884] = \g_plain_rf.mem_reg[884] ;
-  reg \g_plain_rf.mem_reg[885] ;
-  always @*
-    if (_0035_[21]) \g_plain_rf.mem_reg[885]  = _0036_[21];
-  assign \g_plain_rf.mem [885] = \g_plain_rf.mem_reg[885] ;
-  reg \g_plain_rf.mem_reg[886] ;
-  always @*
-    if (_0035_[22]) \g_plain_rf.mem_reg[886]  = _0036_[22];
-  assign \g_plain_rf.mem [886] = \g_plain_rf.mem_reg[886] ;
-  reg \g_plain_rf.mem_reg[887] ;
-  always @*
-    if (_0035_[23]) \g_plain_rf.mem_reg[887]  = _0036_[23];
-  assign \g_plain_rf.mem [887] = \g_plain_rf.mem_reg[887] ;
-  reg \g_plain_rf.mem_reg[888] ;
-  always @*
-    if (_0035_[24]) \g_plain_rf.mem_reg[888]  = _0036_[24];
-  assign \g_plain_rf.mem [888] = \g_plain_rf.mem_reg[888] ;
-  reg \g_plain_rf.mem_reg[889] ;
-  always @*
-    if (_0035_[25]) \g_plain_rf.mem_reg[889]  = _0036_[25];
-  assign \g_plain_rf.mem [889] = \g_plain_rf.mem_reg[889] ;
-  reg \g_plain_rf.mem_reg[890] ;
-  always @*
-    if (_0035_[26]) \g_plain_rf.mem_reg[890]  = _0036_[26];
-  assign \g_plain_rf.mem [890] = \g_plain_rf.mem_reg[890] ;
-  reg \g_plain_rf.mem_reg[891] ;
-  always @*
-    if (_0035_[27]) \g_plain_rf.mem_reg[891]  = _0036_[27];
-  assign \g_plain_rf.mem [891] = \g_plain_rf.mem_reg[891] ;
-  reg \g_plain_rf.mem_reg[892] ;
-  always @*
-    if (_0035_[28]) \g_plain_rf.mem_reg[892]  = _0036_[28];
-  assign \g_plain_rf.mem [892] = \g_plain_rf.mem_reg[892] ;
-  reg \g_plain_rf.mem_reg[893] ;
-  always @*
-    if (_0035_[29]) \g_plain_rf.mem_reg[893]  = _0036_[29];
-  assign \g_plain_rf.mem [893] = \g_plain_rf.mem_reg[893] ;
-  reg \g_plain_rf.mem_reg[894] ;
-  always @*
-    if (_0035_[30]) \g_plain_rf.mem_reg[894]  = _0036_[30];
-  assign \g_plain_rf.mem [894] = \g_plain_rf.mem_reg[894] ;
-  reg \g_plain_rf.mem_reg[895] ;
-  always @*
-    if (_0035_[31]) \g_plain_rf.mem_reg[895]  = _0036_[31];
-  assign \g_plain_rf.mem [895] = \g_plain_rf.mem_reg[895] ;
-  reg \g_plain_rf.mem_reg[832] ;
-  always @*
-    if (_0037_[0]) \g_plain_rf.mem_reg[832]  = _0038_[0];
-  assign \g_plain_rf.mem [832] = \g_plain_rf.mem_reg[832] ;
-  reg \g_plain_rf.mem_reg[833] ;
-  always @*
-    if (_0037_[1]) \g_plain_rf.mem_reg[833]  = _0038_[1];
-  assign \g_plain_rf.mem [833] = \g_plain_rf.mem_reg[833] ;
-  reg \g_plain_rf.mem_reg[834] ;
-  always @*
-    if (_0037_[2]) \g_plain_rf.mem_reg[834]  = _0038_[2];
-  assign \g_plain_rf.mem [834] = \g_plain_rf.mem_reg[834] ;
-  reg \g_plain_rf.mem_reg[835] ;
-  always @*
-    if (_0037_[3]) \g_plain_rf.mem_reg[835]  = _0038_[3];
-  assign \g_plain_rf.mem [835] = \g_plain_rf.mem_reg[835] ;
-  reg \g_plain_rf.mem_reg[836] ;
-  always @*
-    if (_0037_[4]) \g_plain_rf.mem_reg[836]  = _0038_[4];
-  assign \g_plain_rf.mem [836] = \g_plain_rf.mem_reg[836] ;
-  reg \g_plain_rf.mem_reg[837] ;
-  always @*
-    if (_0037_[5]) \g_plain_rf.mem_reg[837]  = _0038_[5];
-  assign \g_plain_rf.mem [837] = \g_plain_rf.mem_reg[837] ;
-  reg \g_plain_rf.mem_reg[838] ;
-  always @*
-    if (_0037_[6]) \g_plain_rf.mem_reg[838]  = _0038_[6];
-  assign \g_plain_rf.mem [838] = \g_plain_rf.mem_reg[838] ;
-  reg \g_plain_rf.mem_reg[839] ;
-  always @*
-    if (_0037_[7]) \g_plain_rf.mem_reg[839]  = _0038_[7];
-  assign \g_plain_rf.mem [839] = \g_plain_rf.mem_reg[839] ;
-  reg \g_plain_rf.mem_reg[840] ;
-  always @*
-    if (_0037_[8]) \g_plain_rf.mem_reg[840]  = _0038_[8];
-  assign \g_plain_rf.mem [840] = \g_plain_rf.mem_reg[840] ;
-  reg \g_plain_rf.mem_reg[841] ;
-  always @*
-    if (_0037_[9]) \g_plain_rf.mem_reg[841]  = _0038_[9];
-  assign \g_plain_rf.mem [841] = \g_plain_rf.mem_reg[841] ;
-  reg \g_plain_rf.mem_reg[842] ;
-  always @*
-    if (_0037_[10]) \g_plain_rf.mem_reg[842]  = _0038_[10];
-  assign \g_plain_rf.mem [842] = \g_plain_rf.mem_reg[842] ;
-  reg \g_plain_rf.mem_reg[843] ;
-  always @*
-    if (_0037_[11]) \g_plain_rf.mem_reg[843]  = _0038_[11];
-  assign \g_plain_rf.mem [843] = \g_plain_rf.mem_reg[843] ;
-  reg \g_plain_rf.mem_reg[844] ;
-  always @*
-    if (_0037_[12]) \g_plain_rf.mem_reg[844]  = _0038_[12];
-  assign \g_plain_rf.mem [844] = \g_plain_rf.mem_reg[844] ;
-  reg \g_plain_rf.mem_reg[845] ;
-  always @*
-    if (_0037_[13]) \g_plain_rf.mem_reg[845]  = _0038_[13];
-  assign \g_plain_rf.mem [845] = \g_plain_rf.mem_reg[845] ;
-  reg \g_plain_rf.mem_reg[846] ;
-  always @*
-    if (_0037_[14]) \g_plain_rf.mem_reg[846]  = _0038_[14];
-  assign \g_plain_rf.mem [846] = \g_plain_rf.mem_reg[846] ;
-  reg \g_plain_rf.mem_reg[847] ;
-  always @*
-    if (_0037_[15]) \g_plain_rf.mem_reg[847]  = _0038_[15];
-  assign \g_plain_rf.mem [847] = \g_plain_rf.mem_reg[847] ;
-  reg \g_plain_rf.mem_reg[848] ;
-  always @*
-    if (_0037_[16]) \g_plain_rf.mem_reg[848]  = _0038_[16];
-  assign \g_plain_rf.mem [848] = \g_plain_rf.mem_reg[848] ;
-  reg \g_plain_rf.mem_reg[849] ;
-  always @*
-    if (_0037_[17]) \g_plain_rf.mem_reg[849]  = _0038_[17];
-  assign \g_plain_rf.mem [849] = \g_plain_rf.mem_reg[849] ;
-  assign _0039_ = waddr_a_i == 5'h01;
-  reg \g_plain_rf.mem_reg[850] ;
-  always @*
-    if (_0037_[18]) \g_plain_rf.mem_reg[850]  = _0038_[18];
-  assign \g_plain_rf.mem [850] = \g_plain_rf.mem_reg[850] ;
-  reg \g_plain_rf.mem_reg[851] ;
-  always @*
-    if (_0037_[19]) \g_plain_rf.mem_reg[851]  = _0038_[19];
-  assign \g_plain_rf.mem [851] = \g_plain_rf.mem_reg[851] ;
-  reg \g_plain_rf.mem_reg[852] ;
-  always @*
-    if (_0037_[20]) \g_plain_rf.mem_reg[852]  = _0038_[20];
-  assign \g_plain_rf.mem [852] = \g_plain_rf.mem_reg[852] ;
-  reg \g_plain_rf.mem_reg[853] ;
-  always @*
-    if (_0037_[21]) \g_plain_rf.mem_reg[853]  = _0038_[21];
-  assign \g_plain_rf.mem [853] = \g_plain_rf.mem_reg[853] ;
-  reg \g_plain_rf.mem_reg[854] ;
-  always @*
-    if (_0037_[22]) \g_plain_rf.mem_reg[854]  = _0038_[22];
-  assign \g_plain_rf.mem [854] = \g_plain_rf.mem_reg[854] ;
-  reg \g_plain_rf.mem_reg[855] ;
-  always @*
-    if (_0037_[23]) \g_plain_rf.mem_reg[855]  = _0038_[23];
-  assign \g_plain_rf.mem [855] = \g_plain_rf.mem_reg[855] ;
-  reg \g_plain_rf.mem_reg[856] ;
-  always @*
-    if (_0037_[24]) \g_plain_rf.mem_reg[856]  = _0038_[24];
-  assign \g_plain_rf.mem [856] = \g_plain_rf.mem_reg[856] ;
-  reg \g_plain_rf.mem_reg[857] ;
-  always @*
-    if (_0037_[25]) \g_plain_rf.mem_reg[857]  = _0038_[25];
-  assign \g_plain_rf.mem [857] = \g_plain_rf.mem_reg[857] ;
-  reg \g_plain_rf.mem_reg[858] ;
-  always @*
-    if (_0037_[26]) \g_plain_rf.mem_reg[858]  = _0038_[26];
-  assign \g_plain_rf.mem [858] = \g_plain_rf.mem_reg[858] ;
-  reg \g_plain_rf.mem_reg[859] ;
-  always @*
-    if (_0037_[27]) \g_plain_rf.mem_reg[859]  = _0038_[27];
-  assign \g_plain_rf.mem [859] = \g_plain_rf.mem_reg[859] ;
-  assign _0053_ = ~ { 1'h0, raddr_a_i };
-  assign _0042_ = we_a_i && _0039_;
-  reg \g_plain_rf.mem_reg[860] ;
-  always @*
-    if (_0037_[28]) \g_plain_rf.mem_reg[860]  = _0038_[28];
-  assign \g_plain_rf.mem [860] = \g_plain_rf.mem_reg[860] ;
-  reg \g_plain_rf.mem_reg[861] ;
-  always @*
-    if (_0037_[29]) \g_plain_rf.mem_reg[861]  = _0038_[29];
-  assign \g_plain_rf.mem [861] = \g_plain_rf.mem_reg[861] ;
-  reg \g_plain_rf.mem_reg[862] ;
-  always @*
-    if (_0037_[30]) \g_plain_rf.mem_reg[862]  = _0038_[30];
-  assign \g_plain_rf.mem [862] = \g_plain_rf.mem_reg[862] ;
-  reg \g_plain_rf.mem_reg[863] ;
-  always @*
-    if (_0037_[31]) \g_plain_rf.mem_reg[863]  = _0038_[31];
-  assign \g_plain_rf.mem [863] = \g_plain_rf.mem_reg[863] ;
-  reg \g_plain_rf.mem_reg[800] ;
-  always @*
-    if (_0040_[0]) \g_plain_rf.mem_reg[800]  = _0041_[0];
-  assign \g_plain_rf.mem [800] = \g_plain_rf.mem_reg[800] ;
-  reg \g_plain_rf.mem_reg[801] ;
-  always @*
-    if (_0040_[1]) \g_plain_rf.mem_reg[801]  = _0041_[1];
-  assign \g_plain_rf.mem [801] = \g_plain_rf.mem_reg[801] ;
-  reg \g_plain_rf.mem_reg[802] ;
-  always @*
-    if (_0040_[2]) \g_plain_rf.mem_reg[802]  = _0041_[2];
-  assign \g_plain_rf.mem [802] = \g_plain_rf.mem_reg[802] ;
-  reg \g_plain_rf.mem_reg[803] ;
-  always @*
-    if (_0040_[3]) \g_plain_rf.mem_reg[803]  = _0041_[3];
-  assign \g_plain_rf.mem [803] = \g_plain_rf.mem_reg[803] ;
-  reg \g_plain_rf.mem_reg[804] ;
-  always @*
-    if (_0040_[4]) \g_plain_rf.mem_reg[804]  = _0041_[4];
-  assign \g_plain_rf.mem [804] = \g_plain_rf.mem_reg[804] ;
-  reg \g_plain_rf.mem_reg[805] ;
-  always @*
-    if (_0040_[5]) \g_plain_rf.mem_reg[805]  = _0041_[5];
-  assign \g_plain_rf.mem [805] = \g_plain_rf.mem_reg[805] ;
-  reg \g_plain_rf.mem_reg[806] ;
-  always @*
-    if (_0040_[6]) \g_plain_rf.mem_reg[806]  = _0041_[6];
-  assign \g_plain_rf.mem [806] = \g_plain_rf.mem_reg[806] ;
-  reg \g_plain_rf.mem_reg[807] ;
-  always @*
-    if (_0040_[7]) \g_plain_rf.mem_reg[807]  = _0041_[7];
-  assign \g_plain_rf.mem [807] = \g_plain_rf.mem_reg[807] ;
-  reg \g_plain_rf.mem_reg[808] ;
-  always @*
-    if (_0040_[8]) \g_plain_rf.mem_reg[808]  = _0041_[8];
-  assign \g_plain_rf.mem [808] = \g_plain_rf.mem_reg[808] ;
-  reg \g_plain_rf.mem_reg[809] ;
-  always @*
-    if (_0040_[9]) \g_plain_rf.mem_reg[809]  = _0041_[9];
-  assign \g_plain_rf.mem [809] = \g_plain_rf.mem_reg[809] ;
-  reg \g_plain_rf.mem_reg[810] ;
-  always @*
-    if (_0040_[10]) \g_plain_rf.mem_reg[810]  = _0041_[10];
-  assign \g_plain_rf.mem [810] = \g_plain_rf.mem_reg[810] ;
-  reg \g_plain_rf.mem_reg[811] ;
-  always @*
-    if (_0040_[11]) \g_plain_rf.mem_reg[811]  = _0041_[11];
-  assign \g_plain_rf.mem [811] = \g_plain_rf.mem_reg[811] ;
-  assign _0043_ = waddr_a_i == 5'h02;
-  reg \g_plain_rf.mem_reg[812] ;
-  always @*
-    if (_0040_[12]) \g_plain_rf.mem_reg[812]  = _0041_[12];
-  assign \g_plain_rf.mem [812] = \g_plain_rf.mem_reg[812] ;
-  reg \g_plain_rf.mem_reg[813] ;
-  always @*
-    if (_0040_[13]) \g_plain_rf.mem_reg[813]  = _0041_[13];
-  assign \g_plain_rf.mem [813] = \g_plain_rf.mem_reg[813] ;
-  reg \g_plain_rf.mem_reg[814] ;
-  always @*
-    if (_0040_[14]) \g_plain_rf.mem_reg[814]  = _0041_[14];
-  assign \g_plain_rf.mem [814] = \g_plain_rf.mem_reg[814] ;
-  reg \g_plain_rf.mem_reg[815] ;
-  always @*
-    if (_0040_[15]) \g_plain_rf.mem_reg[815]  = _0041_[15];
-  assign \g_plain_rf.mem [815] = \g_plain_rf.mem_reg[815] ;
-  reg \g_plain_rf.mem_reg[816] ;
-  always @*
-    if (_0040_[16]) \g_plain_rf.mem_reg[816]  = _0041_[16];
-  assign \g_plain_rf.mem [816] = \g_plain_rf.mem_reg[816] ;
-  reg \g_plain_rf.mem_reg[817] ;
-  always @*
-    if (_0040_[17]) \g_plain_rf.mem_reg[817]  = _0041_[17];
-  assign \g_plain_rf.mem [817] = \g_plain_rf.mem_reg[817] ;
-  reg \g_plain_rf.mem_reg[818] ;
-  always @*
-    if (_0040_[18]) \g_plain_rf.mem_reg[818]  = _0041_[18];
-  assign \g_plain_rf.mem [818] = \g_plain_rf.mem_reg[818] ;
-  reg \g_plain_rf.mem_reg[819] ;
-  always @*
-    if (_0040_[19]) \g_plain_rf.mem_reg[819]  = _0041_[19];
-  assign \g_plain_rf.mem [819] = \g_plain_rf.mem_reg[819] ;
-  reg \g_plain_rf.mem_reg[820] ;
-  always @*
-    if (_0040_[20]) \g_plain_rf.mem_reg[820]  = _0041_[20];
-  assign \g_plain_rf.mem [820] = \g_plain_rf.mem_reg[820] ;
-  reg \g_plain_rf.mem_reg[821] ;
-  always @*
-    if (_0040_[21]) \g_plain_rf.mem_reg[821]  = _0041_[21];
-  assign \g_plain_rf.mem [821] = \g_plain_rf.mem_reg[821] ;
-  assign _0044_ = we_a_i && _0043_;
-  reg \g_plain_rf.mem_reg[822] ;
-  always @*
-    if (_0040_[22]) \g_plain_rf.mem_reg[822]  = _0041_[22];
-  assign \g_plain_rf.mem [822] = \g_plain_rf.mem_reg[822] ;
-  reg \g_plain_rf.mem_reg[823] ;
-  always @*
-    if (_0040_[23]) \g_plain_rf.mem_reg[823]  = _0041_[23];
-  assign \g_plain_rf.mem [823] = \g_plain_rf.mem_reg[823] ;
-  reg \g_plain_rf.mem_reg[824] ;
-  always @*
-    if (_0040_[24]) \g_plain_rf.mem_reg[824]  = _0041_[24];
-  assign \g_plain_rf.mem [824] = \g_plain_rf.mem_reg[824] ;
-  reg \g_plain_rf.mem_reg[825] ;
-  always @*
-    if (_0040_[25]) \g_plain_rf.mem_reg[825]  = _0041_[25];
-  assign \g_plain_rf.mem [825] = \g_plain_rf.mem_reg[825] ;
-  reg \g_plain_rf.mem_reg[826] ;
-  always @*
-    if (_0040_[26]) \g_plain_rf.mem_reg[826]  = _0041_[26];
-  assign \g_plain_rf.mem [826] = \g_plain_rf.mem_reg[826] ;
-  reg \g_plain_rf.mem_reg[827] ;
-  always @*
-    if (_0040_[27]) \g_plain_rf.mem_reg[827]  = _0041_[27];
-  assign \g_plain_rf.mem [827] = \g_plain_rf.mem_reg[827] ;
-  reg \g_plain_rf.mem_reg[828] ;
-  always @*
-    if (_0040_[28]) \g_plain_rf.mem_reg[828]  = _0041_[28];
-  assign \g_plain_rf.mem [828] = \g_plain_rf.mem_reg[828] ;
-  reg \g_plain_rf.mem_reg[829] ;
-  always @*
-    if (_0040_[29]) \g_plain_rf.mem_reg[829]  = _0041_[29];
-  assign \g_plain_rf.mem [829] = \g_plain_rf.mem_reg[829] ;
-  reg \g_plain_rf.mem_reg[830] ;
-  always @*
-    if (_0040_[30]) \g_plain_rf.mem_reg[830]  = _0041_[30];
-  assign \g_plain_rf.mem [830] = \g_plain_rf.mem_reg[830] ;
-  reg \g_plain_rf.mem_reg[831] ;
-  always @*
-    if (_0040_[31]) \g_plain_rf.mem_reg[831]  = _0041_[31];
-  assign \g_plain_rf.mem [831] = \g_plain_rf.mem_reg[831] ;
-  reg \g_plain_rf.mem_reg[768] ;
-  always @*
-    if (_0045_[0]) \g_plain_rf.mem_reg[768]  = _0046_[0];
-  assign \g_plain_rf.mem [768] = \g_plain_rf.mem_reg[768] ;
-  reg \g_plain_rf.mem_reg[769] ;
-  always @*
-    if (_0045_[1]) \g_plain_rf.mem_reg[769]  = _0046_[1];
-  assign \g_plain_rf.mem [769] = \g_plain_rf.mem_reg[769] ;
-  reg \g_plain_rf.mem_reg[770] ;
-  always @*
-    if (_0045_[2]) \g_plain_rf.mem_reg[770]  = _0046_[2];
-  assign \g_plain_rf.mem [770] = \g_plain_rf.mem_reg[770] ;
-  reg \g_plain_rf.mem_reg[771] ;
-  always @*
-    if (_0045_[3]) \g_plain_rf.mem_reg[771]  = _0046_[3];
-  assign \g_plain_rf.mem [771] = \g_plain_rf.mem_reg[771] ;
-  reg \g_plain_rf.mem_reg[772] ;
-  always @*
-    if (_0045_[4]) \g_plain_rf.mem_reg[772]  = _0046_[4];
-  assign \g_plain_rf.mem [772] = \g_plain_rf.mem_reg[772] ;
-  reg \g_plain_rf.mem_reg[773] ;
-  always @*
-    if (_0045_[5]) \g_plain_rf.mem_reg[773]  = _0046_[5];
-  assign \g_plain_rf.mem [773] = \g_plain_rf.mem_reg[773] ;
-  assign _0047_ = waddr_a_i == 5'h03;
-  reg \g_plain_rf.mem_reg[774] ;
-  always @*
-    if (_0045_[6]) \g_plain_rf.mem_reg[774]  = _0046_[6];
-  assign \g_plain_rf.mem [774] = \g_plain_rf.mem_reg[774] ;
-  reg \g_plain_rf.mem_reg[775] ;
-  always @*
-    if (_0045_[7]) \g_plain_rf.mem_reg[775]  = _0046_[7];
-  assign \g_plain_rf.mem [775] = \g_plain_rf.mem_reg[775] ;
-  reg \g_plain_rf.mem_reg[776] ;
-  always @*
-    if (_0045_[8]) \g_plain_rf.mem_reg[776]  = _0046_[8];
-  assign \g_plain_rf.mem [776] = \g_plain_rf.mem_reg[776] ;
-  reg \g_plain_rf.mem_reg[777] ;
-  always @*
-    if (_0045_[9]) \g_plain_rf.mem_reg[777]  = _0046_[9];
-  assign \g_plain_rf.mem [777] = \g_plain_rf.mem_reg[777] ;
-  reg \g_plain_rf.mem_reg[778] ;
-  always @*
-    if (_0045_[10]) \g_plain_rf.mem_reg[778]  = _0046_[10];
-  assign \g_plain_rf.mem [778] = \g_plain_rf.mem_reg[778] ;
-  reg \g_plain_rf.mem_reg[779] ;
-  always @*
-    if (_0045_[11]) \g_plain_rf.mem_reg[779]  = _0046_[11];
-  assign \g_plain_rf.mem [779] = \g_plain_rf.mem_reg[779] ;
-  reg \g_plain_rf.mem_reg[780] ;
-  always @*
-    if (_0045_[12]) \g_plain_rf.mem_reg[780]  = _0046_[12];
-  assign \g_plain_rf.mem [780] = \g_plain_rf.mem_reg[780] ;
-  reg \g_plain_rf.mem_reg[781] ;
-  always @*
-    if (_0045_[13]) \g_plain_rf.mem_reg[781]  = _0046_[13];
-  assign \g_plain_rf.mem [781] = \g_plain_rf.mem_reg[781] ;
-  reg \g_plain_rf.mem_reg[782] ;
-  always @*
-    if (_0045_[14]) \g_plain_rf.mem_reg[782]  = _0046_[14];
-  assign \g_plain_rf.mem [782] = \g_plain_rf.mem_reg[782] ;
-  reg \g_plain_rf.mem_reg[783] ;
-  always @*
-    if (_0045_[15]) \g_plain_rf.mem_reg[783]  = _0046_[15];
-  assign \g_plain_rf.mem [783] = \g_plain_rf.mem_reg[783] ;
-  assign _0048_ = we_a_i && _0047_;
-  reg \g_plain_rf.mem_reg[784] ;
-  always @*
-    if (_0045_[16]) \g_plain_rf.mem_reg[784]  = _0046_[16];
-  assign \g_plain_rf.mem [784] = \g_plain_rf.mem_reg[784] ;
-  reg \g_plain_rf.mem_reg[785] ;
-  always @*
-    if (_0045_[17]) \g_plain_rf.mem_reg[785]  = _0046_[17];
-  assign \g_plain_rf.mem [785] = \g_plain_rf.mem_reg[785] ;
-  reg \g_plain_rf.mem_reg[786] ;
-  always @*
-    if (_0045_[18]) \g_plain_rf.mem_reg[786]  = _0046_[18];
-  assign \g_plain_rf.mem [786] = \g_plain_rf.mem_reg[786] ;
-  reg \g_plain_rf.mem_reg[787] ;
-  always @*
-    if (_0045_[19]) \g_plain_rf.mem_reg[787]  = _0046_[19];
-  assign \g_plain_rf.mem [787] = \g_plain_rf.mem_reg[787] ;
-  reg \g_plain_rf.mem_reg[788] ;
-  always @*
-    if (_0045_[20]) \g_plain_rf.mem_reg[788]  = _0046_[20];
-  assign \g_plain_rf.mem [788] = \g_plain_rf.mem_reg[788] ;
-  reg \g_plain_rf.mem_reg[789] ;
-  always @*
-    if (_0045_[21]) \g_plain_rf.mem_reg[789]  = _0046_[21];
-  assign \g_plain_rf.mem [789] = \g_plain_rf.mem_reg[789] ;
-  reg \g_plain_rf.mem_reg[790] ;
-  always @*
-    if (_0045_[22]) \g_plain_rf.mem_reg[790]  = _0046_[22];
-  assign \g_plain_rf.mem [790] = \g_plain_rf.mem_reg[790] ;
-  reg \g_plain_rf.mem_reg[791] ;
-  always @*
-    if (_0045_[23]) \g_plain_rf.mem_reg[791]  = _0046_[23];
-  assign \g_plain_rf.mem [791] = \g_plain_rf.mem_reg[791] ;
-  reg \g_plain_rf.mem_reg[792] ;
-  always @*
-    if (_0045_[24]) \g_plain_rf.mem_reg[792]  = _0046_[24];
-  assign \g_plain_rf.mem [792] = \g_plain_rf.mem_reg[792] ;
-  reg \g_plain_rf.mem_reg[793] ;
-  always @*
-    if (_0045_[25]) \g_plain_rf.mem_reg[793]  = _0046_[25];
-  assign \g_plain_rf.mem [793] = \g_plain_rf.mem_reg[793] ;
-  reg \g_plain_rf.mem_reg[794] ;
-  always @*
-    if (_0045_[26]) \g_plain_rf.mem_reg[794]  = _0046_[26];
-  assign \g_plain_rf.mem [794] = \g_plain_rf.mem_reg[794] ;
-  reg \g_plain_rf.mem_reg[795] ;
-  always @*
-    if (_0045_[27]) \g_plain_rf.mem_reg[795]  = _0046_[27];
-  assign \g_plain_rf.mem [795] = \g_plain_rf.mem_reg[795] ;
-  reg \g_plain_rf.mem_reg[796] ;
-  always @*
-    if (_0045_[28]) \g_plain_rf.mem_reg[796]  = _0046_[28];
-  assign \g_plain_rf.mem [796] = \g_plain_rf.mem_reg[796] ;
-  reg \g_plain_rf.mem_reg[797] ;
-  always @*
-    if (_0045_[29]) \g_plain_rf.mem_reg[797]  = _0046_[29];
-  assign \g_plain_rf.mem [797] = \g_plain_rf.mem_reg[797] ;
-  reg \g_plain_rf.mem_reg[798] ;
-  always @*
-    if (_0045_[30]) \g_plain_rf.mem_reg[798]  = _0046_[30];
-  assign \g_plain_rf.mem [798] = \g_plain_rf.mem_reg[798] ;
-  reg \g_plain_rf.mem_reg[799] ;
-  always @*
-    if (_0045_[31]) \g_plain_rf.mem_reg[799]  = _0046_[31];
-  assign \g_plain_rf.mem [799] = \g_plain_rf.mem_reg[799] ;
-  assign _0051_ = waddr_a_i == 5'h04;
-  reg \g_plain_rf.mem_reg[736] ;
-  always @*
-    if (_0049_[0]) \g_plain_rf.mem_reg[736]  = _0050_[0];
-  assign \g_plain_rf.mem [736] = \g_plain_rf.mem_reg[736] ;
-  reg \g_plain_rf.mem_reg[737] ;
-  always @*
-    if (_0049_[1]) \g_plain_rf.mem_reg[737]  = _0050_[1];
-  assign \g_plain_rf.mem [737] = \g_plain_rf.mem_reg[737] ;
-  reg \g_plain_rf.mem_reg[738] ;
-  always @*
-    if (_0049_[2]) \g_plain_rf.mem_reg[738]  = _0050_[2];
-  assign \g_plain_rf.mem [738] = \g_plain_rf.mem_reg[738] ;
-  reg \g_plain_rf.mem_reg[739] ;
-  always @*
-    if (_0049_[3]) \g_plain_rf.mem_reg[739]  = _0050_[3];
-  assign \g_plain_rf.mem [739] = \g_plain_rf.mem_reg[739] ;
-  reg \g_plain_rf.mem_reg[740] ;
-  always @*
-    if (_0049_[4]) \g_plain_rf.mem_reg[740]  = _0050_[4];
-  assign \g_plain_rf.mem [740] = \g_plain_rf.mem_reg[740] ;
-  reg \g_plain_rf.mem_reg[741] ;
-  always @*
-    if (_0049_[5]) \g_plain_rf.mem_reg[741]  = _0050_[5];
-  assign \g_plain_rf.mem [741] = \g_plain_rf.mem_reg[741] ;
-  reg \g_plain_rf.mem_reg[742] ;
-  always @*
-    if (_0049_[6]) \g_plain_rf.mem_reg[742]  = _0050_[6];
-  assign \g_plain_rf.mem [742] = \g_plain_rf.mem_reg[742] ;
-  reg \g_plain_rf.mem_reg[743] ;
-  always @*
-    if (_0049_[7]) \g_plain_rf.mem_reg[743]  = _0050_[7];
-  assign \g_plain_rf.mem [743] = \g_plain_rf.mem_reg[743] ;
-  reg \g_plain_rf.mem_reg[744] ;
-  always @*
-    if (_0049_[8]) \g_plain_rf.mem_reg[744]  = _0050_[8];
-  assign \g_plain_rf.mem [744] = \g_plain_rf.mem_reg[744] ;
-  reg \g_plain_rf.mem_reg[745] ;
-  always @*
-    if (_0049_[9]) \g_plain_rf.mem_reg[745]  = _0050_[9];
-  assign \g_plain_rf.mem [745] = \g_plain_rf.mem_reg[745] ;
-  assign _0052_ = we_a_i && _0051_;
-  reg \g_plain_rf.mem_reg[746] ;
-  always @*
-    if (_0049_[10]) \g_plain_rf.mem_reg[746]  = _0050_[10];
-  assign \g_plain_rf.mem [746] = \g_plain_rf.mem_reg[746] ;
-  reg \g_plain_rf.mem_reg[747] ;
-  always @*
-    if (_0049_[11]) \g_plain_rf.mem_reg[747]  = _0050_[11];
-  assign \g_plain_rf.mem [747] = \g_plain_rf.mem_reg[747] ;
-  reg \g_plain_rf.mem_reg[748] ;
-  always @*
-    if (_0049_[12]) \g_plain_rf.mem_reg[748]  = _0050_[12];
-  assign \g_plain_rf.mem [748] = \g_plain_rf.mem_reg[748] ;
-  reg \g_plain_rf.mem_reg[749] ;
-  always @*
-    if (_0049_[13]) \g_plain_rf.mem_reg[749]  = _0050_[13];
-  assign \g_plain_rf.mem [749] = \g_plain_rf.mem_reg[749] ;
-  reg \g_plain_rf.mem_reg[750] ;
-  always @*
-    if (_0049_[14]) \g_plain_rf.mem_reg[750]  = _0050_[14];
-  assign \g_plain_rf.mem [750] = \g_plain_rf.mem_reg[750] ;
-  reg \g_plain_rf.mem_reg[751] ;
-  always @*
-    if (_0049_[15]) \g_plain_rf.mem_reg[751]  = _0050_[15];
-  assign \g_plain_rf.mem [751] = \g_plain_rf.mem_reg[751] ;
-  reg \g_plain_rf.mem_reg[752] ;
-  always @*
-    if (_0049_[16]) \g_plain_rf.mem_reg[752]  = _0050_[16];
-  assign \g_plain_rf.mem [752] = \g_plain_rf.mem_reg[752] ;
-  reg \g_plain_rf.mem_reg[753] ;
-  always @*
-    if (_0049_[17]) \g_plain_rf.mem_reg[753]  = _0050_[17];
-  assign \g_plain_rf.mem [753] = \g_plain_rf.mem_reg[753] ;
-  reg \g_plain_rf.mem_reg[754] ;
-  always @*
-    if (_0049_[18]) \g_plain_rf.mem_reg[754]  = _0050_[18];
-  assign \g_plain_rf.mem [754] = \g_plain_rf.mem_reg[754] ;
-  reg \g_plain_rf.mem_reg[755] ;
-  always @*
-    if (_0049_[19]) \g_plain_rf.mem_reg[755]  = _0050_[19];
-  assign \g_plain_rf.mem [755] = \g_plain_rf.mem_reg[755] ;
-  assign _0066_ = $signed(_0053_) >= $signed(6'h20);
-  reg \g_plain_rf.mem_reg[756] ;
-  always @*
-    if (_0049_[20]) \g_plain_rf.mem_reg[756]  = _0050_[20];
-  assign \g_plain_rf.mem [756] = \g_plain_rf.mem_reg[756] ;
-  reg \g_plain_rf.mem_reg[757] ;
-  always @*
-    if (_0049_[21]) \g_plain_rf.mem_reg[757]  = _0050_[21];
-  assign \g_plain_rf.mem [757] = \g_plain_rf.mem_reg[757] ;
-  reg \g_plain_rf.mem_reg[758] ;
-  always @*
-    if (_0049_[22]) \g_plain_rf.mem_reg[758]  = _0050_[22];
-  assign \g_plain_rf.mem [758] = \g_plain_rf.mem_reg[758] ;
-  reg \g_plain_rf.mem_reg[759] ;
-  always @*
-    if (_0049_[23]) \g_plain_rf.mem_reg[759]  = _0050_[23];
-  assign \g_plain_rf.mem [759] = \g_plain_rf.mem_reg[759] ;
-  reg \g_plain_rf.mem_reg[760] ;
-  always @*
-    if (_0049_[24]) \g_plain_rf.mem_reg[760]  = _0050_[24];
-  assign \g_plain_rf.mem [760] = \g_plain_rf.mem_reg[760] ;
-  reg \g_plain_rf.mem_reg[761] ;
-  always @*
-    if (_0049_[25]) \g_plain_rf.mem_reg[761]  = _0050_[25];
-  assign \g_plain_rf.mem [761] = \g_plain_rf.mem_reg[761] ;
-  reg \g_plain_rf.mem_reg[762] ;
-  always @*
-    if (_0049_[26]) \g_plain_rf.mem_reg[762]  = _0050_[26];
-  assign \g_plain_rf.mem [762] = \g_plain_rf.mem_reg[762] ;
-  reg \g_plain_rf.mem_reg[763] ;
-  always @*
-    if (_0049_[27]) \g_plain_rf.mem_reg[763]  = _0050_[27];
-  assign \g_plain_rf.mem [763] = \g_plain_rf.mem_reg[763] ;
-  reg \g_plain_rf.mem_reg[764] ;
-  always @*
-    if (_0049_[28]) \g_plain_rf.mem_reg[764]  = _0050_[28];
-  assign \g_plain_rf.mem [764] = \g_plain_rf.mem_reg[764] ;
-  reg \g_plain_rf.mem_reg[765] ;
-  always @*
-    if (_0049_[29]) \g_plain_rf.mem_reg[765]  = _0050_[29];
-  assign \g_plain_rf.mem [765] = \g_plain_rf.mem_reg[765] ;
-  assign _0056_ = waddr_a_i == 5'h05;
-  reg \g_plain_rf.mem_reg[766] ;
-  always @*
-    if (_0049_[30]) \g_plain_rf.mem_reg[766]  = _0050_[30];
-  assign \g_plain_rf.mem [766] = \g_plain_rf.mem_reg[766] ;
-  reg \g_plain_rf.mem_reg[767] ;
-  always @*
-    if (_0049_[31]) \g_plain_rf.mem_reg[767]  = _0050_[31];
-  assign \g_plain_rf.mem [767] = \g_plain_rf.mem_reg[767] ;
-  reg \g_plain_rf.mem_reg[704] ;
-  always @*
-    if (_0054_[0]) \g_plain_rf.mem_reg[704]  = _0055_[0];
-  assign \g_plain_rf.mem [704] = \g_plain_rf.mem_reg[704] ;
-  reg \g_plain_rf.mem_reg[705] ;
-  always @*
-    if (_0054_[1]) \g_plain_rf.mem_reg[705]  = _0055_[1];
-  assign \g_plain_rf.mem [705] = \g_plain_rf.mem_reg[705] ;
-  reg \g_plain_rf.mem_reg[706] ;
-  always @*
-    if (_0054_[2]) \g_plain_rf.mem_reg[706]  = _0055_[2];
-  assign \g_plain_rf.mem [706] = \g_plain_rf.mem_reg[706] ;
-  reg \g_plain_rf.mem_reg[707] ;
-  always @*
-    if (_0054_[3]) \g_plain_rf.mem_reg[707]  = _0055_[3];
-  assign \g_plain_rf.mem [707] = \g_plain_rf.mem_reg[707] ;
-  assign _0057_ = we_a_i && _0056_;
-  reg \g_plain_rf.mem_reg[708] ;
-  always @*
-    if (_0054_[4]) \g_plain_rf.mem_reg[708]  = _0055_[4];
-  assign \g_plain_rf.mem [708] = \g_plain_rf.mem_reg[708] ;
-  reg \g_plain_rf.mem_reg[709] ;
-  always @*
-    if (_0054_[5]) \g_plain_rf.mem_reg[709]  = _0055_[5];
-  assign \g_plain_rf.mem [709] = \g_plain_rf.mem_reg[709] ;
-  reg \g_plain_rf.mem_reg[710] ;
-  always @*
-    if (_0054_[6]) \g_plain_rf.mem_reg[710]  = _0055_[6];
-  assign \g_plain_rf.mem [710] = \g_plain_rf.mem_reg[710] ;
-  reg \g_plain_rf.mem_reg[711] ;
-  always @*
-    if (_0054_[7]) \g_plain_rf.mem_reg[711]  = _0055_[7];
-  assign \g_plain_rf.mem [711] = \g_plain_rf.mem_reg[711] ;
-  reg \g_plain_rf.mem_reg[712] ;
-  always @*
-    if (_0054_[8]) \g_plain_rf.mem_reg[712]  = _0055_[8];
-  assign \g_plain_rf.mem [712] = \g_plain_rf.mem_reg[712] ;
-  reg \g_plain_rf.mem_reg[713] ;
-  always @*
-    if (_0054_[9]) \g_plain_rf.mem_reg[713]  = _0055_[9];
-  assign \g_plain_rf.mem [713] = \g_plain_rf.mem_reg[713] ;
-  reg \g_plain_rf.mem_reg[714] ;
-  always @*
-    if (_0054_[10]) \g_plain_rf.mem_reg[714]  = _0055_[10];
-  assign \g_plain_rf.mem [714] = \g_plain_rf.mem_reg[714] ;
-  reg \g_plain_rf.mem_reg[715] ;
-  always @*
-    if (_0054_[11]) \g_plain_rf.mem_reg[715]  = _0055_[11];
-  assign \g_plain_rf.mem [715] = \g_plain_rf.mem_reg[715] ;
-  reg \g_plain_rf.mem_reg[716] ;
-  always @*
-    if (_0054_[12]) \g_plain_rf.mem_reg[716]  = _0055_[12];
-  assign \g_plain_rf.mem [716] = \g_plain_rf.mem_reg[716] ;
-  reg \g_plain_rf.mem_reg[717] ;
-  always @*
-    if (_0054_[13]) \g_plain_rf.mem_reg[717]  = _0055_[13];
-  assign \g_plain_rf.mem [717] = \g_plain_rf.mem_reg[717] ;
-  reg \g_plain_rf.mem_reg[718] ;
-  always @*
-    if (_0054_[14]) \g_plain_rf.mem_reg[718]  = _0055_[14];
-  assign \g_plain_rf.mem [718] = \g_plain_rf.mem_reg[718] ;
-  reg \g_plain_rf.mem_reg[719] ;
-  always @*
-    if (_0054_[15]) \g_plain_rf.mem_reg[719]  = _0055_[15];
-  assign \g_plain_rf.mem [719] = \g_plain_rf.mem_reg[719] ;
-  reg \g_plain_rf.mem_reg[720] ;
-  always @*
-    if (_0054_[16]) \g_plain_rf.mem_reg[720]  = _0055_[16];
-  assign \g_plain_rf.mem [720] = \g_plain_rf.mem_reg[720] ;
-  reg \g_plain_rf.mem_reg[721] ;
-  always @*
-    if (_0054_[17]) \g_plain_rf.mem_reg[721]  = _0055_[17];
-  assign \g_plain_rf.mem [721] = \g_plain_rf.mem_reg[721] ;
-  reg \g_plain_rf.mem_reg[722] ;
-  always @*
-    if (_0054_[18]) \g_plain_rf.mem_reg[722]  = _0055_[18];
-  assign \g_plain_rf.mem [722] = \g_plain_rf.mem_reg[722] ;
-  reg \g_plain_rf.mem_reg[723] ;
-  always @*
-    if (_0054_[19]) \g_plain_rf.mem_reg[723]  = _0055_[19];
-  assign \g_plain_rf.mem [723] = \g_plain_rf.mem_reg[723] ;
-  reg \g_plain_rf.mem_reg[724] ;
-  always @*
-    if (_0054_[20]) \g_plain_rf.mem_reg[724]  = _0055_[20];
-  assign \g_plain_rf.mem [724] = \g_plain_rf.mem_reg[724] ;
-  reg \g_plain_rf.mem_reg[725] ;
-  always @*
-    if (_0054_[21]) \g_plain_rf.mem_reg[725]  = _0055_[21];
-  assign \g_plain_rf.mem [725] = \g_plain_rf.mem_reg[725] ;
-  reg \g_plain_rf.mem_reg[726] ;
-  always @*
-    if (_0054_[22]) \g_plain_rf.mem_reg[726]  = _0055_[22];
-  assign \g_plain_rf.mem [726] = \g_plain_rf.mem_reg[726] ;
-  reg \g_plain_rf.mem_reg[727] ;
-  always @*
-    if (_0054_[23]) \g_plain_rf.mem_reg[727]  = _0055_[23];
-  assign \g_plain_rf.mem [727] = \g_plain_rf.mem_reg[727] ;
-  assign _0058_ = waddr_a_i == 5'h06;
-  reg \g_plain_rf.mem_reg[728] ;
-  always @*
-    if (_0054_[24]) \g_plain_rf.mem_reg[728]  = _0055_[24];
-  assign \g_plain_rf.mem [728] = \g_plain_rf.mem_reg[728] ;
-  reg \g_plain_rf.mem_reg[729] ;
-  always @*
-    if (_0054_[25]) \g_plain_rf.mem_reg[729]  = _0055_[25];
-  assign \g_plain_rf.mem [729] = \g_plain_rf.mem_reg[729] ;
-  reg \g_plain_rf.mem_reg[730] ;
-  always @*
-    if (_0054_[26]) \g_plain_rf.mem_reg[730]  = _0055_[26];
-  assign \g_plain_rf.mem [730] = \g_plain_rf.mem_reg[730] ;
-  reg \g_plain_rf.mem_reg[731] ;
-  always @*
-    if (_0054_[27]) \g_plain_rf.mem_reg[731]  = _0055_[27];
-  assign \g_plain_rf.mem [731] = \g_plain_rf.mem_reg[731] ;
-  reg \g_plain_rf.mem_reg[732] ;
-  always @*
-    if (_0054_[28]) \g_plain_rf.mem_reg[732]  = _0055_[28];
-  assign \g_plain_rf.mem [732] = \g_plain_rf.mem_reg[732] ;
-  reg \g_plain_rf.mem_reg[733] ;
-  always @*
-    if (_0054_[29]) \g_plain_rf.mem_reg[733]  = _0055_[29];
-  assign \g_plain_rf.mem [733] = \g_plain_rf.mem_reg[733] ;
-  reg \g_plain_rf.mem_reg[734] ;
-  always @*
-    if (_0054_[30]) \g_plain_rf.mem_reg[734]  = _0055_[30];
-  assign \g_plain_rf.mem [734] = \g_plain_rf.mem_reg[734] ;
-  reg \g_plain_rf.mem_reg[735] ;
-  always @*
-    if (_0054_[31]) \g_plain_rf.mem_reg[735]  = _0055_[31];
-  assign \g_plain_rf.mem [735] = \g_plain_rf.mem_reg[735] ;
-  assign _0061_ = we_a_i && _0058_;
-  reg \g_plain_rf.mem_reg[672] ;
-  always @*
-    if (_0059_[0]) \g_plain_rf.mem_reg[672]  = _0060_[0];
-  assign \g_plain_rf.mem [672] = \g_plain_rf.mem_reg[672] ;
-  reg \g_plain_rf.mem_reg[673] ;
-  always @*
-    if (_0059_[1]) \g_plain_rf.mem_reg[673]  = _0060_[1];
-  assign \g_plain_rf.mem [673] = \g_plain_rf.mem_reg[673] ;
-  reg \g_plain_rf.mem_reg[674] ;
-  always @*
-    if (_0059_[2]) \g_plain_rf.mem_reg[674]  = _0060_[2];
-  assign \g_plain_rf.mem [674] = \g_plain_rf.mem_reg[674] ;
-  reg \g_plain_rf.mem_reg[675] ;
-  always @*
-    if (_0059_[3]) \g_plain_rf.mem_reg[675]  = _0060_[3];
-  assign \g_plain_rf.mem [675] = \g_plain_rf.mem_reg[675] ;
-  reg \g_plain_rf.mem_reg[676] ;
-  always @*
-    if (_0059_[4]) \g_plain_rf.mem_reg[676]  = _0060_[4];
-  assign \g_plain_rf.mem [676] = \g_plain_rf.mem_reg[676] ;
-  reg \g_plain_rf.mem_reg[677] ;
-  always @*
-    if (_0059_[5]) \g_plain_rf.mem_reg[677]  = _0060_[5];
-  assign \g_plain_rf.mem [677] = \g_plain_rf.mem_reg[677] ;
-  reg \g_plain_rf.mem_reg[678] ;
-  always @*
-    if (_0059_[6]) \g_plain_rf.mem_reg[678]  = _0060_[6];
-  assign \g_plain_rf.mem [678] = \g_plain_rf.mem_reg[678] ;
-  reg \g_plain_rf.mem_reg[679] ;
-  always @*
-    if (_0059_[7]) \g_plain_rf.mem_reg[679]  = _0060_[7];
-  assign \g_plain_rf.mem [679] = \g_plain_rf.mem_reg[679] ;
-  reg \g_plain_rf.mem_reg[680] ;
-  always @*
-    if (_0059_[8]) \g_plain_rf.mem_reg[680]  = _0060_[8];
-  assign \g_plain_rf.mem [680] = \g_plain_rf.mem_reg[680] ;
-  reg \g_plain_rf.mem_reg[681] ;
-  always @*
-    if (_0059_[9]) \g_plain_rf.mem_reg[681]  = _0060_[9];
-  assign \g_plain_rf.mem [681] = \g_plain_rf.mem_reg[681] ;
-  reg \g_plain_rf.mem_reg[682] ;
-  always @*
-    if (_0059_[10]) \g_plain_rf.mem_reg[682]  = _0060_[10];
-  assign \g_plain_rf.mem [682] = \g_plain_rf.mem_reg[682] ;
-  reg \g_plain_rf.mem_reg[683] ;
-  always @*
-    if (_0059_[11]) \g_plain_rf.mem_reg[683]  = _0060_[11];
-  assign \g_plain_rf.mem [683] = \g_plain_rf.mem_reg[683] ;
-  reg \g_plain_rf.mem_reg[684] ;
-  always @*
-    if (_0059_[12]) \g_plain_rf.mem_reg[684]  = _0060_[12];
-  assign \g_plain_rf.mem [684] = \g_plain_rf.mem_reg[684] ;
-  reg \g_plain_rf.mem_reg[685] ;
-  always @*
-    if (_0059_[13]) \g_plain_rf.mem_reg[685]  = _0060_[13];
-  assign \g_plain_rf.mem [685] = \g_plain_rf.mem_reg[685] ;
-  reg \g_plain_rf.mem_reg[686] ;
-  always @*
-    if (_0059_[14]) \g_plain_rf.mem_reg[686]  = _0060_[14];
-  assign \g_plain_rf.mem [686] = \g_plain_rf.mem_reg[686] ;
-  reg \g_plain_rf.mem_reg[687] ;
-  always @*
-    if (_0059_[15]) \g_plain_rf.mem_reg[687]  = _0060_[15];
-  assign \g_plain_rf.mem [687] = \g_plain_rf.mem_reg[687] ;
-  reg \g_plain_rf.mem_reg[688] ;
-  always @*
-    if (_0059_[16]) \g_plain_rf.mem_reg[688]  = _0060_[16];
-  assign \g_plain_rf.mem [688] = \g_plain_rf.mem_reg[688] ;
-  reg \g_plain_rf.mem_reg[689] ;
-  always @*
-    if (_0059_[17]) \g_plain_rf.mem_reg[689]  = _0060_[17];
-  assign \g_plain_rf.mem [689] = \g_plain_rf.mem_reg[689] ;
-  assign _0062_ = waddr_a_i == 5'h07;
-  reg \g_plain_rf.mem_reg[690] ;
-  always @*
-    if (_0059_[18]) \g_plain_rf.mem_reg[690]  = _0060_[18];
-  assign \g_plain_rf.mem [690] = \g_plain_rf.mem_reg[690] ;
-  reg \g_plain_rf.mem_reg[691] ;
-  always @*
-    if (_0059_[19]) \g_plain_rf.mem_reg[691]  = _0060_[19];
-  assign \g_plain_rf.mem [691] = \g_plain_rf.mem_reg[691] ;
-  reg \g_plain_rf.mem_reg[692] ;
-  always @*
-    if (_0059_[20]) \g_plain_rf.mem_reg[692]  = _0060_[20];
-  assign \g_plain_rf.mem [692] = \g_plain_rf.mem_reg[692] ;
-  reg \g_plain_rf.mem_reg[693] ;
-  always @*
-    if (_0059_[21]) \g_plain_rf.mem_reg[693]  = _0060_[21];
-  assign \g_plain_rf.mem [693] = \g_plain_rf.mem_reg[693] ;
-  reg \g_plain_rf.mem_reg[694] ;
-  always @*
-    if (_0059_[22]) \g_plain_rf.mem_reg[694]  = _0060_[22];
-  assign \g_plain_rf.mem [694] = \g_plain_rf.mem_reg[694] ;
-  reg \g_plain_rf.mem_reg[695] ;
-  always @*
-    if (_0059_[23]) \g_plain_rf.mem_reg[695]  = _0060_[23];
-  assign \g_plain_rf.mem [695] = \g_plain_rf.mem_reg[695] ;
-  reg \g_plain_rf.mem_reg[696] ;
-  always @*
-    if (_0059_[24]) \g_plain_rf.mem_reg[696]  = _0060_[24];
-  assign \g_plain_rf.mem [696] = \g_plain_rf.mem_reg[696] ;
-  reg \g_plain_rf.mem_reg[697] ;
-  always @*
-    if (_0059_[25]) \g_plain_rf.mem_reg[697]  = _0060_[25];
-  assign \g_plain_rf.mem [697] = \g_plain_rf.mem_reg[697] ;
-  reg \g_plain_rf.mem_reg[698] ;
-  always @*
-    if (_0059_[26]) \g_plain_rf.mem_reg[698]  = _0060_[26];
-  assign \g_plain_rf.mem [698] = \g_plain_rf.mem_reg[698] ;
-  reg \g_plain_rf.mem_reg[699] ;
-  always @*
-    if (_0059_[27]) \g_plain_rf.mem_reg[699]  = _0060_[27];
-  assign \g_plain_rf.mem [699] = \g_plain_rf.mem_reg[699] ;
-  assign _0065_ = we_a_i && _0062_;
-  reg \g_plain_rf.mem_reg[700] ;
-  always @*
-    if (_0059_[28]) \g_plain_rf.mem_reg[700]  = _0060_[28];
-  assign \g_plain_rf.mem [700] = \g_plain_rf.mem_reg[700] ;
-  reg \g_plain_rf.mem_reg[701] ;
-  always @*
-    if (_0059_[29]) \g_plain_rf.mem_reg[701]  = _0060_[29];
-  assign \g_plain_rf.mem [701] = \g_plain_rf.mem_reg[701] ;
-  reg \g_plain_rf.mem_reg[702] ;
-  always @*
-    if (_0059_[30]) \g_plain_rf.mem_reg[702]  = _0060_[30];
-  assign \g_plain_rf.mem [702] = \g_plain_rf.mem_reg[702] ;
-  reg \g_plain_rf.mem_reg[703] ;
-  always @*
-    if (_0059_[31]) \g_plain_rf.mem_reg[703]  = _0060_[31];
-  assign \g_plain_rf.mem [703] = \g_plain_rf.mem_reg[703] ;
-  reg \g_plain_rf.mem_reg[640] ;
-  always @*
-    if (_0063_[0]) \g_plain_rf.mem_reg[640]  = _0064_[0];
-  assign \g_plain_rf.mem [640] = \g_plain_rf.mem_reg[640] ;
-  reg \g_plain_rf.mem_reg[641] ;
-  always @*
-    if (_0063_[1]) \g_plain_rf.mem_reg[641]  = _0064_[1];
-  assign \g_plain_rf.mem [641] = \g_plain_rf.mem_reg[641] ;
-  reg \g_plain_rf.mem_reg[642] ;
-  always @*
-    if (_0063_[2]) \g_plain_rf.mem_reg[642]  = _0064_[2];
-  assign \g_plain_rf.mem [642] = \g_plain_rf.mem_reg[642] ;
-  reg \g_plain_rf.mem_reg[643] ;
-  always @*
-    if (_0063_[3]) \g_plain_rf.mem_reg[643]  = _0064_[3];
-  assign \g_plain_rf.mem [643] = \g_plain_rf.mem_reg[643] ;
-  reg \g_plain_rf.mem_reg[644] ;
-  always @*
-    if (_0063_[4]) \g_plain_rf.mem_reg[644]  = _0064_[4];
-  assign \g_plain_rf.mem [644] = \g_plain_rf.mem_reg[644] ;
-  reg \g_plain_rf.mem_reg[645] ;
-  always @*
-    if (_0063_[5]) \g_plain_rf.mem_reg[645]  = _0064_[5];
-  assign \g_plain_rf.mem [645] = \g_plain_rf.mem_reg[645] ;
-  reg \g_plain_rf.mem_reg[646] ;
-  always @*
-    if (_0063_[6]) \g_plain_rf.mem_reg[646]  = _0064_[6];
-  assign \g_plain_rf.mem [646] = \g_plain_rf.mem_reg[646] ;
-  reg \g_plain_rf.mem_reg[647] ;
-  always @*
-    if (_0063_[7]) \g_plain_rf.mem_reg[647]  = _0064_[7];
-  assign \g_plain_rf.mem [647] = \g_plain_rf.mem_reg[647] ;
-  reg \g_plain_rf.mem_reg[648] ;
-  always @*
-    if (_0063_[8]) \g_plain_rf.mem_reg[648]  = _0064_[8];
-  assign \g_plain_rf.mem [648] = \g_plain_rf.mem_reg[648] ;
-  reg \g_plain_rf.mem_reg[649] ;
-  always @*
-    if (_0063_[9]) \g_plain_rf.mem_reg[649]  = _0064_[9];
-  assign \g_plain_rf.mem [649] = \g_plain_rf.mem_reg[649] ;
-  reg \g_plain_rf.mem_reg[650] ;
-  always @*
-    if (_0063_[10]) \g_plain_rf.mem_reg[650]  = _0064_[10];
-  assign \g_plain_rf.mem [650] = \g_plain_rf.mem_reg[650] ;
-  reg \g_plain_rf.mem_reg[651] ;
-  always @*
-    if (_0063_[11]) \g_plain_rf.mem_reg[651]  = _0064_[11];
-  assign \g_plain_rf.mem [651] = \g_plain_rf.mem_reg[651] ;
-  assign _0067_ = waddr_a_i == 5'h08;
-  reg \g_plain_rf.mem_reg[652] ;
-  always @*
-    if (_0063_[12]) \g_plain_rf.mem_reg[652]  = _0064_[12];
-  assign \g_plain_rf.mem [652] = \g_plain_rf.mem_reg[652] ;
-  reg \g_plain_rf.mem_reg[653] ;
-  always @*
-    if (_0063_[13]) \g_plain_rf.mem_reg[653]  = _0064_[13];
-  assign \g_plain_rf.mem [653] = \g_plain_rf.mem_reg[653] ;
-  reg \g_plain_rf.mem_reg[654] ;
-  always @*
-    if (_0063_[14]) \g_plain_rf.mem_reg[654]  = _0064_[14];
-  assign \g_plain_rf.mem [654] = \g_plain_rf.mem_reg[654] ;
-  reg \g_plain_rf.mem_reg[655] ;
-  always @*
-    if (_0063_[15]) \g_plain_rf.mem_reg[655]  = _0064_[15];
-  assign \g_plain_rf.mem [655] = \g_plain_rf.mem_reg[655] ;
-  reg \g_plain_rf.mem_reg[656] ;
-  always @*
-    if (_0063_[16]) \g_plain_rf.mem_reg[656]  = _0064_[16];
-  assign \g_plain_rf.mem [656] = \g_plain_rf.mem_reg[656] ;
-  reg \g_plain_rf.mem_reg[657] ;
-  always @*
-    if (_0063_[17]) \g_plain_rf.mem_reg[657]  = _0064_[17];
-  assign \g_plain_rf.mem [657] = \g_plain_rf.mem_reg[657] ;
-  reg \g_plain_rf.mem_reg[658] ;
-  always @*
-    if (_0063_[18]) \g_plain_rf.mem_reg[658]  = _0064_[18];
-  assign \g_plain_rf.mem [658] = \g_plain_rf.mem_reg[658] ;
-  reg \g_plain_rf.mem_reg[659] ;
-  always @*
-    if (_0063_[19]) \g_plain_rf.mem_reg[659]  = _0064_[19];
-  assign \g_plain_rf.mem [659] = \g_plain_rf.mem_reg[659] ;
-  reg \g_plain_rf.mem_reg[660] ;
-  always @*
-    if (_0063_[20]) \g_plain_rf.mem_reg[660]  = _0064_[20];
-  assign \g_plain_rf.mem [660] = \g_plain_rf.mem_reg[660] ;
-  reg \g_plain_rf.mem_reg[661] ;
-  always @*
-    if (_0063_[21]) \g_plain_rf.mem_reg[661]  = _0064_[21];
-  assign \g_plain_rf.mem [661] = \g_plain_rf.mem_reg[661] ;
-  assign _0068_ = we_a_i && _0067_;
-  reg \g_plain_rf.mem_reg[662] ;
-  always @*
-    if (_0063_[22]) \g_plain_rf.mem_reg[662]  = _0064_[22];
-  assign \g_plain_rf.mem [662] = \g_plain_rf.mem_reg[662] ;
-  reg \g_plain_rf.mem_reg[663] ;
-  always @*
-    if (_0063_[23]) \g_plain_rf.mem_reg[663]  = _0064_[23];
-  assign \g_plain_rf.mem [663] = \g_plain_rf.mem_reg[663] ;
-  reg \g_plain_rf.mem_reg[664] ;
-  always @*
-    if (_0063_[24]) \g_plain_rf.mem_reg[664]  = _0064_[24];
-  assign \g_plain_rf.mem [664] = \g_plain_rf.mem_reg[664] ;
-  reg \g_plain_rf.mem_reg[665] ;
-  always @*
-    if (_0063_[25]) \g_plain_rf.mem_reg[665]  = _0064_[25];
-  assign \g_plain_rf.mem [665] = \g_plain_rf.mem_reg[665] ;
-  reg \g_plain_rf.mem_reg[666] ;
-  always @*
-    if (_0063_[26]) \g_plain_rf.mem_reg[666]  = _0064_[26];
-  assign \g_plain_rf.mem [666] = \g_plain_rf.mem_reg[666] ;
-  reg \g_plain_rf.mem_reg[667] ;
-  always @*
-    if (_0063_[27]) \g_plain_rf.mem_reg[667]  = _0064_[27];
-  assign \g_plain_rf.mem [667] = \g_plain_rf.mem_reg[667] ;
-  reg \g_plain_rf.mem_reg[668] ;
-  always @*
-    if (_0063_[28]) \g_plain_rf.mem_reg[668]  = _0064_[28];
-  assign \g_plain_rf.mem [668] = \g_plain_rf.mem_reg[668] ;
-  reg \g_plain_rf.mem_reg[669] ;
-  always @*
-    if (_0063_[29]) \g_plain_rf.mem_reg[669]  = _0064_[29];
-  assign \g_plain_rf.mem [669] = \g_plain_rf.mem_reg[669] ;
-  reg \g_plain_rf.mem_reg[670] ;
-  always @*
-    if (_0063_[30]) \g_plain_rf.mem_reg[670]  = _0064_[30];
-  assign \g_plain_rf.mem [670] = \g_plain_rf.mem_reg[670] ;
-  reg \g_plain_rf.mem_reg[671] ;
-  always @*
-    if (_0063_[31]) \g_plain_rf.mem_reg[671]  = _0064_[31];
-  assign \g_plain_rf.mem [671] = \g_plain_rf.mem_reg[671] ;
-  reg \g_plain_rf.mem_reg[608] ;
-  always @*
-    if (_0069_[0]) \g_plain_rf.mem_reg[608]  = _0070_[0];
-  assign \g_plain_rf.mem [608] = \g_plain_rf.mem_reg[608] ;
-  reg \g_plain_rf.mem_reg[609] ;
-  always @*
-    if (_0069_[1]) \g_plain_rf.mem_reg[609]  = _0070_[1];
-  assign \g_plain_rf.mem [609] = \g_plain_rf.mem_reg[609] ;
-  reg \g_plain_rf.mem_reg[610] ;
-  always @*
-    if (_0069_[2]) \g_plain_rf.mem_reg[610]  = _0070_[2];
-  assign \g_plain_rf.mem [610] = \g_plain_rf.mem_reg[610] ;
-  reg \g_plain_rf.mem_reg[611] ;
-  always @*
-    if (_0069_[3]) \g_plain_rf.mem_reg[611]  = _0070_[3];
-  assign \g_plain_rf.mem [611] = \g_plain_rf.mem_reg[611] ;
-  reg \g_plain_rf.mem_reg[612] ;
-  always @*
-    if (_0069_[4]) \g_plain_rf.mem_reg[612]  = _0070_[4];
-  assign \g_plain_rf.mem [612] = \g_plain_rf.mem_reg[612] ;
-  reg \g_plain_rf.mem_reg[613] ;
-  always @*
-    if (_0069_[5]) \g_plain_rf.mem_reg[613]  = _0070_[5];
-  assign \g_plain_rf.mem [613] = \g_plain_rf.mem_reg[613] ;
-  assign _0071_ = waddr_a_i == 5'h09;
-  reg \g_plain_rf.mem_reg[614] ;
-  always @*
-    if (_0069_[6]) \g_plain_rf.mem_reg[614]  = _0070_[6];
-  assign \g_plain_rf.mem [614] = \g_plain_rf.mem_reg[614] ;
-  reg \g_plain_rf.mem_reg[615] ;
-  always @*
-    if (_0069_[7]) \g_plain_rf.mem_reg[615]  = _0070_[7];
-  assign \g_plain_rf.mem [615] = \g_plain_rf.mem_reg[615] ;
-  reg \g_plain_rf.mem_reg[616] ;
-  always @*
-    if (_0069_[8]) \g_plain_rf.mem_reg[616]  = _0070_[8];
-  assign \g_plain_rf.mem [616] = \g_plain_rf.mem_reg[616] ;
-  reg \g_plain_rf.mem_reg[617] ;
-  always @*
-    if (_0069_[9]) \g_plain_rf.mem_reg[617]  = _0070_[9];
-  assign \g_plain_rf.mem [617] = \g_plain_rf.mem_reg[617] ;
-  reg \g_plain_rf.mem_reg[618] ;
-  always @*
-    if (_0069_[10]) \g_plain_rf.mem_reg[618]  = _0070_[10];
-  assign \g_plain_rf.mem [618] = \g_plain_rf.mem_reg[618] ;
-  reg \g_plain_rf.mem_reg[619] ;
-  always @*
-    if (_0069_[11]) \g_plain_rf.mem_reg[619]  = _0070_[11];
-  assign \g_plain_rf.mem [619] = \g_plain_rf.mem_reg[619] ;
-  reg \g_plain_rf.mem_reg[620] ;
-  always @*
-    if (_0069_[12]) \g_plain_rf.mem_reg[620]  = _0070_[12];
-  assign \g_plain_rf.mem [620] = \g_plain_rf.mem_reg[620] ;
-  reg \g_plain_rf.mem_reg[621] ;
-  always @*
-    if (_0069_[13]) \g_plain_rf.mem_reg[621]  = _0070_[13];
-  assign \g_plain_rf.mem [621] = \g_plain_rf.mem_reg[621] ;
-  reg \g_plain_rf.mem_reg[622] ;
-  always @*
-    if (_0069_[14]) \g_plain_rf.mem_reg[622]  = _0070_[14];
-  assign \g_plain_rf.mem [622] = \g_plain_rf.mem_reg[622] ;
-  reg \g_plain_rf.mem_reg[623] ;
-  always @*
-    if (_0069_[15]) \g_plain_rf.mem_reg[623]  = _0070_[15];
-  assign \g_plain_rf.mem [623] = \g_plain_rf.mem_reg[623] ;
-  assign _0072_ = we_a_i && _0071_;
-  reg \g_plain_rf.mem_reg[624] ;
-  always @*
-    if (_0069_[16]) \g_plain_rf.mem_reg[624]  = _0070_[16];
-  assign \g_plain_rf.mem [624] = \g_plain_rf.mem_reg[624] ;
-  reg \g_plain_rf.mem_reg[625] ;
-  always @*
-    if (_0069_[17]) \g_plain_rf.mem_reg[625]  = _0070_[17];
-  assign \g_plain_rf.mem [625] = \g_plain_rf.mem_reg[625] ;
-  reg \g_plain_rf.mem_reg[626] ;
-  always @*
-    if (_0069_[18]) \g_plain_rf.mem_reg[626]  = _0070_[18];
-  assign \g_plain_rf.mem [626] = \g_plain_rf.mem_reg[626] ;
-  reg \g_plain_rf.mem_reg[627] ;
-  always @*
-    if (_0069_[19]) \g_plain_rf.mem_reg[627]  = _0070_[19];
-  assign \g_plain_rf.mem [627] = \g_plain_rf.mem_reg[627] ;
-  reg \g_plain_rf.mem_reg[628] ;
-  always @*
-    if (_0069_[20]) \g_plain_rf.mem_reg[628]  = _0070_[20];
-  assign \g_plain_rf.mem [628] = \g_plain_rf.mem_reg[628] ;
-  reg \g_plain_rf.mem_reg[629] ;
-  always @*
-    if (_0069_[21]) \g_plain_rf.mem_reg[629]  = _0070_[21];
-  assign \g_plain_rf.mem [629] = \g_plain_rf.mem_reg[629] ;
-  reg \g_plain_rf.mem_reg[630] ;
-  always @*
-    if (_0069_[22]) \g_plain_rf.mem_reg[630]  = _0070_[22];
-  assign \g_plain_rf.mem [630] = \g_plain_rf.mem_reg[630] ;
-  reg \g_plain_rf.mem_reg[631] ;
-  always @*
-    if (_0069_[23]) \g_plain_rf.mem_reg[631]  = _0070_[23];
-  assign \g_plain_rf.mem [631] = \g_plain_rf.mem_reg[631] ;
-  reg \g_plain_rf.mem_reg[632] ;
-  always @*
-    if (_0069_[24]) \g_plain_rf.mem_reg[632]  = _0070_[24];
-  assign \g_plain_rf.mem [632] = \g_plain_rf.mem_reg[632] ;
-  reg \g_plain_rf.mem_reg[633] ;
-  always @*
-    if (_0069_[25]) \g_plain_rf.mem_reg[633]  = _0070_[25];
-  assign \g_plain_rf.mem [633] = \g_plain_rf.mem_reg[633] ;
-  reg \g_plain_rf.mem_reg[634] ;
-  always @*
-    if (_0069_[26]) \g_plain_rf.mem_reg[634]  = _0070_[26];
-  assign \g_plain_rf.mem [634] = \g_plain_rf.mem_reg[634] ;
-  reg \g_plain_rf.mem_reg[635] ;
-  always @*
-    if (_0069_[27]) \g_plain_rf.mem_reg[635]  = _0070_[27];
-  assign \g_plain_rf.mem [635] = \g_plain_rf.mem_reg[635] ;
-  reg \g_plain_rf.mem_reg[636] ;
-  always @*
-    if (_0069_[28]) \g_plain_rf.mem_reg[636]  = _0070_[28];
-  assign \g_plain_rf.mem [636] = \g_plain_rf.mem_reg[636] ;
-  reg \g_plain_rf.mem_reg[637] ;
-  always @*
-    if (_0069_[29]) \g_plain_rf.mem_reg[637]  = _0070_[29];
-  assign \g_plain_rf.mem [637] = \g_plain_rf.mem_reg[637] ;
-  reg \g_plain_rf.mem_reg[638] ;
-  always @*
-    if (_0069_[30]) \g_plain_rf.mem_reg[638]  = _0070_[30];
-  assign \g_plain_rf.mem [638] = \g_plain_rf.mem_reg[638] ;
-  reg \g_plain_rf.mem_reg[639] ;
-  always @*
-    if (_0069_[31]) \g_plain_rf.mem_reg[639]  = _0070_[31];
-  assign \g_plain_rf.mem [639] = \g_plain_rf.mem_reg[639] ;
-  assign _0075_ = waddr_a_i == 5'h0a;
-  reg \g_plain_rf.mem_reg[576] ;
-  always @*
-    if (_0073_[0]) \g_plain_rf.mem_reg[576]  = _0074_[0];
-  assign \g_plain_rf.mem [576] = \g_plain_rf.mem_reg[576] ;
-  reg \g_plain_rf.mem_reg[577] ;
-  always @*
-    if (_0073_[1]) \g_plain_rf.mem_reg[577]  = _0074_[1];
-  assign \g_plain_rf.mem [577] = \g_plain_rf.mem_reg[577] ;
-  reg \g_plain_rf.mem_reg[578] ;
-  always @*
-    if (_0073_[2]) \g_plain_rf.mem_reg[578]  = _0074_[2];
-  assign \g_plain_rf.mem [578] = \g_plain_rf.mem_reg[578] ;
-  reg \g_plain_rf.mem_reg[579] ;
-  always @*
-    if (_0073_[3]) \g_plain_rf.mem_reg[579]  = _0074_[3];
-  assign \g_plain_rf.mem [579] = \g_plain_rf.mem_reg[579] ;
-  reg \g_plain_rf.mem_reg[580] ;
-  always @*
-    if (_0073_[4]) \g_plain_rf.mem_reg[580]  = _0074_[4];
-  assign \g_plain_rf.mem [580] = \g_plain_rf.mem_reg[580] ;
-  reg \g_plain_rf.mem_reg[581] ;
-  always @*
-    if (_0073_[5]) \g_plain_rf.mem_reg[581]  = _0074_[5];
-  assign \g_plain_rf.mem [581] = \g_plain_rf.mem_reg[581] ;
-  reg \g_plain_rf.mem_reg[582] ;
-  always @*
-    if (_0073_[6]) \g_plain_rf.mem_reg[582]  = _0074_[6];
-  assign \g_plain_rf.mem [582] = \g_plain_rf.mem_reg[582] ;
-  reg \g_plain_rf.mem_reg[583] ;
-  always @*
-    if (_0073_[7]) \g_plain_rf.mem_reg[583]  = _0074_[7];
-  assign \g_plain_rf.mem [583] = \g_plain_rf.mem_reg[583] ;
-  reg \g_plain_rf.mem_reg[584] ;
-  always @*
-    if (_0073_[8]) \g_plain_rf.mem_reg[584]  = _0074_[8];
-  assign \g_plain_rf.mem [584] = \g_plain_rf.mem_reg[584] ;
-  reg \g_plain_rf.mem_reg[585] ;
-  always @*
-    if (_0073_[9]) \g_plain_rf.mem_reg[585]  = _0074_[9];
-  assign \g_plain_rf.mem [585] = \g_plain_rf.mem_reg[585] ;
-  assign _0076_ = we_a_i && _0075_;
-  reg \g_plain_rf.mem_reg[586] ;
-  always @*
-    if (_0073_[10]) \g_plain_rf.mem_reg[586]  = _0074_[10];
-  assign \g_plain_rf.mem [586] = \g_plain_rf.mem_reg[586] ;
-  reg \g_plain_rf.mem_reg[587] ;
-  always @*
-    if (_0073_[11]) \g_plain_rf.mem_reg[587]  = _0074_[11];
-  assign \g_plain_rf.mem [587] = \g_plain_rf.mem_reg[587] ;
-  reg \g_plain_rf.mem_reg[588] ;
-  always @*
-    if (_0073_[12]) \g_plain_rf.mem_reg[588]  = _0074_[12];
-  assign \g_plain_rf.mem [588] = \g_plain_rf.mem_reg[588] ;
-  reg \g_plain_rf.mem_reg[589] ;
-  always @*
-    if (_0073_[13]) \g_plain_rf.mem_reg[589]  = _0074_[13];
-  assign \g_plain_rf.mem [589] = \g_plain_rf.mem_reg[589] ;
-  reg \g_plain_rf.mem_reg[590] ;
-  always @*
-    if (_0073_[14]) \g_plain_rf.mem_reg[590]  = _0074_[14];
-  assign \g_plain_rf.mem [590] = \g_plain_rf.mem_reg[590] ;
-  reg \g_plain_rf.mem_reg[591] ;
-  always @*
-    if (_0073_[15]) \g_plain_rf.mem_reg[591]  = _0074_[15];
-  assign \g_plain_rf.mem [591] = \g_plain_rf.mem_reg[591] ;
-  reg \g_plain_rf.mem_reg[592] ;
-  always @*
-    if (_0073_[16]) \g_plain_rf.mem_reg[592]  = _0074_[16];
-  assign \g_plain_rf.mem [592] = \g_plain_rf.mem_reg[592] ;
-  reg \g_plain_rf.mem_reg[593] ;
-  always @*
-    if (_0073_[17]) \g_plain_rf.mem_reg[593]  = _0074_[17];
-  assign \g_plain_rf.mem [593] = \g_plain_rf.mem_reg[593] ;
-  reg \g_plain_rf.mem_reg[594] ;
-  always @*
-    if (_0073_[18]) \g_plain_rf.mem_reg[594]  = _0074_[18];
-  assign \g_plain_rf.mem [594] = \g_plain_rf.mem_reg[594] ;
-  reg \g_plain_rf.mem_reg[595] ;
-  always @*
-    if (_0073_[19]) \g_plain_rf.mem_reg[595]  = _0074_[19];
-  assign \g_plain_rf.mem [595] = \g_plain_rf.mem_reg[595] ;
-  reg \g_plain_rf.mem_reg[596] ;
-  always @*
-    if (_0073_[20]) \g_plain_rf.mem_reg[596]  = _0074_[20];
-  assign \g_plain_rf.mem [596] = \g_plain_rf.mem_reg[596] ;
-  reg \g_plain_rf.mem_reg[597] ;
-  always @*
-    if (_0073_[21]) \g_plain_rf.mem_reg[597]  = _0074_[21];
-  assign \g_plain_rf.mem [597] = \g_plain_rf.mem_reg[597] ;
-  reg \g_plain_rf.mem_reg[598] ;
-  always @*
-    if (_0073_[22]) \g_plain_rf.mem_reg[598]  = _0074_[22];
-  assign \g_plain_rf.mem [598] = \g_plain_rf.mem_reg[598] ;
-  reg \g_plain_rf.mem_reg[599] ;
-  always @*
-    if (_0073_[23]) \g_plain_rf.mem_reg[599]  = _0074_[23];
-  assign \g_plain_rf.mem [599] = \g_plain_rf.mem_reg[599] ;
-  reg \g_plain_rf.mem_reg[600] ;
-  always @*
-    if (_0073_[24]) \g_plain_rf.mem_reg[600]  = _0074_[24];
-  assign \g_plain_rf.mem [600] = \g_plain_rf.mem_reg[600] ;
-  reg \g_plain_rf.mem_reg[601] ;
-  always @*
-    if (_0073_[25]) \g_plain_rf.mem_reg[601]  = _0074_[25];
-  assign \g_plain_rf.mem [601] = \g_plain_rf.mem_reg[601] ;
-  reg \g_plain_rf.mem_reg[602] ;
-  always @*
-    if (_0073_[26]) \g_plain_rf.mem_reg[602]  = _0074_[26];
-  assign \g_plain_rf.mem [602] = \g_plain_rf.mem_reg[602] ;
-  reg \g_plain_rf.mem_reg[603] ;
-  always @*
-    if (_0073_[27]) \g_plain_rf.mem_reg[603]  = _0074_[27];
-  assign \g_plain_rf.mem [603] = \g_plain_rf.mem_reg[603] ;
-  reg \g_plain_rf.mem_reg[604] ;
-  always @*
-    if (_0073_[28]) \g_plain_rf.mem_reg[604]  = _0074_[28];
-  assign \g_plain_rf.mem [604] = \g_plain_rf.mem_reg[604] ;
-  reg \g_plain_rf.mem_reg[605] ;
-  always @*
-    if (_0073_[29]) \g_plain_rf.mem_reg[605]  = _0074_[29];
-  assign \g_plain_rf.mem [605] = \g_plain_rf.mem_reg[605] ;
-  assign _0079_ = waddr_a_i == 5'h0b;
-  reg \g_plain_rf.mem_reg[606] ;
-  always @*
-    if (_0073_[30]) \g_plain_rf.mem_reg[606]  = _0074_[30];
-  assign \g_plain_rf.mem [606] = \g_plain_rf.mem_reg[606] ;
-  reg \g_plain_rf.mem_reg[607] ;
-  always @*
-    if (_0073_[31]) \g_plain_rf.mem_reg[607]  = _0074_[31];
-  assign \g_plain_rf.mem [607] = \g_plain_rf.mem_reg[607] ;
-  reg \g_plain_rf.mem_reg[544] ;
-  always @*
-    if (_0077_[0]) \g_plain_rf.mem_reg[544]  = _0078_[0];
-  assign \g_plain_rf.mem [544] = \g_plain_rf.mem_reg[544] ;
-  reg \g_plain_rf.mem_reg[545] ;
-  always @*
-    if (_0077_[1]) \g_plain_rf.mem_reg[545]  = _0078_[1];
-  assign \g_plain_rf.mem [545] = \g_plain_rf.mem_reg[545] ;
-  reg \g_plain_rf.mem_reg[546] ;
-  always @*
-    if (_0077_[2]) \g_plain_rf.mem_reg[546]  = _0078_[2];
-  assign \g_plain_rf.mem [546] = \g_plain_rf.mem_reg[546] ;
-  reg \g_plain_rf.mem_reg[547] ;
-  always @*
-    if (_0077_[3]) \g_plain_rf.mem_reg[547]  = _0078_[3];
-  assign \g_plain_rf.mem [547] = \g_plain_rf.mem_reg[547] ;
-  assign _0092_ = _0066_ ? _0080_ : 32'hxxxxxxxx;
-  assign _0081_ = we_a_i && _0079_;
-  reg \g_plain_rf.mem_reg[548] ;
-  always @*
-    if (_0077_[4]) \g_plain_rf.mem_reg[548]  = _0078_[4];
-  assign \g_plain_rf.mem [548] = \g_plain_rf.mem_reg[548] ;
-  reg \g_plain_rf.mem_reg[549] ;
-  always @*
-    if (_0077_[5]) \g_plain_rf.mem_reg[549]  = _0078_[5];
-  assign \g_plain_rf.mem [549] = \g_plain_rf.mem_reg[549] ;
-  reg \g_plain_rf.mem_reg[550] ;
-  always @*
-    if (_0077_[6]) \g_plain_rf.mem_reg[550]  = _0078_[6];
-  assign \g_plain_rf.mem [550] = \g_plain_rf.mem_reg[550] ;
-  reg \g_plain_rf.mem_reg[551] ;
-  always @*
-    if (_0077_[7]) \g_plain_rf.mem_reg[551]  = _0078_[7];
-  assign \g_plain_rf.mem [551] = \g_plain_rf.mem_reg[551] ;
-  reg \g_plain_rf.mem_reg[552] ;
-  always @*
-    if (_0077_[8]) \g_plain_rf.mem_reg[552]  = _0078_[8];
-  assign \g_plain_rf.mem [552] = \g_plain_rf.mem_reg[552] ;
-  reg \g_plain_rf.mem_reg[553] ;
-  always @*
-    if (_0077_[9]) \g_plain_rf.mem_reg[553]  = _0078_[9];
-  assign \g_plain_rf.mem [553] = \g_plain_rf.mem_reg[553] ;
-  reg \g_plain_rf.mem_reg[554] ;
-  always @*
-    if (_0077_[10]) \g_plain_rf.mem_reg[554]  = _0078_[10];
-  assign \g_plain_rf.mem [554] = \g_plain_rf.mem_reg[554] ;
-  reg \g_plain_rf.mem_reg[555] ;
-  always @*
-    if (_0077_[11]) \g_plain_rf.mem_reg[555]  = _0078_[11];
-  assign \g_plain_rf.mem [555] = \g_plain_rf.mem_reg[555] ;
-  reg \g_plain_rf.mem_reg[556] ;
-  always @*
-    if (_0077_[12]) \g_plain_rf.mem_reg[556]  = _0078_[12];
-  assign \g_plain_rf.mem [556] = \g_plain_rf.mem_reg[556] ;
-  reg \g_plain_rf.mem_reg[557] ;
-  always @*
-    if (_0077_[13]) \g_plain_rf.mem_reg[557]  = _0078_[13];
-  assign \g_plain_rf.mem [557] = \g_plain_rf.mem_reg[557] ;
-  reg \g_plain_rf.mem_reg[558] ;
-  always @*
-    if (_0077_[14]) \g_plain_rf.mem_reg[558]  = _0078_[14];
-  assign \g_plain_rf.mem [558] = \g_plain_rf.mem_reg[558] ;
-  reg \g_plain_rf.mem_reg[559] ;
-  always @*
-    if (_0077_[15]) \g_plain_rf.mem_reg[559]  = _0078_[15];
-  assign \g_plain_rf.mem [559] = \g_plain_rf.mem_reg[559] ;
-  reg \g_plain_rf.mem_reg[560] ;
-  always @*
-    if (_0077_[16]) \g_plain_rf.mem_reg[560]  = _0078_[16];
-  assign \g_plain_rf.mem [560] = \g_plain_rf.mem_reg[560] ;
-  reg \g_plain_rf.mem_reg[561] ;
-  always @*
-    if (_0077_[17]) \g_plain_rf.mem_reg[561]  = _0078_[17];
-  assign \g_plain_rf.mem [561] = \g_plain_rf.mem_reg[561] ;
-  reg \g_plain_rf.mem_reg[562] ;
-  always @*
-    if (_0077_[18]) \g_plain_rf.mem_reg[562]  = _0078_[18];
-  assign \g_plain_rf.mem [562] = \g_plain_rf.mem_reg[562] ;
-  reg \g_plain_rf.mem_reg[563] ;
-  always @*
-    if (_0077_[19]) \g_plain_rf.mem_reg[563]  = _0078_[19];
-  assign \g_plain_rf.mem [563] = \g_plain_rf.mem_reg[563] ;
-  reg \g_plain_rf.mem_reg[564] ;
-  always @*
-    if (_0077_[20]) \g_plain_rf.mem_reg[564]  = _0078_[20];
-  assign \g_plain_rf.mem [564] = \g_plain_rf.mem_reg[564] ;
-  reg \g_plain_rf.mem_reg[565] ;
-  always @*
-    if (_0077_[21]) \g_plain_rf.mem_reg[565]  = _0078_[21];
-  assign \g_plain_rf.mem [565] = \g_plain_rf.mem_reg[565] ;
-  reg \g_plain_rf.mem_reg[566] ;
-  always @*
-    if (_0077_[22]) \g_plain_rf.mem_reg[566]  = _0078_[22];
-  assign \g_plain_rf.mem [566] = \g_plain_rf.mem_reg[566] ;
-  reg \g_plain_rf.mem_reg[567] ;
-  always @*
-    if (_0077_[23]) \g_plain_rf.mem_reg[567]  = _0078_[23];
-  assign \g_plain_rf.mem [567] = \g_plain_rf.mem_reg[567] ;
-  assign _0082_ = waddr_a_i == 5'h0c;
-  reg \g_plain_rf.mem_reg[568] ;
-  always @*
-    if (_0077_[24]) \g_plain_rf.mem_reg[568]  = _0078_[24];
-  assign \g_plain_rf.mem [568] = \g_plain_rf.mem_reg[568] ;
-  reg \g_plain_rf.mem_reg[569] ;
-  always @*
-    if (_0077_[25]) \g_plain_rf.mem_reg[569]  = _0078_[25];
-  assign \g_plain_rf.mem [569] = \g_plain_rf.mem_reg[569] ;
-  reg \g_plain_rf.mem_reg[570] ;
-  always @*
-    if (_0077_[26]) \g_plain_rf.mem_reg[570]  = _0078_[26];
-  assign \g_plain_rf.mem [570] = \g_plain_rf.mem_reg[570] ;
-  reg \g_plain_rf.mem_reg[571] ;
-  always @*
-    if (_0077_[27]) \g_plain_rf.mem_reg[571]  = _0078_[27];
-  assign \g_plain_rf.mem [571] = \g_plain_rf.mem_reg[571] ;
-  reg \g_plain_rf.mem_reg[572] ;
-  always @*
-    if (_0077_[28]) \g_plain_rf.mem_reg[572]  = _0078_[28];
-  assign \g_plain_rf.mem [572] = \g_plain_rf.mem_reg[572] ;
-  reg \g_plain_rf.mem_reg[573] ;
-  always @*
-    if (_0077_[29]) \g_plain_rf.mem_reg[573]  = _0078_[29];
-  assign \g_plain_rf.mem [573] = \g_plain_rf.mem_reg[573] ;
-  reg \g_plain_rf.mem_reg[574] ;
-  always @*
-    if (_0077_[30]) \g_plain_rf.mem_reg[574]  = _0078_[30];
-  assign \g_plain_rf.mem [574] = \g_plain_rf.mem_reg[574] ;
-  reg \g_plain_rf.mem_reg[575] ;
-  always @*
-    if (_0077_[31]) \g_plain_rf.mem_reg[575]  = _0078_[31];
-  assign \g_plain_rf.mem [575] = \g_plain_rf.mem_reg[575] ;
-  assign _0085_ = we_a_i && _0082_;
-  reg \g_plain_rf.mem_reg[512] ;
-  always @*
-    if (_0083_[0]) \g_plain_rf.mem_reg[512]  = _0084_[0];
-  assign \g_plain_rf.mem [512] = \g_plain_rf.mem_reg[512] ;
-  reg \g_plain_rf.mem_reg[513] ;
-  always @*
-    if (_0083_[1]) \g_plain_rf.mem_reg[513]  = _0084_[1];
-  assign \g_plain_rf.mem [513] = \g_plain_rf.mem_reg[513] ;
-  reg \g_plain_rf.mem_reg[514] ;
-  always @*
-    if (_0083_[2]) \g_plain_rf.mem_reg[514]  = _0084_[2];
-  assign \g_plain_rf.mem [514] = \g_plain_rf.mem_reg[514] ;
-  reg \g_plain_rf.mem_reg[515] ;
-  always @*
-    if (_0083_[3]) \g_plain_rf.mem_reg[515]  = _0084_[3];
-  assign \g_plain_rf.mem [515] = \g_plain_rf.mem_reg[515] ;
-  reg \g_plain_rf.mem_reg[516] ;
-  always @*
-    if (_0083_[4]) \g_plain_rf.mem_reg[516]  = _0084_[4];
-  assign \g_plain_rf.mem [516] = \g_plain_rf.mem_reg[516] ;
-  reg \g_plain_rf.mem_reg[517] ;
-  always @*
-    if (_0083_[5]) \g_plain_rf.mem_reg[517]  = _0084_[5];
-  assign \g_plain_rf.mem [517] = \g_plain_rf.mem_reg[517] ;
-  reg \g_plain_rf.mem_reg[518] ;
-  always @*
-    if (_0083_[6]) \g_plain_rf.mem_reg[518]  = _0084_[6];
-  assign \g_plain_rf.mem [518] = \g_plain_rf.mem_reg[518] ;
-  reg \g_plain_rf.mem_reg[519] ;
-  always @*
-    if (_0083_[7]) \g_plain_rf.mem_reg[519]  = _0084_[7];
-  assign \g_plain_rf.mem [519] = \g_plain_rf.mem_reg[519] ;
-  reg \g_plain_rf.mem_reg[520] ;
-  always @*
-    if (_0083_[8]) \g_plain_rf.mem_reg[520]  = _0084_[8];
-  assign \g_plain_rf.mem [520] = \g_plain_rf.mem_reg[520] ;
-  reg \g_plain_rf.mem_reg[521] ;
-  always @*
-    if (_0083_[9]) \g_plain_rf.mem_reg[521]  = _0084_[9];
-  assign \g_plain_rf.mem [521] = \g_plain_rf.mem_reg[521] ;
-  reg \g_plain_rf.mem_reg[522] ;
-  always @*
-    if (_0083_[10]) \g_plain_rf.mem_reg[522]  = _0084_[10];
-  assign \g_plain_rf.mem [522] = \g_plain_rf.mem_reg[522] ;
-  reg \g_plain_rf.mem_reg[523] ;
-  always @*
-    if (_0083_[11]) \g_plain_rf.mem_reg[523]  = _0084_[11];
-  assign \g_plain_rf.mem [523] = \g_plain_rf.mem_reg[523] ;
-  reg \g_plain_rf.mem_reg[524] ;
-  always @*
-    if (_0083_[12]) \g_plain_rf.mem_reg[524]  = _0084_[12];
-  assign \g_plain_rf.mem [524] = \g_plain_rf.mem_reg[524] ;
-  reg \g_plain_rf.mem_reg[525] ;
-  always @*
-    if (_0083_[13]) \g_plain_rf.mem_reg[525]  = _0084_[13];
-  assign \g_plain_rf.mem [525] = \g_plain_rf.mem_reg[525] ;
-  reg \g_plain_rf.mem_reg[526] ;
-  always @*
-    if (_0083_[14]) \g_plain_rf.mem_reg[526]  = _0084_[14];
-  assign \g_plain_rf.mem [526] = \g_plain_rf.mem_reg[526] ;
-  reg \g_plain_rf.mem_reg[527] ;
-  always @*
-    if (_0083_[15]) \g_plain_rf.mem_reg[527]  = _0084_[15];
-  assign \g_plain_rf.mem [527] = \g_plain_rf.mem_reg[527] ;
-  reg \g_plain_rf.mem_reg[528] ;
-  always @*
-    if (_0083_[16]) \g_plain_rf.mem_reg[528]  = _0084_[16];
-  assign \g_plain_rf.mem [528] = \g_plain_rf.mem_reg[528] ;
-  reg \g_plain_rf.mem_reg[529] ;
-  always @*
-    if (_0083_[17]) \g_plain_rf.mem_reg[529]  = _0084_[17];
-  assign \g_plain_rf.mem [529] = \g_plain_rf.mem_reg[529] ;
-  assign _0086_ = waddr_a_i == 5'h0d;
-  reg \g_plain_rf.mem_reg[530] ;
-  always @*
-    if (_0083_[18]) \g_plain_rf.mem_reg[530]  = _0084_[18];
-  assign \g_plain_rf.mem [530] = \g_plain_rf.mem_reg[530] ;
-  reg \g_plain_rf.mem_reg[531] ;
-  always @*
-    if (_0083_[19]) \g_plain_rf.mem_reg[531]  = _0084_[19];
-  assign \g_plain_rf.mem [531] = \g_plain_rf.mem_reg[531] ;
-  reg \g_plain_rf.mem_reg[532] ;
-  always @*
-    if (_0083_[20]) \g_plain_rf.mem_reg[532]  = _0084_[20];
-  assign \g_plain_rf.mem [532] = \g_plain_rf.mem_reg[532] ;
-  reg \g_plain_rf.mem_reg[533] ;
-  always @*
-    if (_0083_[21]) \g_plain_rf.mem_reg[533]  = _0084_[21];
-  assign \g_plain_rf.mem [533] = \g_plain_rf.mem_reg[533] ;
-  reg \g_plain_rf.mem_reg[534] ;
-  always @*
-    if (_0083_[22]) \g_plain_rf.mem_reg[534]  = _0084_[22];
-  assign \g_plain_rf.mem [534] = \g_plain_rf.mem_reg[534] ;
-  reg \g_plain_rf.mem_reg[535] ;
-  always @*
-    if (_0083_[23]) \g_plain_rf.mem_reg[535]  = _0084_[23];
-  assign \g_plain_rf.mem [535] = \g_plain_rf.mem_reg[535] ;
-  reg \g_plain_rf.mem_reg[536] ;
-  always @*
-    if (_0083_[24]) \g_plain_rf.mem_reg[536]  = _0084_[24];
-  assign \g_plain_rf.mem [536] = \g_plain_rf.mem_reg[536] ;
-  reg \g_plain_rf.mem_reg[537] ;
-  always @*
-    if (_0083_[25]) \g_plain_rf.mem_reg[537]  = _0084_[25];
-  assign \g_plain_rf.mem [537] = \g_plain_rf.mem_reg[537] ;
-  reg \g_plain_rf.mem_reg[538] ;
-  always @*
-    if (_0083_[26]) \g_plain_rf.mem_reg[538]  = _0084_[26];
-  assign \g_plain_rf.mem [538] = \g_plain_rf.mem_reg[538] ;
-  reg \g_plain_rf.mem_reg[539] ;
-  always @*
-    if (_0083_[27]) \g_plain_rf.mem_reg[539]  = _0084_[27];
-  assign \g_plain_rf.mem [539] = \g_plain_rf.mem_reg[539] ;
-  assign _0089_ = we_a_i && _0086_;
-  reg \g_plain_rf.mem_reg[540] ;
-  always @*
-    if (_0083_[28]) \g_plain_rf.mem_reg[540]  = _0084_[28];
-  assign \g_plain_rf.mem [540] = \g_plain_rf.mem_reg[540] ;
-  reg \g_plain_rf.mem_reg[541] ;
-  always @*
-    if (_0083_[29]) \g_plain_rf.mem_reg[541]  = _0084_[29];
-  assign \g_plain_rf.mem [541] = \g_plain_rf.mem_reg[541] ;
-  reg \g_plain_rf.mem_reg[542] ;
-  always @*
-    if (_0083_[30]) \g_plain_rf.mem_reg[542]  = _0084_[30];
-  assign \g_plain_rf.mem [542] = \g_plain_rf.mem_reg[542] ;
-  reg \g_plain_rf.mem_reg[543] ;
-  always @*
-    if (_0083_[31]) \g_plain_rf.mem_reg[543]  = _0084_[31];
-  assign \g_plain_rf.mem [543] = \g_plain_rf.mem_reg[543] ;
-  reg \g_plain_rf.mem_reg[480] ;
-  always @*
-    if (_0087_[0]) \g_plain_rf.mem_reg[480]  = _0088_[0];
-  assign \g_plain_rf.mem [480] = \g_plain_rf.mem_reg[480] ;
-  reg \g_plain_rf.mem_reg[481] ;
-  always @*
-    if (_0087_[1]) \g_plain_rf.mem_reg[481]  = _0088_[1];
-  assign \g_plain_rf.mem [481] = \g_plain_rf.mem_reg[481] ;
-  reg \g_plain_rf.mem_reg[482] ;
-  always @*
-    if (_0087_[2]) \g_plain_rf.mem_reg[482]  = _0088_[2];
-  assign \g_plain_rf.mem [482] = \g_plain_rf.mem_reg[482] ;
-  reg \g_plain_rf.mem_reg[483] ;
-  always @*
-    if (_0087_[3]) \g_plain_rf.mem_reg[483]  = _0088_[3];
-  assign \g_plain_rf.mem [483] = \g_plain_rf.mem_reg[483] ;
-  reg \g_plain_rf.mem_reg[484] ;
-  always @*
-    if (_0087_[4]) \g_plain_rf.mem_reg[484]  = _0088_[4];
-  assign \g_plain_rf.mem [484] = \g_plain_rf.mem_reg[484] ;
-  reg \g_plain_rf.mem_reg[485] ;
-  always @*
-    if (_0087_[5]) \g_plain_rf.mem_reg[485]  = _0088_[5];
-  assign \g_plain_rf.mem [485] = \g_plain_rf.mem_reg[485] ;
-  reg \g_plain_rf.mem_reg[486] ;
-  always @*
-    if (_0087_[6]) \g_plain_rf.mem_reg[486]  = _0088_[6];
-  assign \g_plain_rf.mem [486] = \g_plain_rf.mem_reg[486] ;
-  reg \g_plain_rf.mem_reg[487] ;
-  always @*
-    if (_0087_[7]) \g_plain_rf.mem_reg[487]  = _0088_[7];
-  assign \g_plain_rf.mem [487] = \g_plain_rf.mem_reg[487] ;
-  reg \g_plain_rf.mem_reg[488] ;
-  always @*
-    if (_0087_[8]) \g_plain_rf.mem_reg[488]  = _0088_[8];
-  assign \g_plain_rf.mem [488] = \g_plain_rf.mem_reg[488] ;
-  reg \g_plain_rf.mem_reg[489] ;
-  always @*
-    if (_0087_[9]) \g_plain_rf.mem_reg[489]  = _0088_[9];
-  assign \g_plain_rf.mem [489] = \g_plain_rf.mem_reg[489] ;
-  reg \g_plain_rf.mem_reg[490] ;
-  always @*
-    if (_0087_[10]) \g_plain_rf.mem_reg[490]  = _0088_[10];
-  assign \g_plain_rf.mem [490] = \g_plain_rf.mem_reg[490] ;
-  reg \g_plain_rf.mem_reg[491] ;
-  always @*
-    if (_0087_[11]) \g_plain_rf.mem_reg[491]  = _0088_[11];
-  assign \g_plain_rf.mem [491] = \g_plain_rf.mem_reg[491] ;
-  assign _0090_ = waddr_a_i == 5'h0e;
-  reg \g_plain_rf.mem_reg[492] ;
-  always @*
-    if (_0087_[12]) \g_plain_rf.mem_reg[492]  = _0088_[12];
-  assign \g_plain_rf.mem [492] = \g_plain_rf.mem_reg[492] ;
-  reg \g_plain_rf.mem_reg[493] ;
-  always @*
-    if (_0087_[13]) \g_plain_rf.mem_reg[493]  = _0088_[13];
-  assign \g_plain_rf.mem [493] = \g_plain_rf.mem_reg[493] ;
-  reg \g_plain_rf.mem_reg[494] ;
-  always @*
-    if (_0087_[14]) \g_plain_rf.mem_reg[494]  = _0088_[14];
-  assign \g_plain_rf.mem [494] = \g_plain_rf.mem_reg[494] ;
-  reg \g_plain_rf.mem_reg[495] ;
-  always @*
-    if (_0087_[15]) \g_plain_rf.mem_reg[495]  = _0088_[15];
-  assign \g_plain_rf.mem [495] = \g_plain_rf.mem_reg[495] ;
-  reg \g_plain_rf.mem_reg[496] ;
-  always @*
-    if (_0087_[16]) \g_plain_rf.mem_reg[496]  = _0088_[16];
-  assign \g_plain_rf.mem [496] = \g_plain_rf.mem_reg[496] ;
-  reg \g_plain_rf.mem_reg[497] ;
-  always @*
-    if (_0087_[17]) \g_plain_rf.mem_reg[497]  = _0088_[17];
-  assign \g_plain_rf.mem [497] = \g_plain_rf.mem_reg[497] ;
-  reg \g_plain_rf.mem_reg[498] ;
-  always @*
-    if (_0087_[18]) \g_plain_rf.mem_reg[498]  = _0088_[18];
-  assign \g_plain_rf.mem [498] = \g_plain_rf.mem_reg[498] ;
-  reg \g_plain_rf.mem_reg[499] ;
-  always @*
-    if (_0087_[19]) \g_plain_rf.mem_reg[499]  = _0088_[19];
-  assign \g_plain_rf.mem [499] = \g_plain_rf.mem_reg[499] ;
-  reg \g_plain_rf.mem_reg[500] ;
-  always @*
-    if (_0087_[20]) \g_plain_rf.mem_reg[500]  = _0088_[20];
-  assign \g_plain_rf.mem [500] = \g_plain_rf.mem_reg[500] ;
-  reg \g_plain_rf.mem_reg[501] ;
-  always @*
-    if (_0087_[21]) \g_plain_rf.mem_reg[501]  = _0088_[21];
-  assign \g_plain_rf.mem [501] = \g_plain_rf.mem_reg[501] ;
-  assign _0091_ = we_a_i && _0090_;
-  reg \g_plain_rf.mem_reg[502] ;
-  always @*
-    if (_0087_[22]) \g_plain_rf.mem_reg[502]  = _0088_[22];
-  assign \g_plain_rf.mem [502] = \g_plain_rf.mem_reg[502] ;
-  reg \g_plain_rf.mem_reg[503] ;
-  always @*
-    if (_0087_[23]) \g_plain_rf.mem_reg[503]  = _0088_[23];
-  assign \g_plain_rf.mem [503] = \g_plain_rf.mem_reg[503] ;
-  reg \g_plain_rf.mem_reg[504] ;
-  always @*
-    if (_0087_[24]) \g_plain_rf.mem_reg[504]  = _0088_[24];
-  assign \g_plain_rf.mem [504] = \g_plain_rf.mem_reg[504] ;
-  reg \g_plain_rf.mem_reg[505] ;
-  always @*
-    if (_0087_[25]) \g_plain_rf.mem_reg[505]  = _0088_[25];
-  assign \g_plain_rf.mem [505] = \g_plain_rf.mem_reg[505] ;
-  reg \g_plain_rf.mem_reg[506] ;
-  always @*
-    if (_0087_[26]) \g_plain_rf.mem_reg[506]  = _0088_[26];
-  assign \g_plain_rf.mem [506] = \g_plain_rf.mem_reg[506] ;
-  reg \g_plain_rf.mem_reg[507] ;
-  always @*
-    if (_0087_[27]) \g_plain_rf.mem_reg[507]  = _0088_[27];
-  assign \g_plain_rf.mem [507] = \g_plain_rf.mem_reg[507] ;
-  reg \g_plain_rf.mem_reg[508] ;
-  always @*
-    if (_0087_[28]) \g_plain_rf.mem_reg[508]  = _0088_[28];
-  assign \g_plain_rf.mem [508] = \g_plain_rf.mem_reg[508] ;
-  reg \g_plain_rf.mem_reg[509] ;
-  always @*
-    if (_0087_[29]) \g_plain_rf.mem_reg[509]  = _0088_[29];
-  assign \g_plain_rf.mem [509] = \g_plain_rf.mem_reg[509] ;
-  reg \g_plain_rf.mem_reg[510] ;
-  always @*
-    if (_0087_[30]) \g_plain_rf.mem_reg[510]  = _0088_[30];
-  assign \g_plain_rf.mem [510] = \g_plain_rf.mem_reg[510] ;
-  reg \g_plain_rf.mem_reg[511] ;
-  always @*
-    if (_0087_[31]) \g_plain_rf.mem_reg[511]  = _0088_[31];
-  assign \g_plain_rf.mem [511] = \g_plain_rf.mem_reg[511] ;
-  assign rdata_a_o = _0053_[5] ? _0092_ : 32'hxxxxxxxx;
-  reg \g_plain_rf.mem_reg[448] ;
-  always @*
-    if (_0093_[0]) \g_plain_rf.mem_reg[448]  = _0094_[0];
-  assign \g_plain_rf.mem [448] = \g_plain_rf.mem_reg[448] ;
-  reg \g_plain_rf.mem_reg[449] ;
-  always @*
-    if (_0093_[1]) \g_plain_rf.mem_reg[449]  = _0094_[1];
-  assign \g_plain_rf.mem [449] = \g_plain_rf.mem_reg[449] ;
-  reg \g_plain_rf.mem_reg[450] ;
-  always @*
-    if (_0093_[2]) \g_plain_rf.mem_reg[450]  = _0094_[2];
-  assign \g_plain_rf.mem [450] = \g_plain_rf.mem_reg[450] ;
-  reg \g_plain_rf.mem_reg[451] ;
-  always @*
-    if (_0093_[3]) \g_plain_rf.mem_reg[451]  = _0094_[3];
-  assign \g_plain_rf.mem [451] = \g_plain_rf.mem_reg[451] ;
-  reg \g_plain_rf.mem_reg[452] ;
-  always @*
-    if (_0093_[4]) \g_plain_rf.mem_reg[452]  = _0094_[4];
-  assign \g_plain_rf.mem [452] = \g_plain_rf.mem_reg[452] ;
-  reg \g_plain_rf.mem_reg[453] ;
-  always @*
-    if (_0093_[5]) \g_plain_rf.mem_reg[453]  = _0094_[5];
-  assign \g_plain_rf.mem [453] = \g_plain_rf.mem_reg[453] ;
-  assign _0095_ = waddr_a_i == 5'h0f;
-  reg \g_plain_rf.mem_reg[454] ;
-  always @*
-    if (_0093_[6]) \g_plain_rf.mem_reg[454]  = _0094_[6];
-  assign \g_plain_rf.mem [454] = \g_plain_rf.mem_reg[454] ;
-  reg \g_plain_rf.mem_reg[455] ;
-  always @*
-    if (_0093_[7]) \g_plain_rf.mem_reg[455]  = _0094_[7];
-  assign \g_plain_rf.mem [455] = \g_plain_rf.mem_reg[455] ;
-  reg \g_plain_rf.mem_reg[456] ;
-  always @*
-    if (_0093_[8]) \g_plain_rf.mem_reg[456]  = _0094_[8];
-  assign \g_plain_rf.mem [456] = \g_plain_rf.mem_reg[456] ;
-  reg \g_plain_rf.mem_reg[457] ;
-  always @*
-    if (_0093_[9]) \g_plain_rf.mem_reg[457]  = _0094_[9];
-  assign \g_plain_rf.mem [457] = \g_plain_rf.mem_reg[457] ;
-  reg \g_plain_rf.mem_reg[458] ;
-  always @*
-    if (_0093_[10]) \g_plain_rf.mem_reg[458]  = _0094_[10];
-  assign \g_plain_rf.mem [458] = \g_plain_rf.mem_reg[458] ;
-  reg \g_plain_rf.mem_reg[459] ;
-  always @*
-    if (_0093_[11]) \g_plain_rf.mem_reg[459]  = _0094_[11];
-  assign \g_plain_rf.mem [459] = \g_plain_rf.mem_reg[459] ;
-  reg \g_plain_rf.mem_reg[460] ;
-  always @*
-    if (_0093_[12]) \g_plain_rf.mem_reg[460]  = _0094_[12];
-  assign \g_plain_rf.mem [460] = \g_plain_rf.mem_reg[460] ;
-  reg \g_plain_rf.mem_reg[461] ;
-  always @*
-    if (_0093_[13]) \g_plain_rf.mem_reg[461]  = _0094_[13];
-  assign \g_plain_rf.mem [461] = \g_plain_rf.mem_reg[461] ;
-  reg \g_plain_rf.mem_reg[462] ;
-  always @*
-    if (_0093_[14]) \g_plain_rf.mem_reg[462]  = _0094_[14];
-  assign \g_plain_rf.mem [462] = \g_plain_rf.mem_reg[462] ;
-  reg \g_plain_rf.mem_reg[463] ;
-  always @*
-    if (_0093_[15]) \g_plain_rf.mem_reg[463]  = _0094_[15];
-  assign \g_plain_rf.mem [463] = \g_plain_rf.mem_reg[463] ;
-  assign _0096_ = we_a_i && _0095_;
-  reg \g_plain_rf.mem_reg[464] ;
-  always @*
-    if (_0093_[16]) \g_plain_rf.mem_reg[464]  = _0094_[16];
-  assign \g_plain_rf.mem [464] = \g_plain_rf.mem_reg[464] ;
-  reg \g_plain_rf.mem_reg[465] ;
-  always @*
-    if (_0093_[17]) \g_plain_rf.mem_reg[465]  = _0094_[17];
-  assign \g_plain_rf.mem [465] = \g_plain_rf.mem_reg[465] ;
-  reg \g_plain_rf.mem_reg[466] ;
-  always @*
-    if (_0093_[18]) \g_plain_rf.mem_reg[466]  = _0094_[18];
-  assign \g_plain_rf.mem [466] = \g_plain_rf.mem_reg[466] ;
-  reg \g_plain_rf.mem_reg[467] ;
-  always @*
-    if (_0093_[19]) \g_plain_rf.mem_reg[467]  = _0094_[19];
-  assign \g_plain_rf.mem [467] = \g_plain_rf.mem_reg[467] ;
-  reg \g_plain_rf.mem_reg[468] ;
-  always @*
-    if (_0093_[20]) \g_plain_rf.mem_reg[468]  = _0094_[20];
-  assign \g_plain_rf.mem [468] = \g_plain_rf.mem_reg[468] ;
-  reg \g_plain_rf.mem_reg[469] ;
-  always @*
-    if (_0093_[21]) \g_plain_rf.mem_reg[469]  = _0094_[21];
-  assign \g_plain_rf.mem [469] = \g_plain_rf.mem_reg[469] ;
-  reg \g_plain_rf.mem_reg[470] ;
-  always @*
-    if (_0093_[22]) \g_plain_rf.mem_reg[470]  = _0094_[22];
-  assign \g_plain_rf.mem [470] = \g_plain_rf.mem_reg[470] ;
-  reg \g_plain_rf.mem_reg[471] ;
-  always @*
-    if (_0093_[23]) \g_plain_rf.mem_reg[471]  = _0094_[23];
-  assign \g_plain_rf.mem [471] = \g_plain_rf.mem_reg[471] ;
-  reg \g_plain_rf.mem_reg[472] ;
-  always @*
-    if (_0093_[24]) \g_plain_rf.mem_reg[472]  = _0094_[24];
-  assign \g_plain_rf.mem [472] = \g_plain_rf.mem_reg[472] ;
-  reg \g_plain_rf.mem_reg[473] ;
-  always @*
-    if (_0093_[25]) \g_plain_rf.mem_reg[473]  = _0094_[25];
-  assign \g_plain_rf.mem [473] = \g_plain_rf.mem_reg[473] ;
-  reg \g_plain_rf.mem_reg[474] ;
-  always @*
-    if (_0093_[26]) \g_plain_rf.mem_reg[474]  = _0094_[26];
-  assign \g_plain_rf.mem [474] = \g_plain_rf.mem_reg[474] ;
-  reg \g_plain_rf.mem_reg[475] ;
-  always @*
-    if (_0093_[27]) \g_plain_rf.mem_reg[475]  = _0094_[27];
-  assign \g_plain_rf.mem [475] = \g_plain_rf.mem_reg[475] ;
-  reg \g_plain_rf.mem_reg[476] ;
-  always @*
-    if (_0093_[28]) \g_plain_rf.mem_reg[476]  = _0094_[28];
-  assign \g_plain_rf.mem [476] = \g_plain_rf.mem_reg[476] ;
-  reg \g_plain_rf.mem_reg[477] ;
-  always @*
-    if (_0093_[29]) \g_plain_rf.mem_reg[477]  = _0094_[29];
-  assign \g_plain_rf.mem [477] = \g_plain_rf.mem_reg[477] ;
-  reg \g_plain_rf.mem_reg[478] ;
-  always @*
-    if (_0093_[30]) \g_plain_rf.mem_reg[478]  = _0094_[30];
-  assign \g_plain_rf.mem [478] = \g_plain_rf.mem_reg[478] ;
-  reg \g_plain_rf.mem_reg[479] ;
-  always @*
-    if (_0093_[31]) \g_plain_rf.mem_reg[479]  = _0094_[31];
-  assign \g_plain_rf.mem [479] = \g_plain_rf.mem_reg[479] ;
-  assign _0099_ = waddr_a_i == 5'h10;
-  reg \g_plain_rf.mem_reg[416] ;
-  always @*
-    if (_0097_[0]) \g_plain_rf.mem_reg[416]  = _0098_[0];
-  assign \g_plain_rf.mem [416] = \g_plain_rf.mem_reg[416] ;
-  reg \g_plain_rf.mem_reg[417] ;
-  always @*
-    if (_0097_[1]) \g_plain_rf.mem_reg[417]  = _0098_[1];
-  assign \g_plain_rf.mem [417] = \g_plain_rf.mem_reg[417] ;
-  reg \g_plain_rf.mem_reg[418] ;
-  always @*
-    if (_0097_[2]) \g_plain_rf.mem_reg[418]  = _0098_[2];
-  assign \g_plain_rf.mem [418] = \g_plain_rf.mem_reg[418] ;
-  reg \g_plain_rf.mem_reg[419] ;
-  always @*
-    if (_0097_[3]) \g_plain_rf.mem_reg[419]  = _0098_[3];
-  assign \g_plain_rf.mem [419] = \g_plain_rf.mem_reg[419] ;
-  reg \g_plain_rf.mem_reg[420] ;
-  always @*
-    if (_0097_[4]) \g_plain_rf.mem_reg[420]  = _0098_[4];
-  assign \g_plain_rf.mem [420] = \g_plain_rf.mem_reg[420] ;
-  reg \g_plain_rf.mem_reg[421] ;
-  always @*
-    if (_0097_[5]) \g_plain_rf.mem_reg[421]  = _0098_[5];
-  assign \g_plain_rf.mem [421] = \g_plain_rf.mem_reg[421] ;
-  reg \g_plain_rf.mem_reg[422] ;
-  always @*
-    if (_0097_[6]) \g_plain_rf.mem_reg[422]  = _0098_[6];
-  assign \g_plain_rf.mem [422] = \g_plain_rf.mem_reg[422] ;
-  reg \g_plain_rf.mem_reg[423] ;
-  always @*
-    if (_0097_[7]) \g_plain_rf.mem_reg[423]  = _0098_[7];
-  assign \g_plain_rf.mem [423] = \g_plain_rf.mem_reg[423] ;
-  reg \g_plain_rf.mem_reg[424] ;
-  always @*
-    if (_0097_[8]) \g_plain_rf.mem_reg[424]  = _0098_[8];
-  assign \g_plain_rf.mem [424] = \g_plain_rf.mem_reg[424] ;
-  reg \g_plain_rf.mem_reg[425] ;
-  always @*
-    if (_0097_[9]) \g_plain_rf.mem_reg[425]  = _0098_[9];
-  assign \g_plain_rf.mem [425] = \g_plain_rf.mem_reg[425] ;
-  assign _0100_ = we_a_i && _0099_;
-  reg \g_plain_rf.mem_reg[426] ;
-  always @*
-    if (_0097_[10]) \g_plain_rf.mem_reg[426]  = _0098_[10];
-  assign \g_plain_rf.mem [426] = \g_plain_rf.mem_reg[426] ;
-  reg \g_plain_rf.mem_reg[427] ;
-  always @*
-    if (_0097_[11]) \g_plain_rf.mem_reg[427]  = _0098_[11];
-  assign \g_plain_rf.mem [427] = \g_plain_rf.mem_reg[427] ;
-  reg \g_plain_rf.mem_reg[428] ;
-  always @*
-    if (_0097_[12]) \g_plain_rf.mem_reg[428]  = _0098_[12];
-  assign \g_plain_rf.mem [428] = \g_plain_rf.mem_reg[428] ;
-  reg \g_plain_rf.mem_reg[429] ;
-  always @*
-    if (_0097_[13]) \g_plain_rf.mem_reg[429]  = _0098_[13];
-  assign \g_plain_rf.mem [429] = \g_plain_rf.mem_reg[429] ;
-  reg \g_plain_rf.mem_reg[430] ;
-  always @*
-    if (_0097_[14]) \g_plain_rf.mem_reg[430]  = _0098_[14];
-  assign \g_plain_rf.mem [430] = \g_plain_rf.mem_reg[430] ;
-  reg \g_plain_rf.mem_reg[431] ;
-  always @*
-    if (_0097_[15]) \g_plain_rf.mem_reg[431]  = _0098_[15];
-  assign \g_plain_rf.mem [431] = \g_plain_rf.mem_reg[431] ;
-  reg \g_plain_rf.mem_reg[432] ;
-  always @*
-    if (_0097_[16]) \g_plain_rf.mem_reg[432]  = _0098_[16];
-  assign \g_plain_rf.mem [432] = \g_plain_rf.mem_reg[432] ;
-  reg \g_plain_rf.mem_reg[433] ;
-  always @*
-    if (_0097_[17]) \g_plain_rf.mem_reg[433]  = _0098_[17];
-  assign \g_plain_rf.mem [433] = \g_plain_rf.mem_reg[433] ;
-  reg \g_plain_rf.mem_reg[434] ;
-  always @*
-    if (_0097_[18]) \g_plain_rf.mem_reg[434]  = _0098_[18];
-  assign \g_plain_rf.mem [434] = \g_plain_rf.mem_reg[434] ;
-  reg \g_plain_rf.mem_reg[435] ;
-  always @*
-    if (_0097_[19]) \g_plain_rf.mem_reg[435]  = _0098_[19];
-  assign \g_plain_rf.mem [435] = \g_plain_rf.mem_reg[435] ;
-  reg \g_plain_rf.mem_reg[436] ;
-  always @*
-    if (_0097_[20]) \g_plain_rf.mem_reg[436]  = _0098_[20];
-  assign \g_plain_rf.mem [436] = \g_plain_rf.mem_reg[436] ;
-  reg \g_plain_rf.mem_reg[437] ;
-  always @*
-    if (_0097_[21]) \g_plain_rf.mem_reg[437]  = _0098_[21];
-  assign \g_plain_rf.mem [437] = \g_plain_rf.mem_reg[437] ;
-  reg \g_plain_rf.mem_reg[438] ;
-  always @*
-    if (_0097_[22]) \g_plain_rf.mem_reg[438]  = _0098_[22];
-  assign \g_plain_rf.mem [438] = \g_plain_rf.mem_reg[438] ;
-  reg \g_plain_rf.mem_reg[439] ;
-  always @*
-    if (_0097_[23]) \g_plain_rf.mem_reg[439]  = _0098_[23];
-  assign \g_plain_rf.mem [439] = \g_plain_rf.mem_reg[439] ;
-  reg \g_plain_rf.mem_reg[440] ;
-  always @*
-    if (_0097_[24]) \g_plain_rf.mem_reg[440]  = _0098_[24];
-  assign \g_plain_rf.mem [440] = \g_plain_rf.mem_reg[440] ;
-  reg \g_plain_rf.mem_reg[441] ;
-  always @*
-    if (_0097_[25]) \g_plain_rf.mem_reg[441]  = _0098_[25];
-  assign \g_plain_rf.mem [441] = \g_plain_rf.mem_reg[441] ;
-  reg \g_plain_rf.mem_reg[442] ;
-  always @*
-    if (_0097_[26]) \g_plain_rf.mem_reg[442]  = _0098_[26];
-  assign \g_plain_rf.mem [442] = \g_plain_rf.mem_reg[442] ;
-  reg \g_plain_rf.mem_reg[443] ;
-  always @*
-    if (_0097_[27]) \g_plain_rf.mem_reg[443]  = _0098_[27];
-  assign \g_plain_rf.mem [443] = \g_plain_rf.mem_reg[443] ;
-  reg \g_plain_rf.mem_reg[444] ;
-  always @*
-    if (_0097_[28]) \g_plain_rf.mem_reg[444]  = _0098_[28];
-  assign \g_plain_rf.mem [444] = \g_plain_rf.mem_reg[444] ;
-  reg \g_plain_rf.mem_reg[445] ;
-  always @*
-    if (_0097_[29]) \g_plain_rf.mem_reg[445]  = _0098_[29];
-  assign \g_plain_rf.mem [445] = \g_plain_rf.mem_reg[445] ;
-  assign _0103_ = waddr_a_i == 5'h11;
-  reg \g_plain_rf.mem_reg[446] ;
-  always @*
-    if (_0097_[30]) \g_plain_rf.mem_reg[446]  = _0098_[30];
-  assign \g_plain_rf.mem [446] = \g_plain_rf.mem_reg[446] ;
-  reg \g_plain_rf.mem_reg[447] ;
-  always @*
-    if (_0097_[31]) \g_plain_rf.mem_reg[447]  = _0098_[31];
-  assign \g_plain_rf.mem [447] = \g_plain_rf.mem_reg[447] ;
-  reg \g_plain_rf.mem_reg[384] ;
-  always @*
-    if (_0101_[0]) \g_plain_rf.mem_reg[384]  = _0102_[0];
-  assign \g_plain_rf.mem [384] = \g_plain_rf.mem_reg[384] ;
-  reg \g_plain_rf.mem_reg[385] ;
-  always @*
-    if (_0101_[1]) \g_plain_rf.mem_reg[385]  = _0102_[1];
-  assign \g_plain_rf.mem [385] = \g_plain_rf.mem_reg[385] ;
-  reg \g_plain_rf.mem_reg[386] ;
-  always @*
-    if (_0101_[2]) \g_plain_rf.mem_reg[386]  = _0102_[2];
-  assign \g_plain_rf.mem [386] = \g_plain_rf.mem_reg[386] ;
-  reg \g_plain_rf.mem_reg[387] ;
-  always @*
-    if (_0101_[3]) \g_plain_rf.mem_reg[387]  = _0102_[3];
-  assign \g_plain_rf.mem [387] = \g_plain_rf.mem_reg[387] ;
-  assign _0104_ = we_a_i && _0103_;
-  reg \g_plain_rf.mem_reg[388] ;
-  always @*
-    if (_0101_[4]) \g_plain_rf.mem_reg[388]  = _0102_[4];
-  assign \g_plain_rf.mem [388] = \g_plain_rf.mem_reg[388] ;
-  reg \g_plain_rf.mem_reg[389] ;
-  always @*
-    if (_0101_[5]) \g_plain_rf.mem_reg[389]  = _0102_[5];
-  assign \g_plain_rf.mem [389] = \g_plain_rf.mem_reg[389] ;
-  reg \g_plain_rf.mem_reg[390] ;
-  always @*
-    if (_0101_[6]) \g_plain_rf.mem_reg[390]  = _0102_[6];
-  assign \g_plain_rf.mem [390] = \g_plain_rf.mem_reg[390] ;
-  reg \g_plain_rf.mem_reg[391] ;
-  always @*
-    if (_0101_[7]) \g_plain_rf.mem_reg[391]  = _0102_[7];
-  assign \g_plain_rf.mem [391] = \g_plain_rf.mem_reg[391] ;
-  reg \g_plain_rf.mem_reg[392] ;
-  always @*
-    if (_0101_[8]) \g_plain_rf.mem_reg[392]  = _0102_[8];
-  assign \g_plain_rf.mem [392] = \g_plain_rf.mem_reg[392] ;
-  reg \g_plain_rf.mem_reg[393] ;
-  always @*
-    if (_0101_[9]) \g_plain_rf.mem_reg[393]  = _0102_[9];
-  assign \g_plain_rf.mem [393] = \g_plain_rf.mem_reg[393] ;
-  reg \g_plain_rf.mem_reg[394] ;
-  always @*
-    if (_0101_[10]) \g_plain_rf.mem_reg[394]  = _0102_[10];
-  assign \g_plain_rf.mem [394] = \g_plain_rf.mem_reg[394] ;
-  reg \g_plain_rf.mem_reg[395] ;
-  always @*
-    if (_0101_[11]) \g_plain_rf.mem_reg[395]  = _0102_[11];
-  assign \g_plain_rf.mem [395] = \g_plain_rf.mem_reg[395] ;
-  reg \g_plain_rf.mem_reg[396] ;
-  always @*
-    if (_0101_[12]) \g_plain_rf.mem_reg[396]  = _0102_[12];
-  assign \g_plain_rf.mem [396] = \g_plain_rf.mem_reg[396] ;
-  reg \g_plain_rf.mem_reg[397] ;
-  always @*
-    if (_0101_[13]) \g_plain_rf.mem_reg[397]  = _0102_[13];
-  assign \g_plain_rf.mem [397] = \g_plain_rf.mem_reg[397] ;
-  reg \g_plain_rf.mem_reg[398] ;
-  always @*
-    if (_0101_[14]) \g_plain_rf.mem_reg[398]  = _0102_[14];
-  assign \g_plain_rf.mem [398] = \g_plain_rf.mem_reg[398] ;
-  reg \g_plain_rf.mem_reg[399] ;
-  always @*
-    if (_0101_[15]) \g_plain_rf.mem_reg[399]  = _0102_[15];
-  assign \g_plain_rf.mem [399] = \g_plain_rf.mem_reg[399] ;
-  reg \g_plain_rf.mem_reg[400] ;
-  always @*
-    if (_0101_[16]) \g_plain_rf.mem_reg[400]  = _0102_[16];
-  assign \g_plain_rf.mem [400] = \g_plain_rf.mem_reg[400] ;
-  reg \g_plain_rf.mem_reg[401] ;
-  always @*
-    if (_0101_[17]) \g_plain_rf.mem_reg[401]  = _0102_[17];
-  assign \g_plain_rf.mem [401] = \g_plain_rf.mem_reg[401] ;
-  reg \g_plain_rf.mem_reg[402] ;
-  always @*
-    if (_0101_[18]) \g_plain_rf.mem_reg[402]  = _0102_[18];
-  assign \g_plain_rf.mem [402] = \g_plain_rf.mem_reg[402] ;
-  reg \g_plain_rf.mem_reg[403] ;
-  always @*
-    if (_0101_[19]) \g_plain_rf.mem_reg[403]  = _0102_[19];
-  assign \g_plain_rf.mem [403] = \g_plain_rf.mem_reg[403] ;
-  reg \g_plain_rf.mem_reg[404] ;
-  always @*
-    if (_0101_[20]) \g_plain_rf.mem_reg[404]  = _0102_[20];
-  assign \g_plain_rf.mem [404] = \g_plain_rf.mem_reg[404] ;
-  reg \g_plain_rf.mem_reg[405] ;
-  always @*
-    if (_0101_[21]) \g_plain_rf.mem_reg[405]  = _0102_[21];
-  assign \g_plain_rf.mem [405] = \g_plain_rf.mem_reg[405] ;
-  reg \g_plain_rf.mem_reg[406] ;
-  always @*
-    if (_0101_[22]) \g_plain_rf.mem_reg[406]  = _0102_[22];
-  assign \g_plain_rf.mem [406] = \g_plain_rf.mem_reg[406] ;
-  reg \g_plain_rf.mem_reg[407] ;
-  always @*
-    if (_0101_[23]) \g_plain_rf.mem_reg[407]  = _0102_[23];
-  assign \g_plain_rf.mem [407] = \g_plain_rf.mem_reg[407] ;
-  assign _0105_ = waddr_a_i == 5'h12;
-  reg \g_plain_rf.mem_reg[408] ;
-  always @*
-    if (_0101_[24]) \g_plain_rf.mem_reg[408]  = _0102_[24];
-  assign \g_plain_rf.mem [408] = \g_plain_rf.mem_reg[408] ;
-  reg \g_plain_rf.mem_reg[409] ;
-  always @*
-    if (_0101_[25]) \g_plain_rf.mem_reg[409]  = _0102_[25];
-  assign \g_plain_rf.mem [409] = \g_plain_rf.mem_reg[409] ;
-  reg \g_plain_rf.mem_reg[410] ;
-  always @*
-    if (_0101_[26]) \g_plain_rf.mem_reg[410]  = _0102_[26];
-  assign \g_plain_rf.mem [410] = \g_plain_rf.mem_reg[410] ;
-  reg \g_plain_rf.mem_reg[411] ;
-  always @*
-    if (_0101_[27]) \g_plain_rf.mem_reg[411]  = _0102_[27];
-  assign \g_plain_rf.mem [411] = \g_plain_rf.mem_reg[411] ;
-  reg \g_plain_rf.mem_reg[412] ;
-  always @*
-    if (_0101_[28]) \g_plain_rf.mem_reg[412]  = _0102_[28];
-  assign \g_plain_rf.mem [412] = \g_plain_rf.mem_reg[412] ;
-  reg \g_plain_rf.mem_reg[413] ;
-  always @*
-    if (_0101_[29]) \g_plain_rf.mem_reg[413]  = _0102_[29];
-  assign \g_plain_rf.mem [413] = \g_plain_rf.mem_reg[413] ;
-  reg \g_plain_rf.mem_reg[414] ;
-  always @*
-    if (_0101_[30]) \g_plain_rf.mem_reg[414]  = _0102_[30];
-  assign \g_plain_rf.mem [414] = \g_plain_rf.mem_reg[414] ;
-  reg \g_plain_rf.mem_reg[415] ;
-  always @*
-    if (_0101_[31]) \g_plain_rf.mem_reg[415]  = _0102_[31];
-  assign \g_plain_rf.mem [415] = \g_plain_rf.mem_reg[415] ;
-  assign _0108_ = we_a_i && _0105_;
-  reg \g_plain_rf.mem_reg[352] ;
-  always @*
-    if (_0106_[0]) \g_plain_rf.mem_reg[352]  = _0107_[0];
-  assign \g_plain_rf.mem [352] = \g_plain_rf.mem_reg[352] ;
-  reg \g_plain_rf.mem_reg[353] ;
-  always @*
-    if (_0106_[1]) \g_plain_rf.mem_reg[353]  = _0107_[1];
-  assign \g_plain_rf.mem [353] = \g_plain_rf.mem_reg[353] ;
-  reg \g_plain_rf.mem_reg[354] ;
-  always @*
-    if (_0106_[2]) \g_plain_rf.mem_reg[354]  = _0107_[2];
-  assign \g_plain_rf.mem [354] = \g_plain_rf.mem_reg[354] ;
-  reg \g_plain_rf.mem_reg[355] ;
-  always @*
-    if (_0106_[3]) \g_plain_rf.mem_reg[355]  = _0107_[3];
-  assign \g_plain_rf.mem [355] = \g_plain_rf.mem_reg[355] ;
-  reg \g_plain_rf.mem_reg[356] ;
-  always @*
-    if (_0106_[4]) \g_plain_rf.mem_reg[356]  = _0107_[4];
-  assign \g_plain_rf.mem [356] = \g_plain_rf.mem_reg[356] ;
-  reg \g_plain_rf.mem_reg[357] ;
-  always @*
-    if (_0106_[5]) \g_plain_rf.mem_reg[357]  = _0107_[5];
-  assign \g_plain_rf.mem [357] = \g_plain_rf.mem_reg[357] ;
-  reg \g_plain_rf.mem_reg[358] ;
-  always @*
-    if (_0106_[6]) \g_plain_rf.mem_reg[358]  = _0107_[6];
-  assign \g_plain_rf.mem [358] = \g_plain_rf.mem_reg[358] ;
-  reg \g_plain_rf.mem_reg[359] ;
-  always @*
-    if (_0106_[7]) \g_plain_rf.mem_reg[359]  = _0107_[7];
-  assign \g_plain_rf.mem [359] = \g_plain_rf.mem_reg[359] ;
-  reg \g_plain_rf.mem_reg[360] ;
-  always @*
-    if (_0106_[8]) \g_plain_rf.mem_reg[360]  = _0107_[8];
-  assign \g_plain_rf.mem [360] = \g_plain_rf.mem_reg[360] ;
-  reg \g_plain_rf.mem_reg[361] ;
-  always @*
-    if (_0106_[9]) \g_plain_rf.mem_reg[361]  = _0107_[9];
-  assign \g_plain_rf.mem [361] = \g_plain_rf.mem_reg[361] ;
-  reg \g_plain_rf.mem_reg[362] ;
-  always @*
-    if (_0106_[10]) \g_plain_rf.mem_reg[362]  = _0107_[10];
-  assign \g_plain_rf.mem [362] = \g_plain_rf.mem_reg[362] ;
-  reg \g_plain_rf.mem_reg[363] ;
-  always @*
-    if (_0106_[11]) \g_plain_rf.mem_reg[363]  = _0107_[11];
-  assign \g_plain_rf.mem [363] = \g_plain_rf.mem_reg[363] ;
-  reg \g_plain_rf.mem_reg[364] ;
-  always @*
-    if (_0106_[12]) \g_plain_rf.mem_reg[364]  = _0107_[12];
-  assign \g_plain_rf.mem [364] = \g_plain_rf.mem_reg[364] ;
-  reg \g_plain_rf.mem_reg[365] ;
-  always @*
-    if (_0106_[13]) \g_plain_rf.mem_reg[365]  = _0107_[13];
-  assign \g_plain_rf.mem [365] = \g_plain_rf.mem_reg[365] ;
-  reg \g_plain_rf.mem_reg[366] ;
-  always @*
-    if (_0106_[14]) \g_plain_rf.mem_reg[366]  = _0107_[14];
-  assign \g_plain_rf.mem [366] = \g_plain_rf.mem_reg[366] ;
-  reg \g_plain_rf.mem_reg[367] ;
-  always @*
-    if (_0106_[15]) \g_plain_rf.mem_reg[367]  = _0107_[15];
-  assign \g_plain_rf.mem [367] = \g_plain_rf.mem_reg[367] ;
-  reg \g_plain_rf.mem_reg[368] ;
-  always @*
-    if (_0106_[16]) \g_plain_rf.mem_reg[368]  = _0107_[16];
-  assign \g_plain_rf.mem [368] = \g_plain_rf.mem_reg[368] ;
-  reg \g_plain_rf.mem_reg[369] ;
-  always @*
-    if (_0106_[17]) \g_plain_rf.mem_reg[369]  = _0107_[17];
-  assign \g_plain_rf.mem [369] = \g_plain_rf.mem_reg[369] ;
-  assign _0109_ = waddr_a_i == 5'h13;
-  reg \g_plain_rf.mem_reg[370] ;
-  always @*
-    if (_0106_[18]) \g_plain_rf.mem_reg[370]  = _0107_[18];
-  assign \g_plain_rf.mem [370] = \g_plain_rf.mem_reg[370] ;
-  reg \g_plain_rf.mem_reg[371] ;
-  always @*
-    if (_0106_[19]) \g_plain_rf.mem_reg[371]  = _0107_[19];
-  assign \g_plain_rf.mem [371] = \g_plain_rf.mem_reg[371] ;
-  reg \g_plain_rf.mem_reg[372] ;
-  always @*
-    if (_0106_[20]) \g_plain_rf.mem_reg[372]  = _0107_[20];
-  assign \g_plain_rf.mem [372] = \g_plain_rf.mem_reg[372] ;
-  reg \g_plain_rf.mem_reg[373] ;
-  always @*
-    if (_0106_[21]) \g_plain_rf.mem_reg[373]  = _0107_[21];
-  assign \g_plain_rf.mem [373] = \g_plain_rf.mem_reg[373] ;
-  reg \g_plain_rf.mem_reg[374] ;
-  always @*
-    if (_0106_[22]) \g_plain_rf.mem_reg[374]  = _0107_[22];
-  assign \g_plain_rf.mem [374] = \g_plain_rf.mem_reg[374] ;
-  reg \g_plain_rf.mem_reg[375] ;
-  always @*
-    if (_0106_[23]) \g_plain_rf.mem_reg[375]  = _0107_[23];
-  assign \g_plain_rf.mem [375] = \g_plain_rf.mem_reg[375] ;
-  reg \g_plain_rf.mem_reg[376] ;
-  always @*
-    if (_0106_[24]) \g_plain_rf.mem_reg[376]  = _0107_[24];
-  assign \g_plain_rf.mem [376] = \g_plain_rf.mem_reg[376] ;
-  reg \g_plain_rf.mem_reg[377] ;
-  always @*
-    if (_0106_[25]) \g_plain_rf.mem_reg[377]  = _0107_[25];
-  assign \g_plain_rf.mem [377] = \g_plain_rf.mem_reg[377] ;
-  reg \g_plain_rf.mem_reg[378] ;
-  always @*
-    if (_0106_[26]) \g_plain_rf.mem_reg[378]  = _0107_[26];
-  assign \g_plain_rf.mem [378] = \g_plain_rf.mem_reg[378] ;
-  reg \g_plain_rf.mem_reg[379] ;
-  always @*
-    if (_0106_[27]) \g_plain_rf.mem_reg[379]  = _0107_[27];
-  assign \g_plain_rf.mem [379] = \g_plain_rf.mem_reg[379] ;
-  assign _0112_ = we_a_i && _0109_;
-  reg \g_plain_rf.mem_reg[380] ;
-  always @*
-    if (_0106_[28]) \g_plain_rf.mem_reg[380]  = _0107_[28];
-  assign \g_plain_rf.mem [380] = \g_plain_rf.mem_reg[380] ;
-  reg \g_plain_rf.mem_reg[381] ;
-  always @*
-    if (_0106_[29]) \g_plain_rf.mem_reg[381]  = _0107_[29];
-  assign \g_plain_rf.mem [381] = \g_plain_rf.mem_reg[381] ;
-  reg \g_plain_rf.mem_reg[382] ;
-  always @*
-    if (_0106_[30]) \g_plain_rf.mem_reg[382]  = _0107_[30];
-  assign \g_plain_rf.mem [382] = \g_plain_rf.mem_reg[382] ;
-  reg \g_plain_rf.mem_reg[383] ;
-  always @*
-    if (_0106_[31]) \g_plain_rf.mem_reg[383]  = _0107_[31];
-  assign \g_plain_rf.mem [383] = \g_plain_rf.mem_reg[383] ;
-  reg \g_plain_rf.mem_reg[320] ;
-  always @*
-    if (_0110_[0]) \g_plain_rf.mem_reg[320]  = _0111_[0];
-  assign \g_plain_rf.mem [320] = \g_plain_rf.mem_reg[320] ;
-  reg \g_plain_rf.mem_reg[321] ;
-  always @*
-    if (_0110_[1]) \g_plain_rf.mem_reg[321]  = _0111_[1];
-  assign \g_plain_rf.mem [321] = \g_plain_rf.mem_reg[321] ;
-  reg \g_plain_rf.mem_reg[322] ;
-  always @*
-    if (_0110_[2]) \g_plain_rf.mem_reg[322]  = _0111_[2];
-  assign \g_plain_rf.mem [322] = \g_plain_rf.mem_reg[322] ;
-  reg \g_plain_rf.mem_reg[323] ;
-  always @*
-    if (_0110_[3]) \g_plain_rf.mem_reg[323]  = _0111_[3];
-  assign \g_plain_rf.mem [323] = \g_plain_rf.mem_reg[323] ;
-  reg \g_plain_rf.mem_reg[324] ;
-  always @*
-    if (_0110_[4]) \g_plain_rf.mem_reg[324]  = _0111_[4];
-  assign \g_plain_rf.mem [324] = \g_plain_rf.mem_reg[324] ;
-  reg \g_plain_rf.mem_reg[325] ;
-  always @*
-    if (_0110_[5]) \g_plain_rf.mem_reg[325]  = _0111_[5];
-  assign \g_plain_rf.mem [325] = \g_plain_rf.mem_reg[325] ;
-  reg \g_plain_rf.mem_reg[326] ;
-  always @*
-    if (_0110_[6]) \g_plain_rf.mem_reg[326]  = _0111_[6];
-  assign \g_plain_rf.mem [326] = \g_plain_rf.mem_reg[326] ;
-  reg \g_plain_rf.mem_reg[327] ;
-  always @*
-    if (_0110_[7]) \g_plain_rf.mem_reg[327]  = _0111_[7];
-  assign \g_plain_rf.mem [327] = \g_plain_rf.mem_reg[327] ;
-  reg \g_plain_rf.mem_reg[328] ;
-  always @*
-    if (_0110_[8]) \g_plain_rf.mem_reg[328]  = _0111_[8];
-  assign \g_plain_rf.mem [328] = \g_plain_rf.mem_reg[328] ;
-  reg \g_plain_rf.mem_reg[329] ;
-  always @*
-    if (_0110_[9]) \g_plain_rf.mem_reg[329]  = _0111_[9];
-  assign \g_plain_rf.mem [329] = \g_plain_rf.mem_reg[329] ;
-  reg \g_plain_rf.mem_reg[330] ;
-  always @*
-    if (_0110_[10]) \g_plain_rf.mem_reg[330]  = _0111_[10];
-  assign \g_plain_rf.mem [330] = \g_plain_rf.mem_reg[330] ;
-  reg \g_plain_rf.mem_reg[331] ;
-  always @*
-    if (_0110_[11]) \g_plain_rf.mem_reg[331]  = _0111_[11];
-  assign \g_plain_rf.mem [331] = \g_plain_rf.mem_reg[331] ;
-  assign _0113_ = waddr_a_i == 5'h14;
-  reg \g_plain_rf.mem_reg[332] ;
-  always @*
-    if (_0110_[12]) \g_plain_rf.mem_reg[332]  = _0111_[12];
-  assign \g_plain_rf.mem [332] = \g_plain_rf.mem_reg[332] ;
-  reg \g_plain_rf.mem_reg[333] ;
-  always @*
-    if (_0110_[13]) \g_plain_rf.mem_reg[333]  = _0111_[13];
-  assign \g_plain_rf.mem [333] = \g_plain_rf.mem_reg[333] ;
-  reg \g_plain_rf.mem_reg[334] ;
-  always @*
-    if (_0110_[14]) \g_plain_rf.mem_reg[334]  = _0111_[14];
-  assign \g_plain_rf.mem [334] = \g_plain_rf.mem_reg[334] ;
-  reg \g_plain_rf.mem_reg[335] ;
-  always @*
-    if (_0110_[15]) \g_plain_rf.mem_reg[335]  = _0111_[15];
-  assign \g_plain_rf.mem [335] = \g_plain_rf.mem_reg[335] ;
-  reg \g_plain_rf.mem_reg[336] ;
-  always @*
-    if (_0110_[16]) \g_plain_rf.mem_reg[336]  = _0111_[16];
-  assign \g_plain_rf.mem [336] = \g_plain_rf.mem_reg[336] ;
-  reg \g_plain_rf.mem_reg[337] ;
-  always @*
-    if (_0110_[17]) \g_plain_rf.mem_reg[337]  = _0111_[17];
-  assign \g_plain_rf.mem [337] = \g_plain_rf.mem_reg[337] ;
-  reg \g_plain_rf.mem_reg[338] ;
-  always @*
-    if (_0110_[18]) \g_plain_rf.mem_reg[338]  = _0111_[18];
-  assign \g_plain_rf.mem [338] = \g_plain_rf.mem_reg[338] ;
-  reg \g_plain_rf.mem_reg[339] ;
-  always @*
-    if (_0110_[19]) \g_plain_rf.mem_reg[339]  = _0111_[19];
-  assign \g_plain_rf.mem [339] = \g_plain_rf.mem_reg[339] ;
-  reg \g_plain_rf.mem_reg[340] ;
-  always @*
-    if (_0110_[20]) \g_plain_rf.mem_reg[340]  = _0111_[20];
-  assign \g_plain_rf.mem [340] = \g_plain_rf.mem_reg[340] ;
-  reg \g_plain_rf.mem_reg[341] ;
-  always @*
-    if (_0110_[21]) \g_plain_rf.mem_reg[341]  = _0111_[21];
-  assign \g_plain_rf.mem [341] = \g_plain_rf.mem_reg[341] ;
-  assign _0114_ = we_a_i && _0113_;
-  reg \g_plain_rf.mem_reg[342] ;
-  always @*
-    if (_0110_[22]) \g_plain_rf.mem_reg[342]  = _0111_[22];
-  assign \g_plain_rf.mem [342] = \g_plain_rf.mem_reg[342] ;
-  reg \g_plain_rf.mem_reg[343] ;
-  always @*
-    if (_0110_[23]) \g_plain_rf.mem_reg[343]  = _0111_[23];
-  assign \g_plain_rf.mem [343] = \g_plain_rf.mem_reg[343] ;
-  reg \g_plain_rf.mem_reg[344] ;
-  always @*
-    if (_0110_[24]) \g_plain_rf.mem_reg[344]  = _0111_[24];
-  assign \g_plain_rf.mem [344] = \g_plain_rf.mem_reg[344] ;
-  reg \g_plain_rf.mem_reg[345] ;
-  always @*
-    if (_0110_[25]) \g_plain_rf.mem_reg[345]  = _0111_[25];
-  assign \g_plain_rf.mem [345] = \g_plain_rf.mem_reg[345] ;
-  reg \g_plain_rf.mem_reg[346] ;
-  always @*
-    if (_0110_[26]) \g_plain_rf.mem_reg[346]  = _0111_[26];
-  assign \g_plain_rf.mem [346] = \g_plain_rf.mem_reg[346] ;
-  reg \g_plain_rf.mem_reg[347] ;
-  always @*
-    if (_0110_[27]) \g_plain_rf.mem_reg[347]  = _0111_[27];
-  assign \g_plain_rf.mem [347] = \g_plain_rf.mem_reg[347] ;
-  reg \g_plain_rf.mem_reg[348] ;
-  always @*
-    if (_0110_[28]) \g_plain_rf.mem_reg[348]  = _0111_[28];
-  assign \g_plain_rf.mem [348] = \g_plain_rf.mem_reg[348] ;
-  reg \g_plain_rf.mem_reg[349] ;
-  always @*
-    if (_0110_[29]) \g_plain_rf.mem_reg[349]  = _0111_[29];
-  assign \g_plain_rf.mem [349] = \g_plain_rf.mem_reg[349] ;
-  reg \g_plain_rf.mem_reg[350] ;
-  always @*
-    if (_0110_[30]) \g_plain_rf.mem_reg[350]  = _0111_[30];
-  assign \g_plain_rf.mem [350] = \g_plain_rf.mem_reg[350] ;
-  reg \g_plain_rf.mem_reg[351] ;
-  always @*
-    if (_0110_[31]) \g_plain_rf.mem_reg[351]  = _0111_[31];
-  assign \g_plain_rf.mem [351] = \g_plain_rf.mem_reg[351] ;
-  reg \g_plain_rf.mem_reg[288] ;
-  always @*
-    if (_0115_[0]) \g_plain_rf.mem_reg[288]  = _0116_[0];
-  assign \g_plain_rf.mem [288] = \g_plain_rf.mem_reg[288] ;
-  reg \g_plain_rf.mem_reg[289] ;
-  always @*
-    if (_0115_[1]) \g_plain_rf.mem_reg[289]  = _0116_[1];
-  assign \g_plain_rf.mem [289] = \g_plain_rf.mem_reg[289] ;
-  reg \g_plain_rf.mem_reg[290] ;
-  always @*
-    if (_0115_[2]) \g_plain_rf.mem_reg[290]  = _0116_[2];
-  assign \g_plain_rf.mem [290] = \g_plain_rf.mem_reg[290] ;
-  reg \g_plain_rf.mem_reg[291] ;
-  always @*
-    if (_0115_[3]) \g_plain_rf.mem_reg[291]  = _0116_[3];
-  assign \g_plain_rf.mem [291] = \g_plain_rf.mem_reg[291] ;
-  reg \g_plain_rf.mem_reg[292] ;
-  always @*
-    if (_0115_[4]) \g_plain_rf.mem_reg[292]  = _0116_[4];
-  assign \g_plain_rf.mem [292] = \g_plain_rf.mem_reg[292] ;
-  reg \g_plain_rf.mem_reg[293] ;
-  always @*
-    if (_0115_[5]) \g_plain_rf.mem_reg[293]  = _0116_[5];
-  assign \g_plain_rf.mem [293] = \g_plain_rf.mem_reg[293] ;
-  assign _0117_ = waddr_a_i == 5'h15;
-  reg \g_plain_rf.mem_reg[294] ;
-  always @*
-    if (_0115_[6]) \g_plain_rf.mem_reg[294]  = _0116_[6];
-  assign \g_plain_rf.mem [294] = \g_plain_rf.mem_reg[294] ;
-  reg \g_plain_rf.mem_reg[295] ;
-  always @*
-    if (_0115_[7]) \g_plain_rf.mem_reg[295]  = _0116_[7];
-  assign \g_plain_rf.mem [295] = \g_plain_rf.mem_reg[295] ;
-  reg \g_plain_rf.mem_reg[296] ;
-  always @*
-    if (_0115_[8]) \g_plain_rf.mem_reg[296]  = _0116_[8];
-  assign \g_plain_rf.mem [296] = \g_plain_rf.mem_reg[296] ;
-  reg \g_plain_rf.mem_reg[297] ;
-  always @*
-    if (_0115_[9]) \g_plain_rf.mem_reg[297]  = _0116_[9];
-  assign \g_plain_rf.mem [297] = \g_plain_rf.mem_reg[297] ;
-  reg \g_plain_rf.mem_reg[298] ;
-  always @*
-    if (_0115_[10]) \g_plain_rf.mem_reg[298]  = _0116_[10];
-  assign \g_plain_rf.mem [298] = \g_plain_rf.mem_reg[298] ;
-  reg \g_plain_rf.mem_reg[299] ;
-  always @*
-    if (_0115_[11]) \g_plain_rf.mem_reg[299]  = _0116_[11];
-  assign \g_plain_rf.mem [299] = \g_plain_rf.mem_reg[299] ;
-  reg \g_plain_rf.mem_reg[300] ;
-  always @*
-    if (_0115_[12]) \g_plain_rf.mem_reg[300]  = _0116_[12];
-  assign \g_plain_rf.mem [300] = \g_plain_rf.mem_reg[300] ;
-  reg \g_plain_rf.mem_reg[301] ;
-  always @*
-    if (_0115_[13]) \g_plain_rf.mem_reg[301]  = _0116_[13];
-  assign \g_plain_rf.mem [301] = \g_plain_rf.mem_reg[301] ;
-  reg \g_plain_rf.mem_reg[302] ;
-  always @*
-    if (_0115_[14]) \g_plain_rf.mem_reg[302]  = _0116_[14];
-  assign \g_plain_rf.mem [302] = \g_plain_rf.mem_reg[302] ;
-  reg \g_plain_rf.mem_reg[303] ;
-  always @*
-    if (_0115_[15]) \g_plain_rf.mem_reg[303]  = _0116_[15];
-  assign \g_plain_rf.mem [303] = \g_plain_rf.mem_reg[303] ;
-  assign _0131_ = ~ { 1'h0, raddr_b_i };
-  assign _0118_ = we_a_i && _0117_;
-  reg \g_plain_rf.mem_reg[304] ;
-  always @*
-    if (_0115_[16]) \g_plain_rf.mem_reg[304]  = _0116_[16];
-  assign \g_plain_rf.mem [304] = \g_plain_rf.mem_reg[304] ;
-  reg \g_plain_rf.mem_reg[305] ;
-  always @*
-    if (_0115_[17]) \g_plain_rf.mem_reg[305]  = _0116_[17];
-  assign \g_plain_rf.mem [305] = \g_plain_rf.mem_reg[305] ;
-  reg \g_plain_rf.mem_reg[306] ;
-  always @*
-    if (_0115_[18]) \g_plain_rf.mem_reg[306]  = _0116_[18];
-  assign \g_plain_rf.mem [306] = \g_plain_rf.mem_reg[306] ;
-  reg \g_plain_rf.mem_reg[307] ;
-  always @*
-    if (_0115_[19]) \g_plain_rf.mem_reg[307]  = _0116_[19];
-  assign \g_plain_rf.mem [307] = \g_plain_rf.mem_reg[307] ;
-  reg \g_plain_rf.mem_reg[308] ;
-  always @*
-    if (_0115_[20]) \g_plain_rf.mem_reg[308]  = _0116_[20];
-  assign \g_plain_rf.mem [308] = \g_plain_rf.mem_reg[308] ;
-  reg \g_plain_rf.mem_reg[309] ;
-  always @*
-    if (_0115_[21]) \g_plain_rf.mem_reg[309]  = _0116_[21];
-  assign \g_plain_rf.mem [309] = \g_plain_rf.mem_reg[309] ;
-  reg \g_plain_rf.mem_reg[310] ;
-  always @*
-    if (_0115_[22]) \g_plain_rf.mem_reg[310]  = _0116_[22];
-  assign \g_plain_rf.mem [310] = \g_plain_rf.mem_reg[310] ;
-  reg \g_plain_rf.mem_reg[311] ;
-  always @*
-    if (_0115_[23]) \g_plain_rf.mem_reg[311]  = _0116_[23];
-  assign \g_plain_rf.mem [311] = \g_plain_rf.mem_reg[311] ;
-  reg \g_plain_rf.mem_reg[312] ;
-  always @*
-    if (_0115_[24]) \g_plain_rf.mem_reg[312]  = _0116_[24];
-  assign \g_plain_rf.mem [312] = \g_plain_rf.mem_reg[312] ;
-  reg \g_plain_rf.mem_reg[313] ;
-  always @*
-    if (_0115_[25]) \g_plain_rf.mem_reg[313]  = _0116_[25];
-  assign \g_plain_rf.mem [313] = \g_plain_rf.mem_reg[313] ;
-  reg \g_plain_rf.mem_reg[314] ;
-  always @*
-    if (_0115_[26]) \g_plain_rf.mem_reg[314]  = _0116_[26];
-  assign \g_plain_rf.mem [314] = \g_plain_rf.mem_reg[314] ;
-  reg \g_plain_rf.mem_reg[315] ;
-  always @*
-    if (_0115_[27]) \g_plain_rf.mem_reg[315]  = _0116_[27];
-  assign \g_plain_rf.mem [315] = \g_plain_rf.mem_reg[315] ;
-  reg \g_plain_rf.mem_reg[316] ;
-  always @*
-    if (_0115_[28]) \g_plain_rf.mem_reg[316]  = _0116_[28];
-  assign \g_plain_rf.mem [316] = \g_plain_rf.mem_reg[316] ;
-  reg \g_plain_rf.mem_reg[317] ;
-  always @*
-    if (_0115_[29]) \g_plain_rf.mem_reg[317]  = _0116_[29];
-  assign \g_plain_rf.mem [317] = \g_plain_rf.mem_reg[317] ;
-  reg \g_plain_rf.mem_reg[318] ;
-  always @*
-    if (_0115_[30]) \g_plain_rf.mem_reg[318]  = _0116_[30];
-  assign \g_plain_rf.mem [318] = \g_plain_rf.mem_reg[318] ;
-  reg \g_plain_rf.mem_reg[319] ;
-  always @*
-    if (_0115_[31]) \g_plain_rf.mem_reg[319]  = _0116_[31];
-  assign \g_plain_rf.mem [319] = \g_plain_rf.mem_reg[319] ;
-  assign _0121_ = waddr_a_i == 5'h16;
-  reg \g_plain_rf.mem_reg[256] ;
-  always @*
-    if (_0119_[0]) \g_plain_rf.mem_reg[256]  = _0120_[0];
-  assign \g_plain_rf.mem [256] = \g_plain_rf.mem_reg[256] ;
-  reg \g_plain_rf.mem_reg[257] ;
-  always @*
-    if (_0119_[1]) \g_plain_rf.mem_reg[257]  = _0120_[1];
-  assign \g_plain_rf.mem [257] = \g_plain_rf.mem_reg[257] ;
-  reg \g_plain_rf.mem_reg[258] ;
-  always @*
-    if (_0119_[2]) \g_plain_rf.mem_reg[258]  = _0120_[2];
-  assign \g_plain_rf.mem [258] = \g_plain_rf.mem_reg[258] ;
-  reg \g_plain_rf.mem_reg[259] ;
-  always @*
-    if (_0119_[3]) \g_plain_rf.mem_reg[259]  = _0120_[3];
-  assign \g_plain_rf.mem [259] = \g_plain_rf.mem_reg[259] ;
-  reg \g_plain_rf.mem_reg[260] ;
-  always @*
-    if (_0119_[4]) \g_plain_rf.mem_reg[260]  = _0120_[4];
-  assign \g_plain_rf.mem [260] = \g_plain_rf.mem_reg[260] ;
-  reg \g_plain_rf.mem_reg[261] ;
-  always @*
-    if (_0119_[5]) \g_plain_rf.mem_reg[261]  = _0120_[5];
-  assign \g_plain_rf.mem [261] = \g_plain_rf.mem_reg[261] ;
-  reg \g_plain_rf.mem_reg[262] ;
-  always @*
-    if (_0119_[6]) \g_plain_rf.mem_reg[262]  = _0120_[6];
-  assign \g_plain_rf.mem [262] = \g_plain_rf.mem_reg[262] ;
-  reg \g_plain_rf.mem_reg[263] ;
-  always @*
-    if (_0119_[7]) \g_plain_rf.mem_reg[263]  = _0120_[7];
-  assign \g_plain_rf.mem [263] = \g_plain_rf.mem_reg[263] ;
-  reg \g_plain_rf.mem_reg[264] ;
-  always @*
-    if (_0119_[8]) \g_plain_rf.mem_reg[264]  = _0120_[8];
-  assign \g_plain_rf.mem [264] = \g_plain_rf.mem_reg[264] ;
-  reg \g_plain_rf.mem_reg[265] ;
-  always @*
-    if (_0119_[9]) \g_plain_rf.mem_reg[265]  = _0120_[9];
-  assign \g_plain_rf.mem [265] = \g_plain_rf.mem_reg[265] ;
-  assign _0122_ = we_a_i && _0121_;
-  reg \g_plain_rf.mem_reg[266] ;
-  always @*
-    if (_0119_[10]) \g_plain_rf.mem_reg[266]  = _0120_[10];
-  assign \g_plain_rf.mem [266] = \g_plain_rf.mem_reg[266] ;
-  reg \g_plain_rf.mem_reg[267] ;
-  always @*
-    if (_0119_[11]) \g_plain_rf.mem_reg[267]  = _0120_[11];
-  assign \g_plain_rf.mem [267] = \g_plain_rf.mem_reg[267] ;
-  reg \g_plain_rf.mem_reg[268] ;
-  always @*
-    if (_0119_[12]) \g_plain_rf.mem_reg[268]  = _0120_[12];
-  assign \g_plain_rf.mem [268] = \g_plain_rf.mem_reg[268] ;
-  reg \g_plain_rf.mem_reg[269] ;
-  always @*
-    if (_0119_[13]) \g_plain_rf.mem_reg[269]  = _0120_[13];
-  assign \g_plain_rf.mem [269] = \g_plain_rf.mem_reg[269] ;
-  reg \g_plain_rf.mem_reg[270] ;
-  always @*
-    if (_0119_[14]) \g_plain_rf.mem_reg[270]  = _0120_[14];
-  assign \g_plain_rf.mem [270] = \g_plain_rf.mem_reg[270] ;
-  reg \g_plain_rf.mem_reg[271] ;
-  always @*
-    if (_0119_[15]) \g_plain_rf.mem_reg[271]  = _0120_[15];
-  assign \g_plain_rf.mem [271] = \g_plain_rf.mem_reg[271] ;
-  reg \g_plain_rf.mem_reg[272] ;
-  always @*
-    if (_0119_[16]) \g_plain_rf.mem_reg[272]  = _0120_[16];
-  assign \g_plain_rf.mem [272] = \g_plain_rf.mem_reg[272] ;
-  reg \g_plain_rf.mem_reg[273] ;
-  always @*
-    if (_0119_[17]) \g_plain_rf.mem_reg[273]  = _0120_[17];
-  assign \g_plain_rf.mem [273] = \g_plain_rf.mem_reg[273] ;
-  reg \g_plain_rf.mem_reg[274] ;
-  always @*
-    if (_0119_[18]) \g_plain_rf.mem_reg[274]  = _0120_[18];
-  assign \g_plain_rf.mem [274] = \g_plain_rf.mem_reg[274] ;
-  reg \g_plain_rf.mem_reg[275] ;
-  always @*
-    if (_0119_[19]) \g_plain_rf.mem_reg[275]  = _0120_[19];
-  assign \g_plain_rf.mem [275] = \g_plain_rf.mem_reg[275] ;
-  reg \g_plain_rf.mem_reg[276] ;
-  always @*
-    if (_0119_[20]) \g_plain_rf.mem_reg[276]  = _0120_[20];
-  assign \g_plain_rf.mem [276] = \g_plain_rf.mem_reg[276] ;
-  reg \g_plain_rf.mem_reg[277] ;
-  always @*
-    if (_0119_[21]) \g_plain_rf.mem_reg[277]  = _0120_[21];
-  assign \g_plain_rf.mem [277] = \g_plain_rf.mem_reg[277] ;
-  reg \g_plain_rf.mem_reg[278] ;
-  always @*
-    if (_0119_[22]) \g_plain_rf.mem_reg[278]  = _0120_[22];
-  assign \g_plain_rf.mem [278] = \g_plain_rf.mem_reg[278] ;
-  reg \g_plain_rf.mem_reg[279] ;
-  always @*
-    if (_0119_[23]) \g_plain_rf.mem_reg[279]  = _0120_[23];
-  assign \g_plain_rf.mem [279] = \g_plain_rf.mem_reg[279] ;
-  reg \g_plain_rf.mem_reg[280] ;
-  always @*
-    if (_0119_[24]) \g_plain_rf.mem_reg[280]  = _0120_[24];
-  assign \g_plain_rf.mem [280] = \g_plain_rf.mem_reg[280] ;
-  reg \g_plain_rf.mem_reg[281] ;
-  always @*
-    if (_0119_[25]) \g_plain_rf.mem_reg[281]  = _0120_[25];
-  assign \g_plain_rf.mem [281] = \g_plain_rf.mem_reg[281] ;
-  reg \g_plain_rf.mem_reg[282] ;
-  always @*
-    if (_0119_[26]) \g_plain_rf.mem_reg[282]  = _0120_[26];
-  assign \g_plain_rf.mem [282] = \g_plain_rf.mem_reg[282] ;
-  reg \g_plain_rf.mem_reg[283] ;
-  always @*
-    if (_0119_[27]) \g_plain_rf.mem_reg[283]  = _0120_[27];
-  assign \g_plain_rf.mem [283] = \g_plain_rf.mem_reg[283] ;
-  reg \g_plain_rf.mem_reg[284] ;
-  always @*
-    if (_0119_[28]) \g_plain_rf.mem_reg[284]  = _0120_[28];
-  assign \g_plain_rf.mem [284] = \g_plain_rf.mem_reg[284] ;
-  reg \g_plain_rf.mem_reg[285] ;
-  always @*
-    if (_0119_[29]) \g_plain_rf.mem_reg[285]  = _0120_[29];
-  assign \g_plain_rf.mem [285] = \g_plain_rf.mem_reg[285] ;
-  assign _0125_ = waddr_a_i == 5'h17;
-  reg \g_plain_rf.mem_reg[286] ;
-  always @*
-    if (_0119_[30]) \g_plain_rf.mem_reg[286]  = _0120_[30];
-  assign \g_plain_rf.mem [286] = \g_plain_rf.mem_reg[286] ;
-  reg \g_plain_rf.mem_reg[287] ;
-  always @*
-    if (_0119_[31]) \g_plain_rf.mem_reg[287]  = _0120_[31];
-  assign \g_plain_rf.mem [287] = \g_plain_rf.mem_reg[287] ;
-  reg \g_plain_rf.mem_reg[224] ;
-  always @*
-    if (_0123_[0]) \g_plain_rf.mem_reg[224]  = _0124_[0];
-  assign \g_plain_rf.mem [224] = \g_plain_rf.mem_reg[224] ;
-  reg \g_plain_rf.mem_reg[225] ;
-  always @*
-    if (_0123_[1]) \g_plain_rf.mem_reg[225]  = _0124_[1];
-  assign \g_plain_rf.mem [225] = \g_plain_rf.mem_reg[225] ;
-  reg \g_plain_rf.mem_reg[226] ;
-  always @*
-    if (_0123_[2]) \g_plain_rf.mem_reg[226]  = _0124_[2];
-  assign \g_plain_rf.mem [226] = \g_plain_rf.mem_reg[226] ;
-  reg \g_plain_rf.mem_reg[227] ;
-  always @*
-    if (_0123_[3]) \g_plain_rf.mem_reg[227]  = _0124_[3];
-  assign \g_plain_rf.mem [227] = \g_plain_rf.mem_reg[227] ;
-  assign _0126_ = we_a_i && _0125_;
-  reg \g_plain_rf.mem_reg[228] ;
-  always @*
-    if (_0123_[4]) \g_plain_rf.mem_reg[228]  = _0124_[4];
-  assign \g_plain_rf.mem [228] = \g_plain_rf.mem_reg[228] ;
-  reg \g_plain_rf.mem_reg[229] ;
-  always @*
-    if (_0123_[5]) \g_plain_rf.mem_reg[229]  = _0124_[5];
-  assign \g_plain_rf.mem [229] = \g_plain_rf.mem_reg[229] ;
-  reg \g_plain_rf.mem_reg[230] ;
-  always @*
-    if (_0123_[6]) \g_plain_rf.mem_reg[230]  = _0124_[6];
-  assign \g_plain_rf.mem [230] = \g_plain_rf.mem_reg[230] ;
-  reg \g_plain_rf.mem_reg[231] ;
-  always @*
-    if (_0123_[7]) \g_plain_rf.mem_reg[231]  = _0124_[7];
-  assign \g_plain_rf.mem [231] = \g_plain_rf.mem_reg[231] ;
-  reg \g_plain_rf.mem_reg[232] ;
-  always @*
-    if (_0123_[8]) \g_plain_rf.mem_reg[232]  = _0124_[8];
-  assign \g_plain_rf.mem [232] = \g_plain_rf.mem_reg[232] ;
-  reg \g_plain_rf.mem_reg[233] ;
-  always @*
-    if (_0123_[9]) \g_plain_rf.mem_reg[233]  = _0124_[9];
-  assign \g_plain_rf.mem [233] = \g_plain_rf.mem_reg[233] ;
-  reg \g_plain_rf.mem_reg[234] ;
-  always @*
-    if (_0123_[10]) \g_plain_rf.mem_reg[234]  = _0124_[10];
-  assign \g_plain_rf.mem [234] = \g_plain_rf.mem_reg[234] ;
-  reg \g_plain_rf.mem_reg[235] ;
-  always @*
-    if (_0123_[11]) \g_plain_rf.mem_reg[235]  = _0124_[11];
-  assign \g_plain_rf.mem [235] = \g_plain_rf.mem_reg[235] ;
-  reg \g_plain_rf.mem_reg[236] ;
-  always @*
-    if (_0123_[12]) \g_plain_rf.mem_reg[236]  = _0124_[12];
-  assign \g_plain_rf.mem [236] = \g_plain_rf.mem_reg[236] ;
-  reg \g_plain_rf.mem_reg[237] ;
-  always @*
-    if (_0123_[13]) \g_plain_rf.mem_reg[237]  = _0124_[13];
-  assign \g_plain_rf.mem [237] = \g_plain_rf.mem_reg[237] ;
-  reg \g_plain_rf.mem_reg[238] ;
-  always @*
-    if (_0123_[14]) \g_plain_rf.mem_reg[238]  = _0124_[14];
-  assign \g_plain_rf.mem [238] = \g_plain_rf.mem_reg[238] ;
-  reg \g_plain_rf.mem_reg[239] ;
-  always @*
-    if (_0123_[15]) \g_plain_rf.mem_reg[239]  = _0124_[15];
-  assign \g_plain_rf.mem [239] = \g_plain_rf.mem_reg[239] ;
-  reg \g_plain_rf.mem_reg[240] ;
-  always @*
-    if (_0123_[16]) \g_plain_rf.mem_reg[240]  = _0124_[16];
-  assign \g_plain_rf.mem [240] = \g_plain_rf.mem_reg[240] ;
-  reg \g_plain_rf.mem_reg[241] ;
-  always @*
-    if (_0123_[17]) \g_plain_rf.mem_reg[241]  = _0124_[17];
-  assign \g_plain_rf.mem [241] = \g_plain_rf.mem_reg[241] ;
-  reg \g_plain_rf.mem_reg[242] ;
-  always @*
-    if (_0123_[18]) \g_plain_rf.mem_reg[242]  = _0124_[18];
-  assign \g_plain_rf.mem [242] = \g_plain_rf.mem_reg[242] ;
-  reg \g_plain_rf.mem_reg[243] ;
-  always @*
-    if (_0123_[19]) \g_plain_rf.mem_reg[243]  = _0124_[19];
-  assign \g_plain_rf.mem [243] = \g_plain_rf.mem_reg[243] ;
-  reg \g_plain_rf.mem_reg[244] ;
-  always @*
-    if (_0123_[20]) \g_plain_rf.mem_reg[244]  = _0124_[20];
-  assign \g_plain_rf.mem [244] = \g_plain_rf.mem_reg[244] ;
-  reg \g_plain_rf.mem_reg[245] ;
-  always @*
-    if (_0123_[21]) \g_plain_rf.mem_reg[245]  = _0124_[21];
-  assign \g_plain_rf.mem [245] = \g_plain_rf.mem_reg[245] ;
-  reg \g_plain_rf.mem_reg[246] ;
-  always @*
-    if (_0123_[22]) \g_plain_rf.mem_reg[246]  = _0124_[22];
-  assign \g_plain_rf.mem [246] = \g_plain_rf.mem_reg[246] ;
-  reg \g_plain_rf.mem_reg[247] ;
-  always @*
-    if (_0123_[23]) \g_plain_rf.mem_reg[247]  = _0124_[23];
-  assign \g_plain_rf.mem [247] = \g_plain_rf.mem_reg[247] ;
-  assign _0127_ = waddr_a_i == 5'h18;
-  reg \g_plain_rf.mem_reg[248] ;
-  always @*
-    if (_0123_[24]) \g_plain_rf.mem_reg[248]  = _0124_[24];
-  assign \g_plain_rf.mem [248] = \g_plain_rf.mem_reg[248] ;
-  reg \g_plain_rf.mem_reg[249] ;
-  always @*
-    if (_0123_[25]) \g_plain_rf.mem_reg[249]  = _0124_[25];
-  assign \g_plain_rf.mem [249] = \g_plain_rf.mem_reg[249] ;
-  reg \g_plain_rf.mem_reg[250] ;
-  always @*
-    if (_0123_[26]) \g_plain_rf.mem_reg[250]  = _0124_[26];
-  assign \g_plain_rf.mem [250] = \g_plain_rf.mem_reg[250] ;
-  reg \g_plain_rf.mem_reg[251] ;
-  always @*
-    if (_0123_[27]) \g_plain_rf.mem_reg[251]  = _0124_[27];
-  assign \g_plain_rf.mem [251] = \g_plain_rf.mem_reg[251] ;
-  reg \g_plain_rf.mem_reg[252] ;
-  always @*
-    if (_0123_[28]) \g_plain_rf.mem_reg[252]  = _0124_[28];
-  assign \g_plain_rf.mem [252] = \g_plain_rf.mem_reg[252] ;
-  reg \g_plain_rf.mem_reg[253] ;
-  always @*
-    if (_0123_[29]) \g_plain_rf.mem_reg[253]  = _0124_[29];
-  assign \g_plain_rf.mem [253] = \g_plain_rf.mem_reg[253] ;
-  reg \g_plain_rf.mem_reg[254] ;
-  always @*
-    if (_0123_[30]) \g_plain_rf.mem_reg[254]  = _0124_[30];
-  assign \g_plain_rf.mem [254] = \g_plain_rf.mem_reg[254] ;
-  reg \g_plain_rf.mem_reg[255] ;
-  always @*
-    if (_0123_[31]) \g_plain_rf.mem_reg[255]  = _0124_[31];
-  assign \g_plain_rf.mem [255] = \g_plain_rf.mem_reg[255] ;
-  assign _0130_ = we_a_i && _0127_;
-  reg \g_plain_rf.mem_reg[192] ;
-  always @*
-    if (_0128_[0]) \g_plain_rf.mem_reg[192]  = _0129_[0];
-  assign \g_plain_rf.mem [192] = \g_plain_rf.mem_reg[192] ;
-  reg \g_plain_rf.mem_reg[193] ;
-  always @*
-    if (_0128_[1]) \g_plain_rf.mem_reg[193]  = _0129_[1];
-  assign \g_plain_rf.mem [193] = \g_plain_rf.mem_reg[193] ;
-  reg \g_plain_rf.mem_reg[194] ;
-  always @*
-    if (_0128_[2]) \g_plain_rf.mem_reg[194]  = _0129_[2];
-  assign \g_plain_rf.mem [194] = \g_plain_rf.mem_reg[194] ;
-  reg \g_plain_rf.mem_reg[195] ;
-  always @*
-    if (_0128_[3]) \g_plain_rf.mem_reg[195]  = _0129_[3];
-  assign \g_plain_rf.mem [195] = \g_plain_rf.mem_reg[195] ;
-  reg \g_plain_rf.mem_reg[196] ;
-  always @*
-    if (_0128_[4]) \g_plain_rf.mem_reg[196]  = _0129_[4];
-  assign \g_plain_rf.mem [196] = \g_plain_rf.mem_reg[196] ;
-  reg \g_plain_rf.mem_reg[197] ;
-  always @*
-    if (_0128_[5]) \g_plain_rf.mem_reg[197]  = _0129_[5];
-  assign \g_plain_rf.mem [197] = \g_plain_rf.mem_reg[197] ;
-  reg \g_plain_rf.mem_reg[198] ;
-  always @*
-    if (_0128_[6]) \g_plain_rf.mem_reg[198]  = _0129_[6];
-  assign \g_plain_rf.mem [198] = \g_plain_rf.mem_reg[198] ;
-  reg \g_plain_rf.mem_reg[199] ;
-  always @*
-    if (_0128_[7]) \g_plain_rf.mem_reg[199]  = _0129_[7];
-  assign \g_plain_rf.mem [199] = \g_plain_rf.mem_reg[199] ;
-  assign _0132_[31:0] = _0131_[0] ? \g_plain_rf.mem [63:32] : \g_plain_rf.mem [31:0];
-  assign _0132_[63:32] = _0131_[0] ? \g_plain_rf.mem [127:96] : \g_plain_rf.mem [95:64];
-  assign _0132_[95:64] = _0131_[0] ? \g_plain_rf.mem [191:160] : \g_plain_rf.mem [159:128];
-  assign _0132_[127:96] = _0131_[0] ? \g_plain_rf.mem [255:224] : \g_plain_rf.mem [223:192];
-  assign _0132_[159:128] = _0131_[0] ? \g_plain_rf.mem [319:288] : \g_plain_rf.mem [287:256];
-  assign _0132_[191:160] = _0131_[0] ? \g_plain_rf.mem [383:352] : \g_plain_rf.mem [351:320];
-  assign _0132_[223:192] = _0131_[0] ? \g_plain_rf.mem [447:416] : \g_plain_rf.mem [415:384];
-  assign _0132_[255:224] = _0131_[0] ? \g_plain_rf.mem [511:480] : \g_plain_rf.mem [479:448];
-  assign _0132_[287:256] = _0131_[0] ? \g_plain_rf.mem [575:544] : \g_plain_rf.mem [543:512];
-  assign _0132_[319:288] = _0131_[0] ? \g_plain_rf.mem [639:608] : \g_plain_rf.mem [607:576];
-  assign _0132_[351:320] = _0131_[0] ? \g_plain_rf.mem [703:672] : \g_plain_rf.mem [671:640];
-  assign _0132_[383:352] = _0131_[0] ? \g_plain_rf.mem [767:736] : \g_plain_rf.mem [735:704];
-  assign _0132_[415:384] = _0131_[0] ? \g_plain_rf.mem [831:800] : \g_plain_rf.mem [799:768];
-  assign _0132_[447:416] = _0131_[0] ? \g_plain_rf.mem [895:864] : \g_plain_rf.mem [863:832];
-  assign _0132_[479:448] = _0131_[0] ? \g_plain_rf.mem [959:928] : \g_plain_rf.mem [927:896];
-  assign _0132_[511:480] = _0131_[0] ? 32'd0 : \g_plain_rf.mem [991:960];
-  assign _0133_[31:0] = _0131_[1] ? _0132_[63:32] : _0132_[31:0];
-  assign _0133_[63:32] = _0131_[1] ? _0132_[127:96] : _0132_[95:64];
-  assign _0133_[95:64] = _0131_[1] ? _0132_[191:160] : _0132_[159:128];
-  assign _0133_[127:96] = _0131_[1] ? _0132_[255:224] : _0132_[223:192];
-  assign _0133_[159:128] = _0131_[1] ? _0132_[319:288] : _0132_[287:256];
-  assign _0133_[191:160] = _0131_[1] ? _0132_[383:352] : _0132_[351:320];
-  assign _0133_[223:192] = _0131_[1] ? _0132_[447:416] : _0132_[415:384];
-  assign _0133_[255:224] = _0131_[1] ? _0132_[511:480] : _0132_[479:448];
-  assign _0134_[31:0] = _0131_[2] ? _0133_[63:32] : _0133_[31:0];
-  assign _0134_[63:32] = _0131_[2] ? _0133_[127:96] : _0133_[95:64];
-  assign _0134_[95:64] = _0131_[2] ? _0133_[191:160] : _0133_[159:128];
-  assign _0134_[127:96] = _0131_[2] ? _0133_[255:224] : _0133_[223:192];
-  assign _0135_[31:0] = _0131_[3] ? _0134_[63:32] : _0134_[31:0];
-  assign _0135_[63:32] = _0131_[3] ? _0134_[127:96] : _0134_[95:64];
-  assign _0136_ = _0131_[4] ? _0135_[63:32] : _0135_[31:0];
-  assign _0137_[31:0] = _0053_[0] ? \g_plain_rf.mem [63:32] : \g_plain_rf.mem [31:0];
-  assign _0137_[63:32] = _0053_[0] ? \g_plain_rf.mem [127:96] : \g_plain_rf.mem [95:64];
-  assign _0137_[95:64] = _0053_[0] ? \g_plain_rf.mem [191:160] : \g_plain_rf.mem [159:128];
-  assign _0137_[127:96] = _0053_[0] ? \g_plain_rf.mem [255:224] : \g_plain_rf.mem [223:192];
-  assign _0137_[159:128] = _0053_[0] ? \g_plain_rf.mem [319:288] : \g_plain_rf.mem [287:256];
-  assign _0137_[191:160] = _0053_[0] ? \g_plain_rf.mem [383:352] : \g_plain_rf.mem [351:320];
-  assign _0137_[223:192] = _0053_[0] ? \g_plain_rf.mem [447:416] : \g_plain_rf.mem [415:384];
-  assign _0137_[255:224] = _0053_[0] ? \g_plain_rf.mem [511:480] : \g_plain_rf.mem [479:448];
-  assign _0137_[287:256] = _0053_[0] ? \g_plain_rf.mem [575:544] : \g_plain_rf.mem [543:512];
-  assign _0137_[319:288] = _0053_[0] ? \g_plain_rf.mem [639:608] : \g_plain_rf.mem [607:576];
-  assign _0137_[351:320] = _0053_[0] ? \g_plain_rf.mem [703:672] : \g_plain_rf.mem [671:640];
-  assign _0137_[383:352] = _0053_[0] ? \g_plain_rf.mem [767:736] : \g_plain_rf.mem [735:704];
-  assign _0137_[415:384] = _0053_[0] ? \g_plain_rf.mem [831:800] : \g_plain_rf.mem [799:768];
-  assign _0137_[447:416] = _0053_[0] ? \g_plain_rf.mem [895:864] : \g_plain_rf.mem [863:832];
-  assign _0137_[479:448] = _0053_[0] ? \g_plain_rf.mem [959:928] : \g_plain_rf.mem [927:896];
-  assign _0137_[511:480] = _0053_[0] ? 32'd0 : \g_plain_rf.mem [991:960];
-  assign _0138_[31:0] = _0053_[1] ? _0137_[63:32] : _0137_[31:0];
-  assign _0138_[63:32] = _0053_[1] ? _0137_[127:96] : _0137_[95:64];
-  assign _0138_[95:64] = _0053_[1] ? _0137_[191:160] : _0137_[159:128];
-  assign _0138_[127:96] = _0053_[1] ? _0137_[255:224] : _0137_[223:192];
-  assign _0138_[159:128] = _0053_[1] ? _0137_[319:288] : _0137_[287:256];
-  assign _0138_[191:160] = _0053_[1] ? _0137_[383:352] : _0137_[351:320];
-  assign _0138_[223:192] = _0053_[1] ? _0137_[447:416] : _0137_[415:384];
-  assign _0138_[255:224] = _0053_[1] ? _0137_[511:480] : _0137_[479:448];
-  assign _0139_[31:0] = _0053_[2] ? _0138_[63:32] : _0138_[31:0];
-  assign _0139_[63:32] = _0053_[2] ? _0138_[127:96] : _0138_[95:64];
-  assign _0139_[95:64] = _0053_[2] ? _0138_[191:160] : _0138_[159:128];
-  assign _0139_[127:96] = _0053_[2] ? _0138_[255:224] : _0138_[223:192];
-  assign _0140_[31:0] = _0053_[3] ? _0139_[63:32] : _0139_[31:0];
-  assign _0140_[63:32] = _0053_[3] ? _0139_[127:96] : _0139_[95:64];
-  assign _0141_ = _0053_[4] ? _0140_[63:32] : _0140_[31:0];
-  always @(posedge \g_plain_rf.clk_int , negedge rst_ni)
-    if (!rst_ni) \g_plain_rf.wdata_a_q  <= 32'd0;
-    else \g_plain_rf.wdata_a_q  <= _0142_;
-  assign _0026_ = \g_plain_rf.mem_clocks [31] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0025_ = \g_plain_rf.mem_clocks [31] ? 32'd4294967295 : 32'd0;
-  assign _0021_ = \g_plain_rf.mem_clocks [30] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0020_ = \g_plain_rf.mem_clocks [30] ? 32'd4294967295 : 32'd0;
-  assign _0016_ = \g_plain_rf.mem_clocks [29] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0015_ = \g_plain_rf.mem_clocks [29] ? 32'd4294967295 : 32'd0;
-  assign _0011_ = \g_plain_rf.mem_clocks [28] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0010_ = \g_plain_rf.mem_clocks [28] ? 32'd4294967295 : 32'd0;
-  assign _0007_ = \g_plain_rf.mem_clocks [27] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0006_ = \g_plain_rf.mem_clocks [27] ? 32'd4294967295 : 32'd0;
-  assign _0002_ = \g_plain_rf.mem_clocks [26] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0001_ = \g_plain_rf.mem_clocks [26] ? 32'd4294967295 : 32'd0;
-  assign _0129_ = \g_plain_rf.mem_clocks [25] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0128_ = \g_plain_rf.mem_clocks [25] ? 32'd4294967295 : 32'd0;
-  assign _0124_ = \g_plain_rf.mem_clocks [24] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0123_ = \g_plain_rf.mem_clocks [24] ? 32'd4294967295 : 32'd0;
-  assign _0120_ = \g_plain_rf.mem_clocks [23] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0119_ = \g_plain_rf.mem_clocks [23] ? 32'd4294967295 : 32'd0;
-  assign _0116_ = \g_plain_rf.mem_clocks [22] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0115_ = \g_plain_rf.mem_clocks [22] ? 32'd4294967295 : 32'd0;
-  assign _0111_ = \g_plain_rf.mem_clocks [21] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0110_ = \g_plain_rf.mem_clocks [21] ? 32'd4294967295 : 32'd0;
-  assign _0107_ = \g_plain_rf.mem_clocks [20] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0106_ = \g_plain_rf.mem_clocks [20] ? 32'd4294967295 : 32'd0;
-  assign _0102_ = \g_plain_rf.mem_clocks [19] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0101_ = \g_plain_rf.mem_clocks [19] ? 32'd4294967295 : 32'd0;
-  assign _0098_ = \g_plain_rf.mem_clocks [18] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0097_ = \g_plain_rf.mem_clocks [18] ? 32'd4294967295 : 32'd0;
-  assign _0094_ = \g_plain_rf.mem_clocks [17] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0093_ = \g_plain_rf.mem_clocks [17] ? 32'd4294967295 : 32'd0;
-  assign _0088_ = \g_plain_rf.mem_clocks [16] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0087_ = \g_plain_rf.mem_clocks [16] ? 32'd4294967295 : 32'd0;
-  assign _0084_ = \g_plain_rf.mem_clocks [15] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0083_ = \g_plain_rf.mem_clocks [15] ? 32'd4294967295 : 32'd0;
-  assign _0078_ = \g_plain_rf.mem_clocks [14] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0077_ = \g_plain_rf.mem_clocks [14] ? 32'd4294967295 : 32'd0;
-  assign _0074_ = \g_plain_rf.mem_clocks [13] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0073_ = \g_plain_rf.mem_clocks [13] ? 32'd4294967295 : 32'd0;
-  assign _0070_ = \g_plain_rf.mem_clocks [12] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0069_ = \g_plain_rf.mem_clocks [12] ? 32'd4294967295 : 32'd0;
-  assign _0064_ = \g_plain_rf.mem_clocks [11] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0063_ = \g_plain_rf.mem_clocks [11] ? 32'd4294967295 : 32'd0;
-  assign _0060_ = \g_plain_rf.mem_clocks [10] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0059_ = \g_plain_rf.mem_clocks [10] ? 32'd4294967295 : 32'd0;
-  assign _0055_ = \g_plain_rf.mem_clocks [9] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0054_ = \g_plain_rf.mem_clocks [9] ? 32'd4294967295 : 32'd0;
-  assign _0050_ = \g_plain_rf.mem_clocks [8] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0049_ = \g_plain_rf.mem_clocks [8] ? 32'd4294967295 : 32'd0;
-  assign _0046_ = \g_plain_rf.mem_clocks [7] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0045_ = \g_plain_rf.mem_clocks [7] ? 32'd4294967295 : 32'd0;
-  assign _0041_ = \g_plain_rf.mem_clocks [6] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0040_ = \g_plain_rf.mem_clocks [6] ? 32'd4294967295 : 32'd0;
-  assign _0038_ = \g_plain_rf.mem_clocks [5] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0037_ = \g_plain_rf.mem_clocks [5] ? 32'd4294967295 : 32'd0;
-  assign _0036_ = \g_plain_rf.mem_clocks [4] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0035_ = \g_plain_rf.mem_clocks [4] ? 32'd4294967295 : 32'd0;
-  assign _0034_ = \g_plain_rf.mem_clocks [3] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0033_ = \g_plain_rf.mem_clocks [3] ? 32'd4294967295 : 32'd0;
-  assign _0032_ = \g_plain_rf.mem_clocks [2] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0031_ = \g_plain_rf.mem_clocks [2] ? 32'd4294967295 : 32'd0;
-  assign _0029_ = \g_plain_rf.mem_clocks [1] ? \g_plain_rf.wdata_a_q  : 32'hxxxxxxxx;
-  assign _0028_ = \g_plain_rf.mem_clocks [1] ? 32'd4294967295 : 32'd0;
-  assign \g_plain_rf.waddr_onehot_a [31] = _0027_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [30] = _0022_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [29] = _0018_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [28] = _0014_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [27] = _0009_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [26] = _0005_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [25] = _0003_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [24] = _0130_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [23] = _0126_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [22] = _0122_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [21] = _0118_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [20] = _0114_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [19] = _0112_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [18] = _0108_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [17] = _0104_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [16] = _0100_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [15] = _0096_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [14] = _0091_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [13] = _0089_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [12] = _0085_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [11] = _0081_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [10] = _0076_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [9] = _0072_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [8] = _0068_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [7] = _0065_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [6] = _0061_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [5] = _0057_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [4] = _0052_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [3] = _0048_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [2] = _0044_ ? 1'h1 : 1'h0;
-  assign \g_plain_rf.waddr_onehot_a [1] = _0042_ ? 1'h1 : 1'h0;
-  assign _0142_ = we_a_i ? wdata_a_i : \g_plain_rf.wdata_a_q ;
-  ibex_small__prim_clock_gating \g_plain_rf.cg_we_global  (
-    .clk_i(clk_i),
-    .clk_o(\g_plain_rf.clk_int ),
-    .en_i(we_a_i),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[10].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [10]),
-    .en_i(\g_plain_rf.waddr_onehot_a [10]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[11].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [11]),
-    .en_i(\g_plain_rf.waddr_onehot_a [11]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[12].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [12]),
-    .en_i(\g_plain_rf.waddr_onehot_a [12]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[13].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [13]),
-    .en_i(\g_plain_rf.waddr_onehot_a [13]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[14].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [14]),
-    .en_i(\g_plain_rf.waddr_onehot_a [14]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[15].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [15]),
-    .en_i(\g_plain_rf.waddr_onehot_a [15]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[16].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [16]),
-    .en_i(\g_plain_rf.waddr_onehot_a [16]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[17].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [17]),
-    .en_i(\g_plain_rf.waddr_onehot_a [17]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[18].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [18]),
-    .en_i(\g_plain_rf.waddr_onehot_a [18]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[19].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [19]),
-    .en_i(\g_plain_rf.waddr_onehot_a [19]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[1].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [1]),
-    .en_i(\g_plain_rf.waddr_onehot_a [1]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[20].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [20]),
-    .en_i(\g_plain_rf.waddr_onehot_a [20]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[21].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [21]),
-    .en_i(\g_plain_rf.waddr_onehot_a [21]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[22].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [22]),
-    .en_i(\g_plain_rf.waddr_onehot_a [22]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[23].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [23]),
-    .en_i(\g_plain_rf.waddr_onehot_a [23]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[24].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [24]),
-    .en_i(\g_plain_rf.waddr_onehot_a [24]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[25].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [25]),
-    .en_i(\g_plain_rf.waddr_onehot_a [25]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[26].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [26]),
-    .en_i(\g_plain_rf.waddr_onehot_a [26]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[27].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [27]),
-    .en_i(\g_plain_rf.waddr_onehot_a [27]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[28].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [28]),
-    .en_i(\g_plain_rf.waddr_onehot_a [28]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[29].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [29]),
-    .en_i(\g_plain_rf.waddr_onehot_a [29]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[2].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [2]),
-    .en_i(\g_plain_rf.waddr_onehot_a [2]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[30].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [30]),
-    .en_i(\g_plain_rf.waddr_onehot_a [30]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[31].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [31]),
-    .en_i(\g_plain_rf.waddr_onehot_a [31]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[3].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [3]),
-    .en_i(\g_plain_rf.waddr_onehot_a [3]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[4].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [4]),
-    .en_i(\g_plain_rf.waddr_onehot_a [4]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[5].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [5]),
-    .en_i(\g_plain_rf.waddr_onehot_a [5]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[6].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [6]),
-    .en_i(\g_plain_rf.waddr_onehot_a [6]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[7].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [7]),
-    .en_i(\g_plain_rf.waddr_onehot_a [7]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[8].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [8]),
-    .en_i(\g_plain_rf.waddr_onehot_a [8]),
-    .test_en_i(test_en_i)
-  );
-  ibex_small__prim_clock_gating \g_plain_rf.gen_cg_word_iter[9].cg_i  (
-    .clk_i(\g_plain_rf.clk_int ),
-    .clk_o(\g_plain_rf.mem_clocks [9]),
-    .en_i(\g_plain_rf.waddr_onehot_a [9]),
-    .test_en_i(test_en_i)
-  );
-  assign \g_plain_rf.waddr_a_int  = waddr_a_i;
-  assign \g_plain_rf.raddr_b_int  = raddr_b_i;
-  assign \g_plain_rf.raddr_a_int  = raddr_a_i;
-  assign \g_plain_rf.mem [1023:992] = 32'd0;
+  wire _000_;
+  wire _001_;
+  wire _002_;
+  wire _003_;
+  wire _004_;
+  wire _005_;
+  wire [5:0] _006_;
+  wire _007_;
+  wire [31:0] _008_;
+  wire [31:0] _009_;
+  wire [5:0] _010_;
+  wire _011_;
+  wire [31:0] _012_;
+  wire [31:0] _013_;
+  wire _014_;
+  wire _015_;
+  wire _016_;
+  wire _017_;
+  wire _018_;
+  wire _019_;
+  wire _020_;
+  wire _021_;
+  wire _022_;
+  wire _023_;
+  wire _024_;
+  wire _025_;
+  wire _026_;
+  wire _027_;
+  wire _028_;
+  wire _029_;
+  wire _030_;
+  wire _031_;
+  wire _032_;
+  wire _033_;
+  wire _034_;
+  wire _035_;
+  wire _036_;
+  wire _037_;
+  wire _038_;
+  wire [511:0] _039_;
+  wire [255:0] _040_;
+  wire [127:0] _041_;
+  wire [63:0] _042_;
+  wire [31:0] _043_;
+  wire [511:0] _044_;
+  wire [255:0] _045_;
+  wire [127:0] _046_;
+  wire [63:0] _047_;
+  wire [31:0] _048_;
+  wire [31:0] _049_;
+  wire [31:0] _050_;
+  wire [31:0] _051_;
+  wire [31:0] _052_;
+  wire [31:0] _053_;
+  wire [31:0] _054_;
+  wire [31:0] _055_;
+  wire [31:0] _056_;
+  wire [31:0] _057_;
+  wire [31:0] _058_;
+  wire [31:0] _059_;
+  wire [31:0] _060_;
+  wire [31:0] _061_;
+  wire [31:0] _062_;
+  wire [31:0] _063_;
+  wire [31:0] _064_;
+  wire [31:0] _065_;
+  wire [31:0] _066_;
+  wire [31:0] _067_;
+  wire [31:0] _068_;
+  wire [31:0] _069_;
+  wire [31:0] _070_;
+  wire [31:0] _071_;
+  wire [31:0] _072_;
+  wire [31:0] _073_;
+  wire [31:0] _074_;
+  wire [31:0] _075_;
+  wire [31:0] _076_;
+  wire [31:0] _077_;
+  wire [31:0] _078_;
+  wire [31:0] _079_;
+  reg [31:0] \g_plain_rf.g_rf_flops[10].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[11].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[12].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[13].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[14].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[15].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[16].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[17].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[18].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[19].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[1].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[20].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[21].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[22].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[23].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[24].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[25].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[26].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[27].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[28].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[29].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[2].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[30].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[31].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[3].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[4].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[5].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[6].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[7].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[8].rf_reg_q ;
+  reg [31:0] \g_plain_rf.g_rf_flops[9].rf_reg_q ;
+  wire [1023:0] \g_plain_rf.rf_reg ;
+  wire \g_plain_rf.unused_test_en ;
+  wire [31:0] \g_plain_rf.we_a_dec ;
+  assign \g_plain_rf.we_a_dec [4] = _038_ ? we_a_i : 1'h0;
+  assign _000_ = waddr_a_i == 5'h05;
+  assign \g_plain_rf.we_a_dec [5] = _000_ ? we_a_i : 1'h0;
+  assign _001_ = waddr_a_i == 5'h06;
+  assign \g_plain_rf.we_a_dec [6] = _001_ ? we_a_i : 1'h0;
+  assign _002_ = waddr_a_i == 5'h07;
+  assign \g_plain_rf.we_a_dec [7] = _002_ ? we_a_i : 1'h0;
+  assign _003_ = waddr_a_i == 5'h08;
+  assign \g_plain_rf.we_a_dec [8] = _003_ ? we_a_i : 1'h0;
+  assign _004_ = waddr_a_i == 5'h09;
+  assign \g_plain_rf.we_a_dec [9] = _004_ ? we_a_i : 1'h0;
+  assign _005_ = waddr_a_i == 5'h0a;
+  assign \g_plain_rf.we_a_dec [10] = _005_ ? we_a_i : 1'h0;
+  assign _006_ = ~ { 1'h0, raddr_a_i };
+  assign _007_ = $signed(_006_) >= $signed(6'h20);
+  assign _009_ = _007_ ? _008_ : 32'hxxxxxxxx;
+  assign rdata_a_o = _006_[5] ? _009_ : 32'hxxxxxxxx;
+  assign _014_ = waddr_a_i == 5'h0b;
+  assign _010_ = ~ { 1'h0, raddr_b_i };
+  assign _011_ = $signed(_010_) >= $signed(6'h20);
+  assign _013_ = _011_ ? _012_ : 32'hxxxxxxxx;
+  assign rdata_b_o = _010_[5] ? _013_ : 32'hxxxxxxxx;
+  assign \g_plain_rf.we_a_dec [11] = _014_ ? we_a_i : 1'h0;
+  assign _015_ = waddr_a_i == 5'h0c;
+  assign \g_plain_rf.we_a_dec [12] = _015_ ? we_a_i : 1'h0;
+  assign _016_ = waddr_a_i == 5'h0d;
+  assign \g_plain_rf.we_a_dec [13] = _016_ ? we_a_i : 1'h0;
+  assign _017_ = waddr_a_i == 5'h0e;
+  assign _023_ = waddr_a_i == 5'h01;
+  assign \g_plain_rf.we_a_dec [14] = _017_ ? we_a_i : 1'h0;
+  assign _018_ = waddr_a_i == 5'h0f;
+  assign \g_plain_rf.we_a_dec [15] = _018_ ? we_a_i : 1'h0;
+  assign _019_ = waddr_a_i == 5'h10;
+  assign \g_plain_rf.we_a_dec [16] = _019_ ? we_a_i : 1'h0;
+  assign _020_ = waddr_a_i == 5'h11;
+  assign \g_plain_rf.we_a_dec [17] = _020_ ? we_a_i : 1'h0;
+  assign _021_ = waddr_a_i == 5'h12;
+  assign \g_plain_rf.we_a_dec [18] = _021_ ? we_a_i : 1'h0;
+  assign _022_ = waddr_a_i == 5'h13;
+  assign \g_plain_rf.we_a_dec [1] = _023_ ? we_a_i : 1'h0;
+  assign \g_plain_rf.we_a_dec [19] = _022_ ? we_a_i : 1'h0;
+  assign _024_ = waddr_a_i == 5'h14;
+  assign \g_plain_rf.we_a_dec [20] = _024_ ? we_a_i : 1'h0;
+  assign _025_ = waddr_a_i == 5'h15;
+  assign \g_plain_rf.we_a_dec [21] = _025_ ? we_a_i : 1'h0;
+  assign _026_ = waddr_a_i == 5'h16;
+  assign \g_plain_rf.we_a_dec [22] = _026_ ? we_a_i : 1'h0;
+  assign _027_ = waddr_a_i == 5'h17;
+  assign \g_plain_rf.we_a_dec [23] = _027_ ? we_a_i : 1'h0;
+  assign _028_ = waddr_a_i == 5'h18;
+  assign _034_ = waddr_a_i == 5'h02;
+  assign \g_plain_rf.we_a_dec [24] = _028_ ? we_a_i : 1'h0;
+  assign _029_ = waddr_a_i == 5'h19;
+  assign \g_plain_rf.we_a_dec [25] = _029_ ? we_a_i : 1'h0;
+  assign _030_ = waddr_a_i == 5'h1a;
+  assign \g_plain_rf.we_a_dec [26] = _030_ ? we_a_i : 1'h0;
+  assign _031_ = waddr_a_i == 5'h1b;
+  assign \g_plain_rf.we_a_dec [27] = _031_ ? we_a_i : 1'h0;
+  assign _032_ = waddr_a_i == 5'h1c;
+  assign \g_plain_rf.we_a_dec [28] = _032_ ? we_a_i : 1'h0;
+  assign _033_ = waddr_a_i == 5'h1d;
+  assign \g_plain_rf.we_a_dec [2] = _034_ ? we_a_i : 1'h0;
+  assign \g_plain_rf.we_a_dec [29] = _033_ ? we_a_i : 1'h0;
+  assign _035_ = waddr_a_i == 5'h1e;
+  assign \g_plain_rf.we_a_dec [30] = _035_ ? we_a_i : 1'h0;
+  assign _036_ = waddr_a_i == 5'h1f;
+  assign \g_plain_rf.we_a_dec [31] = _036_ ? we_a_i : 1'h0;
+  assign _037_ = waddr_a_i == 5'h03;
+  assign \g_plain_rf.we_a_dec [3] = _037_ ? we_a_i : 1'h0;
+  assign _038_ = waddr_a_i == 5'h04;
+  assign _039_[31:0] = _010_[0] ? \g_plain_rf.g_rf_flops[30].rf_reg_q  : \g_plain_rf.g_rf_flops[31].rf_reg_q ;
+  assign _039_[63:32] = _010_[0] ? \g_plain_rf.g_rf_flops[28].rf_reg_q  : \g_plain_rf.g_rf_flops[29].rf_reg_q ;
+  assign _039_[95:64] = _010_[0] ? \g_plain_rf.g_rf_flops[26].rf_reg_q  : \g_plain_rf.g_rf_flops[27].rf_reg_q ;
+  assign _039_[127:96] = _010_[0] ? \g_plain_rf.g_rf_flops[24].rf_reg_q  : \g_plain_rf.g_rf_flops[25].rf_reg_q ;
+  assign _039_[159:128] = _010_[0] ? \g_plain_rf.g_rf_flops[22].rf_reg_q  : \g_plain_rf.g_rf_flops[23].rf_reg_q ;
+  assign _039_[191:160] = _010_[0] ? \g_plain_rf.g_rf_flops[20].rf_reg_q  : \g_plain_rf.g_rf_flops[21].rf_reg_q ;
+  assign _039_[223:192] = _010_[0] ? \g_plain_rf.g_rf_flops[18].rf_reg_q  : \g_plain_rf.g_rf_flops[19].rf_reg_q ;
+  assign _039_[255:224] = _010_[0] ? \g_plain_rf.g_rf_flops[16].rf_reg_q  : \g_plain_rf.g_rf_flops[17].rf_reg_q ;
+  assign _039_[287:256] = _010_[0] ? \g_plain_rf.g_rf_flops[14].rf_reg_q  : \g_plain_rf.g_rf_flops[15].rf_reg_q ;
+  assign _039_[319:288] = _010_[0] ? \g_plain_rf.g_rf_flops[12].rf_reg_q  : \g_plain_rf.g_rf_flops[13].rf_reg_q ;
+  assign _039_[351:320] = _010_[0] ? \g_plain_rf.g_rf_flops[10].rf_reg_q  : \g_plain_rf.g_rf_flops[11].rf_reg_q ;
+  assign _039_[383:352] = _010_[0] ? \g_plain_rf.g_rf_flops[8].rf_reg_q  : \g_plain_rf.g_rf_flops[9].rf_reg_q ;
+  assign _039_[415:384] = _010_[0] ? \g_plain_rf.g_rf_flops[6].rf_reg_q  : \g_plain_rf.g_rf_flops[7].rf_reg_q ;
+  assign _039_[447:416] = _010_[0] ? \g_plain_rf.g_rf_flops[4].rf_reg_q  : \g_plain_rf.g_rf_flops[5].rf_reg_q ;
+  assign _039_[479:448] = _010_[0] ? \g_plain_rf.g_rf_flops[2].rf_reg_q  : \g_plain_rf.g_rf_flops[3].rf_reg_q ;
+  assign _039_[511:480] = _010_[0] ? 32'd0 : \g_plain_rf.g_rf_flops[1].rf_reg_q ;
+  assign _040_[31:0] = _010_[1] ? _039_[63:32] : _039_[31:0];
+  assign _040_[63:32] = _010_[1] ? _039_[127:96] : _039_[95:64];
+  assign _040_[95:64] = _010_[1] ? _039_[191:160] : _039_[159:128];
+  assign _040_[127:96] = _010_[1] ? _039_[255:224] : _039_[223:192];
+  assign _040_[159:128] = _010_[1] ? _039_[319:288] : _039_[287:256];
+  assign _040_[191:160] = _010_[1] ? _039_[383:352] : _039_[351:320];
+  assign _040_[223:192] = _010_[1] ? _039_[447:416] : _039_[415:384];
+  assign _040_[255:224] = _010_[1] ? _039_[511:480] : _039_[479:448];
+  assign _041_[31:0] = _010_[2] ? _040_[63:32] : _040_[31:0];
+  assign _041_[63:32] = _010_[2] ? _040_[127:96] : _040_[95:64];
+  assign _041_[95:64] = _010_[2] ? _040_[191:160] : _040_[159:128];
+  assign _041_[127:96] = _010_[2] ? _040_[255:224] : _040_[223:192];
+  assign _042_[31:0] = _010_[3] ? _041_[63:32] : _041_[31:0];
+  assign _042_[63:32] = _010_[3] ? _041_[127:96] : _041_[95:64];
+  assign _043_ = _010_[4] ? _042_[63:32] : _042_[31:0];
+  assign _044_[31:0] = _006_[0] ? \g_plain_rf.g_rf_flops[30].rf_reg_q  : \g_plain_rf.g_rf_flops[31].rf_reg_q ;
+  assign _044_[63:32] = _006_[0] ? \g_plain_rf.g_rf_flops[28].rf_reg_q  : \g_plain_rf.g_rf_flops[29].rf_reg_q ;
+  assign _044_[95:64] = _006_[0] ? \g_plain_rf.g_rf_flops[26].rf_reg_q  : \g_plain_rf.g_rf_flops[27].rf_reg_q ;
+  assign _044_[127:96] = _006_[0] ? \g_plain_rf.g_rf_flops[24].rf_reg_q  : \g_plain_rf.g_rf_flops[25].rf_reg_q ;
+  assign _044_[159:128] = _006_[0] ? \g_plain_rf.g_rf_flops[22].rf_reg_q  : \g_plain_rf.g_rf_flops[23].rf_reg_q ;
+  assign _044_[191:160] = _006_[0] ? \g_plain_rf.g_rf_flops[20].rf_reg_q  : \g_plain_rf.g_rf_flops[21].rf_reg_q ;
+  assign _044_[223:192] = _006_[0] ? \g_plain_rf.g_rf_flops[18].rf_reg_q  : \g_plain_rf.g_rf_flops[19].rf_reg_q ;
+  assign _044_[255:224] = _006_[0] ? \g_plain_rf.g_rf_flops[16].rf_reg_q  : \g_plain_rf.g_rf_flops[17].rf_reg_q ;
+  assign _044_[287:256] = _006_[0] ? \g_plain_rf.g_rf_flops[14].rf_reg_q  : \g_plain_rf.g_rf_flops[15].rf_reg_q ;
+  assign _044_[319:288] = _006_[0] ? \g_plain_rf.g_rf_flops[12].rf_reg_q  : \g_plain_rf.g_rf_flops[13].rf_reg_q ;
+  assign _044_[351:320] = _006_[0] ? \g_plain_rf.g_rf_flops[10].rf_reg_q  : \g_plain_rf.g_rf_flops[11].rf_reg_q ;
+  assign _044_[383:352] = _006_[0] ? \g_plain_rf.g_rf_flops[8].rf_reg_q  : \g_plain_rf.g_rf_flops[9].rf_reg_q ;
+  assign _044_[415:384] = _006_[0] ? \g_plain_rf.g_rf_flops[6].rf_reg_q  : \g_plain_rf.g_rf_flops[7].rf_reg_q ;
+  assign _044_[447:416] = _006_[0] ? \g_plain_rf.g_rf_flops[4].rf_reg_q  : \g_plain_rf.g_rf_flops[5].rf_reg_q ;
+  assign _044_[479:448] = _006_[0] ? \g_plain_rf.g_rf_flops[2].rf_reg_q  : \g_plain_rf.g_rf_flops[3].rf_reg_q ;
+  assign _044_[511:480] = _006_[0] ? 32'd0 : \g_plain_rf.g_rf_flops[1].rf_reg_q ;
+  assign _045_[31:0] = _006_[1] ? _044_[63:32] : _044_[31:0];
+  assign _045_[63:32] = _006_[1] ? _044_[127:96] : _044_[95:64];
+  assign _045_[95:64] = _006_[1] ? _044_[191:160] : _044_[159:128];
+  assign _045_[127:96] = _006_[1] ? _044_[255:224] : _044_[223:192];
+  assign _045_[159:128] = _006_[1] ? _044_[319:288] : _044_[287:256];
+  assign _045_[191:160] = _006_[1] ? _044_[383:352] : _044_[351:320];
+  assign _045_[223:192] = _006_[1] ? _044_[447:416] : _044_[415:384];
+  assign _045_[255:224] = _006_[1] ? _044_[511:480] : _044_[479:448];
+  assign _046_[31:0] = _006_[2] ? _045_[63:32] : _045_[31:0];
+  assign _046_[63:32] = _006_[2] ? _045_[127:96] : _045_[95:64];
+  assign _046_[95:64] = _006_[2] ? _045_[191:160] : _045_[159:128];
+  assign _046_[127:96] = _006_[2] ? _045_[255:224] : _045_[223:192];
+  assign _047_[31:0] = _006_[3] ? _046_[63:32] : _046_[31:0];
+  assign _047_[63:32] = _006_[3] ? _046_[127:96] : _046_[95:64];
+  assign _048_ = _006_[4] ? _047_[63:32] : _047_[31:0];
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[10].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[10].rf_reg_q  <= _049_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[11].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[11].rf_reg_q  <= _050_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[12].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[12].rf_reg_q  <= _051_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[13].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[13].rf_reg_q  <= _052_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[14].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[14].rf_reg_q  <= _053_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[15].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[15].rf_reg_q  <= _054_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[16].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[16].rf_reg_q  <= _055_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[17].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[17].rf_reg_q  <= _056_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[18].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[18].rf_reg_q  <= _057_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[19].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[19].rf_reg_q  <= _058_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[1].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[1].rf_reg_q  <= _059_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[20].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[20].rf_reg_q  <= _060_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[21].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[21].rf_reg_q  <= _061_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[22].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[22].rf_reg_q  <= _062_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[23].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[23].rf_reg_q  <= _063_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[24].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[24].rf_reg_q  <= _064_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[25].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[25].rf_reg_q  <= _065_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[26].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[26].rf_reg_q  <= _066_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[27].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[27].rf_reg_q  <= _067_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[28].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[28].rf_reg_q  <= _068_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[29].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[29].rf_reg_q  <= _069_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[2].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[2].rf_reg_q  <= _070_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[30].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[30].rf_reg_q  <= _071_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[31].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[31].rf_reg_q  <= _072_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[3].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[3].rf_reg_q  <= _073_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[4].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[4].rf_reg_q  <= _074_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[5].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[5].rf_reg_q  <= _075_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[6].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[6].rf_reg_q  <= _076_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[7].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[7].rf_reg_q  <= _077_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[8].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[8].rf_reg_q  <= _078_;
+  always @(posedge clk_i, negedge rst_ni)
+    if (!rst_ni) \g_plain_rf.g_rf_flops[9].rf_reg_q  <= 32'd0;
+    else \g_plain_rf.g_rf_flops[9].rf_reg_q  <= _079_;
+  assign _071_ = \g_plain_rf.we_a_dec [30] ? wdata_a_i : \g_plain_rf.g_rf_flops[30].rf_reg_q ;
+  assign _069_ = \g_plain_rf.we_a_dec [29] ? wdata_a_i : \g_plain_rf.g_rf_flops[29].rf_reg_q ;
+  assign _068_ = \g_plain_rf.we_a_dec [28] ? wdata_a_i : \g_plain_rf.g_rf_flops[28].rf_reg_q ;
+  assign _067_ = \g_plain_rf.we_a_dec [27] ? wdata_a_i : \g_plain_rf.g_rf_flops[27].rf_reg_q ;
+  assign _066_ = \g_plain_rf.we_a_dec [26] ? wdata_a_i : \g_plain_rf.g_rf_flops[26].rf_reg_q ;
+  assign _065_ = \g_plain_rf.we_a_dec [25] ? wdata_a_i : \g_plain_rf.g_rf_flops[25].rf_reg_q ;
+  assign _064_ = \g_plain_rf.we_a_dec [24] ? wdata_a_i : \g_plain_rf.g_rf_flops[24].rf_reg_q ;
+  assign _063_ = \g_plain_rf.we_a_dec [23] ? wdata_a_i : \g_plain_rf.g_rf_flops[23].rf_reg_q ;
+  assign _062_ = \g_plain_rf.we_a_dec [22] ? wdata_a_i : \g_plain_rf.g_rf_flops[22].rf_reg_q ;
+  assign _061_ = \g_plain_rf.we_a_dec [21] ? wdata_a_i : \g_plain_rf.g_rf_flops[21].rf_reg_q ;
+  assign _060_ = \g_plain_rf.we_a_dec [20] ? wdata_a_i : \g_plain_rf.g_rf_flops[20].rf_reg_q ;
+  assign _058_ = \g_plain_rf.we_a_dec [19] ? wdata_a_i : \g_plain_rf.g_rf_flops[19].rf_reg_q ;
+  assign _057_ = \g_plain_rf.we_a_dec [18] ? wdata_a_i : \g_plain_rf.g_rf_flops[18].rf_reg_q ;
+  assign _056_ = \g_plain_rf.we_a_dec [17] ? wdata_a_i : \g_plain_rf.g_rf_flops[17].rf_reg_q ;
+  assign _055_ = \g_plain_rf.we_a_dec [16] ? wdata_a_i : \g_plain_rf.g_rf_flops[16].rf_reg_q ;
+  assign _054_ = \g_plain_rf.we_a_dec [15] ? wdata_a_i : \g_plain_rf.g_rf_flops[15].rf_reg_q ;
+  assign _053_ = \g_plain_rf.we_a_dec [14] ? wdata_a_i : \g_plain_rf.g_rf_flops[14].rf_reg_q ;
+  assign _052_ = \g_plain_rf.we_a_dec [13] ? wdata_a_i : \g_plain_rf.g_rf_flops[13].rf_reg_q ;
+  assign _051_ = \g_plain_rf.we_a_dec [12] ? wdata_a_i : \g_plain_rf.g_rf_flops[12].rf_reg_q ;
+  assign _050_ = \g_plain_rf.we_a_dec [11] ? wdata_a_i : \g_plain_rf.g_rf_flops[11].rf_reg_q ;
+  assign _049_ = \g_plain_rf.we_a_dec [10] ? wdata_a_i : \g_plain_rf.g_rf_flops[10].rf_reg_q ;
+  assign _079_ = \g_plain_rf.we_a_dec [9] ? wdata_a_i : \g_plain_rf.g_rf_flops[9].rf_reg_q ;
+  assign _078_ = \g_plain_rf.we_a_dec [8] ? wdata_a_i : \g_plain_rf.g_rf_flops[8].rf_reg_q ;
+  assign _077_ = \g_plain_rf.we_a_dec [7] ? wdata_a_i : \g_plain_rf.g_rf_flops[7].rf_reg_q ;
+  assign _076_ = \g_plain_rf.we_a_dec [6] ? wdata_a_i : \g_plain_rf.g_rf_flops[6].rf_reg_q ;
+  assign _075_ = \g_plain_rf.we_a_dec [5] ? wdata_a_i : \g_plain_rf.g_rf_flops[5].rf_reg_q ;
+  assign _074_ = \g_plain_rf.we_a_dec [4] ? wdata_a_i : \g_plain_rf.g_rf_flops[4].rf_reg_q ;
+  assign _073_ = \g_plain_rf.we_a_dec [3] ? wdata_a_i : \g_plain_rf.g_rf_flops[3].rf_reg_q ;
+  assign _070_ = \g_plain_rf.we_a_dec [2] ? wdata_a_i : \g_plain_rf.g_rf_flops[2].rf_reg_q ;
+  assign _059_ = \g_plain_rf.we_a_dec [1] ? wdata_a_i : \g_plain_rf.g_rf_flops[1].rf_reg_q ;
+  assign _072_ = \g_plain_rf.we_a_dec [31] ? wdata_a_i : \g_plain_rf.g_rf_flops[31].rf_reg_q ;
+  assign \g_plain_rf.unused_test_en  = test_en_i;
+  assign \g_plain_rf.rf_reg  = { 32'h00000000, \g_plain_rf.g_rf_flops[1].rf_reg_q , \g_plain_rf.g_rf_flops[2].rf_reg_q , \g_plain_rf.g_rf_flops[3].rf_reg_q , \g_plain_rf.g_rf_flops[4].rf_reg_q , \g_plain_rf.g_rf_flops[5].rf_reg_q , \g_plain_rf.g_rf_flops[6].rf_reg_q , \g_plain_rf.g_rf_flops[7].rf_reg_q , \g_plain_rf.g_rf_flops[8].rf_reg_q , \g_plain_rf.g_rf_flops[9].rf_reg_q , \g_plain_rf.g_rf_flops[10].rf_reg_q , \g_plain_rf.g_rf_flops[11].rf_reg_q , \g_plain_rf.g_rf_flops[12].rf_reg_q , \g_plain_rf.g_rf_flops[13].rf_reg_q , \g_plain_rf.g_rf_flops[14].rf_reg_q , \g_plain_rf.g_rf_flops[15].rf_reg_q , \g_plain_rf.g_rf_flops[16].rf_reg_q , \g_plain_rf.g_rf_flops[17].rf_reg_q , \g_plain_rf.g_rf_flops[18].rf_reg_q , \g_plain_rf.g_rf_flops[19].rf_reg_q , \g_plain_rf.g_rf_flops[20].rf_reg_q , \g_plain_rf.g_rf_flops[21].rf_reg_q , \g_plain_rf.g_rf_flops[22].rf_reg_q , \g_plain_rf.g_rf_flops[23].rf_reg_q , \g_plain_rf.g_rf_flops[24].rf_reg_q , \g_plain_rf.g_rf_flops[25].rf_reg_q , \g_plain_rf.g_rf_flops[26].rf_reg_q , \g_plain_rf.g_rf_flops[27].rf_reg_q , \g_plain_rf.g_rf_flops[28].rf_reg_q , \g_plain_rf.g_rf_flops[29].rf_reg_q , \g_plain_rf.g_rf_flops[30].rf_reg_q , \g_plain_rf.g_rf_flops[31].rf_reg_q  };
   assign rcap_b_o = 35'h000000000;
   assign rcap_a_o = 35'h000000000;
-  assign _0024_ = _0136_;
-  assign _0080_ = _0141_;
+  assign _012_ = _043_;
+  assign _008_ = _048_;
 endmodule
 
 module ibex_small__wb_stage(clk_i, rst_ni, dummy_instr_wb_o, rf_waddr_wb_o, rf_we_wb_o, dummy_instr_id_i, pc_id_i, lsu_resp_valid_i, cheriot_wb_err_i, en_wb_i, instr_type_wb_i, instr_is_compressed_id_i, instr_perf_count_id_i, instr_is_cheriot_i, cheriot_load_i, cheriot_store_i, ready_wb_o, rf_write_wb_o, outstanding_load_wb_o, outstanding_store_wb_o, pc_wb_o
@@ -25719,7 +21547,7 @@ module ibex_small_top(clk_i, rst_ni, test_en_i, ram_cfg_icache_tag_i, ram_cfg_ic
     .en_i(clock_en),
     .test_en_i(test_en_i)
   );
-  ibex_small__register_file_latch \gen_regfile_latch.register_file_i  (
+  ibex_small__register_file_ff \gen_regfile_ff.register_file_i  (
     .cheriot_enable_i(cheriot_enable_i),
     .clk_i(clk),
     .dummy_instr_id_i(dummy_instr_id),
