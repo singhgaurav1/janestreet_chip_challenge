@@ -19,6 +19,11 @@
   "//": "the resizer repairs only the paths that need it after placement.",
   "SYNTH_STRATEGY": "AREA 0",
 
+  "//": "EXPERIMENT (branch exp/route-only, not for main): skip timing repair to see whether the",
+  "//": "design routes at all at this fill; the setup repair alone outran GitHub's 6 h job limit.",
+  "RUN_POST_CTS_RESIZER_TIMING": 0,
+  "RUN_POST_GRT_RESIZER_TIMING": 0,
+
   "//": "ABC also mapped 5 buffers onto IHP I/O pad cells (IOPadOut4mA, 14,400 µm² each). Never use them.",
   "EXTRA_EXCLUDED_CELLS": ["sg13cmos5l_IOPad*"],
 
