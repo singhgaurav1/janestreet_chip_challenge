@@ -81,6 +81,12 @@ the Claude workspace; git clones and PyPI work. Full GDS runs on GitHub Actions 
   I/O pad cells: 0.786 mm² of cells, placement passes at 74 % fill, but routing is ~3× over
   capacity in hot spots and hold buffers do not fit. **The full design does not fit 8×4 tiles;
   it needs ~0.10–0.15 mm² less (owner decision, options in `docs/area.md`).**
+- Area cuts that keep every function (2026-12-12, PR #10): PE imem in latches, clock-gated
+  config registers and FIFO words, INSTR read via the engine's fetch port, Ibex `RV32MSlow` +
+  `RV32Zca` (still RV32IMC; the latch register file was tried and dropped: not simulatable).
+  0.793 -> 0.712 mm² (`syn/chip/synth_chip.sh`). Layout: 76-80 % fill, routing still ~34 %
+  of tiles over capacity, slow-corner setup -8.4 ns; the run hit GitHub's 6 h limit in setup
+  repair. Signals route on Metal2-4 only. Needs ~0.18 mm² more (owner decision, `docs/area.md`).
 - Next: area decision, then layout to a clean precheck; single register map (YAML -> Verilog
   decode, `fw/include/regs.h`, docs); timing closure; gate-level simulation.
 
